@@ -1,0 +1,32 @@
+{
+  "limit": 10000000,
+  "repetitions": 1,
+  "python": "3.13.5",
+  "note": "Validation included in query times; setup outside; preparation payload excludes Python overhead. Group size 1 is a control with identical leaf layout but changed leaf search.",
+  "query": {
+    "cycle11": {
+      "setup_median_seconds": 6.759100006092922e-05,
+      "padded_leaves": 128,
+      "stored_integer_payload_bytes": 8733,
+      "times": [
+        9.329309829000067
+      ],
+      "primes": 664579,
+      "proper_factors": 9335420,
+      "errors": 0,
+      "median_seconds": 9.329309829000067
+    },
+    "group_8": {
+      "setup_median_seconds": 7.226900015666615e-05,
+      "padded_leaves": 16,
+      "stored_integer_payload_bytes": 5381,
+      "times": [
+        8.493929217999948
+      ],
+      "primes": 664579,
+      "proper_factors": 9335420,
+      "errors": 0,
+      "median_seconds": 8.493929217999948
+    }
+  }
+}

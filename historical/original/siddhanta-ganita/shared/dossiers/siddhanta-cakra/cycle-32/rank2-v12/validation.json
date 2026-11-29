@@ -1,0 +1,18 @@
+{
+  "version": "SC-32-R2-V12",
+  "new_tests_passed": 4,
+  "bounded_count_comparisons": 4644,
+  "bounded_rank_comparisons": 832,
+  "maximum_count_comparisons": 12,
+  "boundary_rank_endpoint_checks": 8,
+  "rank_benchmark_occurrences": 210,
+  "benchmark_endpoint_checks": 420,
+  "confirmation_single_chart_queries": 105,
+  "observed_errors": 0,
+  "documentation_checks_passed": 45,
+  "full_rank_family_regression": "timed out; not claimed passed",
+  "full_integrated_regression": "not run",
+  "previous_src_python_modules_preserved": 94,
+  "primecount": "not available; installation/download blocked; actual-library harness supplied",
+  "primesieve": "not available; actual-library harness supplied"
+}

@@ -1,0 +1,228 @@
+{
+  "limit": 1000000,
+  "python": "3.13.5",
+  "methods": {
+    "prime": {
+      "preparation_seconds": 0.0007917349999786438,
+      "last_product_bits": 1380,
+      "unique_integer_payload_bytes": 13098,
+      "classification": {
+        "seconds": 0.6509491070000024,
+        "primes": 78498,
+        "proper_factors": 814664,
+        "whole": 106837,
+        "errors": 0
+      },
+      "recovery": {
+        "seconds": 1.036094563000006,
+        "primes": 78498,
+        "proper_factors": 921501,
+        "whole": 0,
+        "errors": 0
+      }
+    },
+    "all": {
+      "preparation_seconds": 0.00028131499999517473,
+      "last_product_bits": 8530,
+      "unique_integer_payload_bytes": 489338,
+      "classification": {
+        "seconds": 1.2727091070000256,
+        "primes": 78498,
+        "proper_factors": 653567,
+        "whole": 267934,
+        "errors": 0
+      },
+      "recovery": {
+        "seconds": 2.2162892290000116,
+        "primes": 78498,
+        "proper_factors": 921501,
+        "whole": 0,
+        "errors": 0
+      }
+    },
+    "wheel": {
+      "preparation_seconds": 0.00015584599998419435,
+      "last_product_bits": 2272,
+      "unique_integer_payload_bytes": 34924,
+      "classification": {
+        "seconds": 0.7098457150000002,
+        "primes": 78498,
+        "proper_factors": 795514,
+        "whole": 125987,
+        "errors": 0
+      },
+      "recovery": {
+        "seconds": 1.1486369050000178,
+        "primes": 78498,
+        "proper_factors": 921501,
+        "whole": 0,
+        "errors": 0
+      }
+    }
+  },
+  "selection": {
+    "limit": 10000,
+    "primes": 1229,
+    "composites": 8770,
+    "checks": 127526,
+    "seconds": 0.06171976000001678,
+    "errors": 0,
+    "examples": [
+      {
+        "n": 9,
+        "k": 3,
+        "remainder": 3
+      },
+      {
+        "n": 341,
+        "k": 11,
+        "remainder": 31
+      },
+      {
+        "n": 2047,
+        "k": 23,
+        "remainder": 89
+      }
+    ]
+  },
+  "square_difference_examples": [
+    {
+      "n": 341,
+      "factor": [
+        11,
+        31
+      ],
+      "candidate_steps": 3,
+      "root_extractions": 1
+    },
+    {
+      "n": 2047,
+      "factor": [
+        23,
+        89
+      ],
+      "candidate_steps": 11,
+      "root_extractions": 3
+    },
+    {
+      "n": 999983,
+      "factor": null,
+      "candidate_steps": 1000,
+      "root_extractions": 250
+    },
+    {
+      "n": 9999399973,
+      "factor": [
+        99991,
+        100003
+      ],
+      "candidate_steps": 1,
+      "root_extractions": 1
+    },
+    {
+      "n": 1000036000099,
+      "factor": [
+        1000003,
+        1000033
+      ],
+      "candidate_steps": 1,
+      "root_extractions": 1
+    },
+    {
+      "n": 3000009,
+      "factor": null,
+      "candidate_steps": 1000,
+      "root_extractions": 125
+    },
+    {
+      "n": 9990109,
+      "factor": null,
+      "candidate_steps": 1000,
+      "root_extractions": 125
+    },
+    {
+      "n": 1018081,
+      "factor": [
+        1009,
+        1009
+      ],
+      "candidate_steps": 1,
+      "root_extractions": 1
+    }
+  ],
+  "square_difference_cap8": {
+    "limit": 100000,
+    "odd_composites": 40408,
+    "factors_recovered": 7213,
+    "inconclusive": 33195,
+    "root_extractions": 56854,
+    "seconds": 0.36443289300001425
+  },
+  "chakravala": {
+    "limit": 2000,
+    "odd_nonsquare_composites": 676,
+    "proper_factor_hits": 549,
+    "trivial": 127,
+    "failed": 0,
+    "prime_inputs": 302,
+    "seconds": 0.05832548600000109,
+    "examples": [
+      {
+        "n": 15,
+        "x": 4,
+        "y": 1,
+        "factor": 3,
+        "steps": 0
+      },
+      {
+        "n": 21,
+        "x": 55,
+        "y": 12,
+        "factor": 3,
+        "steps": 3
+      },
+      {
+        "n": 33,
+        "x": 23,
+        "y": 4,
+        "factor": 11,
+        "steps": 1
+      },
+      {
+        "n": 35,
+        "x": 6,
+        "y": 1,
+        "factor": 5,
+        "steps": 0
+      },
+      {
+        "n": 39,
+        "x": 25,
+        "y": 4,
+        "factor": 3,
+        "steps": 2
+      },
+      {
+        "n": 45,
+        "x": 161,
+        "y": 24,
+        "factor": 5,
+        "steps": 3
+      },
+      {
+        "n": 55,
+        "x": 89,
+        "y": 12,
+        "factor": 11,
+        "steps": 3
+      },
+      {
+        "n": 57,
+        "x": 151,
+        "y": 20,
+        "factor": 3,
+        "steps": 3
+      }
+    ]
+  }
+}

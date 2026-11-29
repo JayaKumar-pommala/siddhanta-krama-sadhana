@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" role="img">
+<title>Day-circle radius and declination</title><desc>SS 2.60–63 | cross-section, illustrated with J = 1719 and K = 2978</desc>
+<rect width="900" height="500" rx="16" fill="#ffffff"/>
+<text x="32" y="41" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" fill="#172b3d" text-anchor="start" font-weight="600">Day-circle radius and declination</text>
+<text x="32" y="67" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">SS 2.60–63 | cross-section, illustrated with J = 1719 and K = 2978</text>
+<line x1="32" y1="84" x2="868" y2="84" stroke="#d8e0e6" stroke-width="1" stroke-linecap="round"/>
+<circle cx="255" cy="270" r="160" stroke="#d8e0e6" stroke-width="2" fill="none"/>
+<line x1="87" y1="270" x2="423" y2="270" stroke="#172b3d" stroke-width="2" stroke-linecap="round"/>
+<line x1="255" y1="102" x2="255" y2="438" stroke="#172b3d" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 4"/>
+<line x1="116.40779522978477" y1="190.0" x2="393.59220477021523" y2="190.0" stroke="#087d79" stroke-width="4" stroke-linecap="round"/>
+<line x1="255" y1="270" x2="393.59220477021523" y2="190.0" stroke="#a66b13" stroke-width="3" stroke-linecap="round"/>
+<line x1="255" y1="270" x2="255" y2="190.0" stroke="#356bb2" stroke-width="3" stroke-linecap="round"/>
+<circle cx="255" cy="270" r="3.8" stroke="#172b3d" stroke-width="0" fill="#172b3d"/>
+<circle cx="255" cy="190.0" r="3.8" stroke="#172b3d" stroke-width="0" fill="#172b3d"/>
+<circle cx="393.59220477021523" cy="190.0" r="3.8" stroke="#172b3d" stroke-width="0" fill="#172b3d"/>
+<text x="265" y="290" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#172b3d" text-anchor="start" font-weight="400">O</text>
+<text x="264" y="180.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#087d79" text-anchor="start" font-weight="400">Day-circle section</text>
+<text x="297" y="211.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#087d79" text-anchor="start" font-weight="400">H = K</text>
+<text x="245" y="230.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#356bb2" text-anchor="end" font-weight="400">J</text>
+<text x="334.2961023851076" y="253.0" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#a66b13" text-anchor="start" font-weight="400">R</text>
+<text x="43" y="294" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#536579" text-anchor="start" font-weight="400">Equinoctial reference</text>
+<rect x="480" y="125" width="380" height="156" rx="7" fill="#f3f7fa" stroke="#d8e0e6"/>
+<text x="497" y="152" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#172b3d" text-anchor="start" font-weight="600">Native quantities</text>
+<text x="497" y="181" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">R = 3438</text>
+<text x="497" y="208" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">Declination ordinate J = 1719</text>
+<text x="497" y="235" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">Versed ordinate V = 460</text>
+<text x="497" y="262" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">H = R − V = 2978</text>
+<text x="480" y="322" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">Rounded table ordinates shown;</text>
+<text x="480" y="344" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">geometric circle is schematic.</text>
+<text x="480" y="383" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#172b3d" text-anchor="start" font-weight="400">Char arc is a separate inverse lookup.</text>
+<line x1="32" y1="463" x2="868" y2="463" stroke="#d8e0e6" stroke-width="1" stroke-linecap="round"/>
+<text x="32" y="485" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#536579" text-anchor="start" font-weight="400">Source: SS 2.60; cross-section is a derived explanatory drawing, not a manuscript figure.</text>
+</svg>

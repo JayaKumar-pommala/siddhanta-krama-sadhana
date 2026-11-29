@@ -1,0 +1,361 @@
+{
+  "python": "3.13.5",
+  "notes": "Standalone medians of three fresh calls include construction, exclude verification. Modern MR64 classifies only, not factor recovery. Batch loop timings include independent sieve classification and divisor verification.",
+  "standalone": [
+    {
+      "n": 999983,
+      "prime": true,
+      "methods": {
+        "cycle14_shared": {
+          "seconds": [
+            0.0001695249998192594,
+            9.773700003279373e-05,
+            9.487300030741608e-05
+          ],
+          "median_seconds": 9.773700003279373e-05,
+          "factor": null
+        },
+        "cycle15_aggregate": {
+          "seconds": [
+            0.0001052279999385064,
+            0.00011409099988668459,
+            8.056100023168256e-05
+          ],
+          "median_seconds": 0.0001052279999385064,
+          "factor": null
+        },
+        "cycle15_resultant": {
+          "seconds": [
+            0.00016501899972354295,
+            0.00014486899999610614,
+            0.00013720700007979758
+          ],
+          "median_seconds": 0.00014486899999610614,
+          "factor": null
+        }
+      },
+      "modern_mr64_classification_only": {
+        "seconds_per_call": [
+          5.058618000020942e-06,
+          4.819547999886708e-06,
+          4.814761000034196e-06
+        ],
+        "median_seconds": 4.819547999886708e-06
+      }
+    },
+    {
+      "n": 9999999967,
+      "prime": true,
+      "methods": {
+        "cycle14_shared": {
+          "seconds": [
+            0.0030505350000566978,
+            0.0027806880002572143,
+            0.0028759699998772703
+          ],
+          "median_seconds": 0.0028759699998772703,
+          "factor": null
+        },
+        "cycle15_aggregate": {
+          "seconds": [
+            0.002834599000379967,
+            0.002851995000128227,
+            0.0028382439995766617
+          ],
+          "median_seconds": 0.0028382439995766617,
+          "factor": null
+        },
+        "cycle15_resultant": {
+          "seconds": [
+            0.0031374149998555367,
+            0.0031440249999832304,
+            0.003204005000043253
+          ],
+          "median_seconds": 0.0031440249999832304,
+          "factor": null
+        }
+      },
+      "modern_mr64_classification_only": {
+        "seconds_per_call": [
+          2.0461744999920485e-05,
+          2.013703600005101e-05,
+          2.054511200003617e-05
+        ],
+        "median_seconds": 2.0461744999920485e-05
+      }
+    },
+    {
+      "n": 999999999989,
+      "prime": true,
+      "methods": {
+        "cycle14_shared": {
+          "seconds": [
+            0.012712884999928065,
+            0.012113652999687474,
+            0.012953818999903888
+          ],
+          "median_seconds": 0.012712884999928065,
+          "factor": null
+        },
+        "cycle15_aggregate": {
+          "seconds": [
+            0.011837377000119886,
+            0.012142766000124539,
+            0.01190474799977892
+          ],
+          "median_seconds": 0.01190474799977892,
+          "factor": null
+        },
+        "cycle15_resultant": {
+          "seconds": [
+            0.020549576999655983,
+            0.020138579000104073,
+            0.01945384699956776
+          ],
+          "median_seconds": 0.020138579000104073,
+          "factor": null
+        }
+      },
+      "modern_mr64_classification_only": {
+        "seconds_per_call": [
+          2.41185919999225e-05,
+          2.4619346000235966e-05,
+          2.5944161000097664e-05
+        ],
+        "median_seconds": 2.4619346000235966e-05
+      }
+    },
+    {
+      "n": 99999999999973,
+      "prime": true,
+      "methods": {
+        "cycle14_shared": {
+          "seconds": [
+            0.06915680899965082,
+            0.06532533900008275,
+            0.06559895100008362
+          ],
+          "median_seconds": 0.06559895100008362,
+          "factor": null
+        },
+        "cycle15_aggregate": {
+          "seconds": [
+            0.06232710400036012,
+            0.06242754499999137,
+            0.11686574800023664
+          ],
+          "median_seconds": 0.06242754499999137,
+          "factor": null
+        },
+        "cycle15_resultant": {
+          "seconds": [
+            0.15972942100006549,
+            0.16449348400010422,
+            0.16225498399990101
+          ],
+          "median_seconds": 0.16225498399990101,
+          "factor": null
+        }
+      },
+      "modern_mr64_classification_only": {
+        "seconds_per_call": [
+          2.8641362999678675e-05,
+          3.018803300028594e-05,
+          3.09126339998329e-05
+        ],
+        "median_seconds": 3.018803300028594e-05
+      }
+    },
+    {
+      "n": 9999999999999937,
+      "prime": true,
+      "methods": {
+        "cycle14_shared": {
+          "seconds": [
+            0.30056574799982627,
+            0.29714130100001057,
+            0.2975561809998908
+          ],
+          "median_seconds": 0.2975561809998908,
+          "factor": null
+        },
+        "cycle15_aggregate": {
+          "seconds": [
+            0.2883461150004223,
+            0.28600387799997407,
+            0.29414675699990767
+          ],
+          "median_seconds": 0.2883461150004223,
+          "factor": null
+        },
+        "cycle15_resultant": {
+          "seconds": [
+            1.4915964150000036,
+            1.4512136440002905,
+            1.509085450999919
+          ],
+          "median_seconds": 1.4915964150000036,
+          "factor": null
+        }
+      },
+      "modern_mr64_classification_only": {
+        "seconds_per_call": [
+          3.5746763999668474e-05,
+          4.072036499974274e-05,
+          3.63718759999756e-05
+        ],
+        "median_seconds": 3.63718759999756e-05
+      }
+    },
+    {
+      "n": 1000036000099,
+      "prime": false,
+      "methods": {
+        "cycle14_shared": {
+          "seconds": [
+            0.012601958999766794,
+            0.011856996000005893,
+            0.012499504000061279
+          ],
+          "median_seconds": 0.012499504000061279,
+          "factor": 1000003
+        },
+        "cycle15_aggregate": {
+          "seconds": [
+            0.011352657999850635,
+            0.011856295999677968,
+            0.011840882999877067
+          ],
+          "median_seconds": 0.011840882999877067,
+          "factor": 1000003
+        },
+        "cycle15_resultant": {
+          "seconds": [
+            0.018932261999907496,
+            0.019360596999831614,
+            0.02006819300004281
+          ],
+          "median_seconds": 0.019360596999831614,
+          "factor": 1000003
+        }
+      },
+      "modern_mr64_classification_only": {
+        "seconds_per_call": [
+          2.9916859998593283e-06,
+          3.2024530000853703e-06,
+          3.167890999975498e-06
+        ],
+        "median_seconds": 3.167890999975498e-06
+      }
+    },
+    {
+      "n": 100000000000033,
+      "prime": false,
+      "methods": {
+        "cycle14_shared": {
+          "seconds": [
+            0.06290987300008055,
+            0.06097240500002954,
+            0.06069760199989105
+          ],
+          "median_seconds": 0.06097240500002954,
+          "factor": 4151
+        },
+        "cycle15_aggregate": {
+          "seconds": [
+            0.0619632569996611,
+            0.06232871799966233,
+            0.06253836299993054
+          ],
+          "median_seconds": 0.06232871799966233,
+          "factor": 7
+        },
+        "cycle15_resultant": {
+          "seconds": [
+            0.01378454999985479,
+            0.014261348000218277,
+            0.014527557999826968
+          ],
+          "median_seconds": 0.014261348000218277,
+          "factor": 7
+        }
+      },
+      "modern_mr64_classification_only": {
+        "seconds_per_call": [
+          4.197471999759727e-06,
+          4.254967999713699e-06,
+          3.960264999932406e-06
+        ],
+        "median_seconds": 4.197471999759727e-06
+      }
+    },
+    {
+      "n": 999999999999999989,
+      "prime": true,
+      "methods": {
+        "cycle14_shared": {
+          "seconds": [
+            1.9296076440000434,
+            1.812716317000195,
+            1.7989861339997333
+          ],
+          "median_seconds": 1.812716317000195,
+          "factor": null
+        },
+        "cycle15_aggregate": {
+          "seconds": [
+            1.8271683689999918,
+            1.8140675890003877,
+            1.849457815000278
+          ],
+          "median_seconds": 1.8271683689999918,
+          "factor": null
+        }
+      },
+      "modern_mr64_classification_only": {
+        "seconds_per_call": [
+          4.1554542000085345e-05,
+          4.2552345000331114e-05,
+          3.927756299981411e-05
+        ],
+        "median_seconds": 4.1554542000085345e-05
+      }
+    }
+  ],
+  "batch": {
+    "100000": {
+      "cycle14_shared": {
+        "seconds": 0.8453106229999321,
+        "primes": 9592,
+        "proper_factors": 90407,
+        "errors": 0
+      },
+      "cycle15_aggregate": {
+        "seconds": 0.8395980700001928,
+        "primes": 9592,
+        "proper_factors": 90407,
+        "errors": 0
+      },
+      "cycle15_resultant": {
+        "seconds": 0.9619313659995896,
+        "primes": 9592,
+        "proper_factors": 90407,
+        "errors": 0
+      }
+    },
+    "1000000": {
+      "cycle15_aggregate": {
+        "seconds": 15.959353934000319,
+        "primes": 78498,
+        "proper_factors": 921501,
+        "errors": 0
+      },
+      "cycle15_resultant": {
+        "seconds": 17.42416841899967,
+        "primes": 78498,
+        "proper_factors": 921501,
+        "errors": 0
+      }
+    }
+  }
+}

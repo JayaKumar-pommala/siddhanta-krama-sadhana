@@ -1,0 +1,508 @@
+{
+  "limit": 1000000,
+  "python": "3.13.5",
+  "note": "One validated full batch pass per method, cached setup separately. Standalone medians of three fresh calls include setup; memory separate tracemalloc runs; no runtime claim based on traced runs.",
+  "batch": {
+    "cycle12_cached": {
+      "seconds": 0.5486686099998224,
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0,
+      "setup_seconds": 6.472699988080421e-05
+    },
+    "stream_8x1": {
+      "seconds": 2.98964312399994,
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0,
+      "setup_seconds": 0
+    },
+    "stream_8x8": {
+      "seconds": 3.766053180999961,
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0,
+      "setup_seconds": 0
+    }
+  },
+  "standalone": [
+    {
+      "n": 999983,
+      "reference_least_factor": null,
+      "methods": {
+        "cycle12_build_and_query": {
+          "median_seconds": 3.905900007339369e-05,
+          "times": [
+            6.0802000007242896e-05,
+            3.905900007339369e-05,
+            3.227800016247784e-05
+          ],
+          "factor": null,
+          "peak_traced_bytes": 2108
+        },
+        "cycle09_direct_wheel": {
+          "median_seconds": 3.499300009934814e-05,
+          "times": [
+            3.808700012086774e-05,
+            3.137699991384579e-05,
+            3.499300009934814e-05
+          ],
+          "factor": null,
+          "peak_traced_bytes": 600
+        },
+        "stream_8x1": {
+          "median_seconds": 4.012099998362828e-05,
+          "times": [
+            4.012099998362828e-05,
+            7.859800007281592e-05,
+            2.763099996627716e-05
+          ],
+          "factor": null,
+          "peak_traced_bytes": 3040
+        },
+        "stream_8x8": {
+          "median_seconds": 2.329500011910568e-05,
+          "times": [
+            2.6269000045431312e-05,
+            2.329500011910568e-05,
+            2.120199997079908e-05
+          ],
+          "factor": null,
+          "peak_traced_bytes": 2976
+        },
+        "stream_32x8": {
+          "median_seconds": 4.285399995751504e-05,
+          "times": [
+            6.0221000012461445e-05,
+            4.285399995751504e-05,
+            3.415099990888848e-05
+          ],
+          "factor": null,
+          "peak_traced_bytes": 6840
+        }
+      }
+    },
+    {
+      "n": 1000036000099,
+      "reference_least_factor": 1000003,
+      "methods": {
+        "cycle12_build_and_query": {
+          "median_seconds": 0.8513392469999417,
+          "times": [
+            0.8898543309999241,
+            0.8513392469999417,
+            0.84217653099995
+          ],
+          "factor": 1000003,
+          "peak_traced_bytes": 11554884
+        },
+        "cycle09_direct_wheel": {
+          "median_seconds": 0.02963391999992382,
+          "times": [
+            0.029907300999866493,
+            0.02963391999992382,
+            0.029027074999930846
+          ],
+          "factor": 1000003,
+          "peak_traced_bytes": 456
+        },
+        "stream_8x1": {
+          "median_seconds": 0.021835535000036543,
+          "times": [
+            0.021945711000171286,
+            0.021652658999983032,
+            0.021835535000036543
+          ],
+          "factor": 1000003,
+          "peak_traced_bytes": 3668
+        },
+        "stream_8x8": {
+          "median_seconds": 0.018674815000167655,
+          "times": [
+            0.018674815000167655,
+            0.019086224000147922,
+            0.018107000000100015
+          ],
+          "factor": 1000003,
+          "peak_traced_bytes": 3680
+        },
+        "stream_32x8": {
+          "median_seconds": 0.016851729000109117,
+          "times": [
+            0.01675532299987026,
+            0.017278480999948442,
+            0.016851729000109117
+          ],
+          "factor": 1000003,
+          "peak_traced_bytes": 7584
+        }
+      }
+    },
+    {
+      "n": 9999999967,
+      "reference_least_factor": null,
+      "methods": {
+        "cycle12_build_and_query": {
+          "median_seconds": 0.01678928499995891,
+          "times": [
+            0.016924648999975034,
+            0.016591226000173265,
+            0.01678928499995891
+          ],
+          "factor": null,
+          "peak_traced_bytes": 804900
+        },
+        "cycle09_direct_wheel": {
+          "median_seconds": 0.004010629999811499,
+          "times": [
+            0.00326248300007137,
+            0.0041938970000501286,
+            0.004010629999811499
+          ],
+          "factor": null,
+          "peak_traced_bytes": 312
+        },
+        "stream_8x1": {
+          "median_seconds": 0.0021581910000350035,
+          "times": [
+            0.0024438799998733884,
+            0.0021581910000350035,
+            0.0020905989999846497
+          ],
+          "factor": null,
+          "peak_traced_bytes": 3468
+        },
+        "stream_8x8": {
+          "median_seconds": 0.0020159660000445,
+          "times": [
+            0.0019413929999245738,
+            0.0020159660000445,
+            0.0022224069998628693
+          ],
+          "factor": null,
+          "peak_traced_bytes": 3504
+        },
+        "stream_32x8": {
+          "median_seconds": 0.0018536520001362078,
+          "times": [
+            0.002026352000029874,
+            0.001836235999917335,
+            0.0018536520001362078
+          ],
+          "factor": null,
+          "peak_traced_bytes": 7316
+        }
+      }
+    },
+    {
+      "n": 999999999989,
+      "reference_least_factor": null,
+      "methods": {
+        "cycle12_build_and_query": {
+          "median_seconds": 0.8819432509999388,
+          "times": [
+            0.8819432509999388,
+            0.8536037480000687,
+            0.8978444350000245
+          ],
+          "factor": null,
+          "peak_traced_bytes": 11554728
+        },
+        "cycle09_direct_wheel": {
+          "median_seconds": 0.029347858999926757,
+          "times": [
+            0.029226034999965123,
+            0.029674790999933975,
+            0.029347858999926757
+          ],
+          "factor": null,
+          "peak_traced_bytes": 288
+        },
+        "stream_8x1": {
+          "median_seconds": 0.025982591000001776,
+          "times": [
+            0.025982591000001776,
+            0.02787618199999997,
+            0.02437170400003197
+          ],
+          "factor": null,
+          "peak_traced_bytes": 3716
+        },
+        "stream_8x8": {
+          "median_seconds": 0.022021245000132694,
+          "times": [
+            0.020090196000182914,
+            0.022021245000132694,
+            0.022547176999978547
+          ],
+          "factor": null,
+          "peak_traced_bytes": 3752
+        },
+        "stream_32x8": {
+          "median_seconds": 0.02055186200004755,
+          "times": [
+            0.01748155800009954,
+            0.022102697000036642,
+            0.02055186200004755
+          ],
+          "factor": null,
+          "peak_traced_bytes": 7656
+        }
+      }
+    },
+    {
+      "n": 1000006000009,
+      "reference_least_factor": 1000003,
+      "methods": {
+        "cycle12_build_and_query": {
+          "median_seconds": 0.8459496240000135,
+          "times": [
+            0.8766775270000835,
+            0.8459496240000135,
+            0.8266978310000468
+          ],
+          "factor": 1000003,
+          "peak_traced_bytes": 11554788
+        },
+        "cycle09_direct_wheel": {
+          "median_seconds": 0.02805157600005259,
+          "times": [
+            0.02838941499999237,
+            0.02753297599997495,
+            0.02805157600005259
+          ],
+          "factor": 1000003,
+          "peak_traced_bytes": 600
+        },
+        "stream_8x1": {
+          "median_seconds": 1.6615000049569062e-05,
+          "times": [
+            4.481700011638168e-05,
+            1.6615000049569062e-05,
+            1.1908000033145072e-05
+          ],
+          "factor": 1000003,
+          "peak_traced_bytes": 1630
+        },
+        "stream_8x8": {
+          "median_seconds": 1.1377999953765539e-05,
+          "times": [
+            1.528300003883487e-05,
+            1.1076999953729683e-05,
+            1.1377999953765539e-05
+          ],
+          "factor": 1000003,
+          "peak_traced_bytes": 1598
+        },
+        "stream_32x8": {
+          "median_seconds": 1.0925999958999455e-05,
+          "times": [
+            1.3229999922259594e-05,
+            1.0925999958999455e-05,
+            1.0736999911387102e-05
+          ],
+          "factor": 1000003,
+          "peak_traced_bytes": 1558
+        }
+      }
+    },
+    {
+      "n": 700000000021,
+      "reference_least_factor": 7,
+      "methods": {
+        "cycle12_build_and_query": {
+          "median_seconds": 0.6185309289999168,
+          "times": [
+            0.623242504000018,
+            0.6185309289999168,
+            0.6149107369999456
+          ],
+          "factor": 7,
+          "peak_traced_bytes": 9621044
+        },
+        "cycle09_direct_wheel": {
+          "median_seconds": 2.233999794043484e-06,
+          "times": [
+            9.72399993770523e-06,
+            2.233999794043484e-06,
+            1.4029999420017703e-06
+          ],
+          "factor": 7,
+          "peak_traced_bytes": 280
+        },
+        "stream_8x1": {
+          "median_seconds": 2.6058999992528697e-05,
+          "times": [
+            6.098199992266018e-05,
+            2.6058999992528697e-05,
+            2.254400010315294e-05
+          ],
+          "factor": 7,
+          "peak_traced_bytes": 3608
+        },
+        "stream_8x8": {
+          "median_seconds": 4.762200001096062e-05,
+          "times": [
+            5.267000005915179e-05,
+            4.762200001096062e-05,
+            4.689100001087354e-05
+          ],
+          "factor": 7,
+          "peak_traced_bytes": 3608
+        },
+        "stream_32x8": {
+          "median_seconds": 0.00014673100008621986,
+          "times": [
+            0.00018625099983182736,
+            0.00014673100008621986,
+            0.0001364249999369349
+          ],
+          "factor": 7,
+          "peak_traced_bytes": 7516
+        }
+      }
+    },
+    {
+      "n": 1009999996667,
+      "reference_least_factor": 101,
+      "methods": {
+        "cycle12_build_and_query": {
+          "median_seconds": 0.8542741860001115,
+          "times": [
+            0.8481732279999505,
+            0.8542741860001115,
+            0.8702370790001623
+          ],
+          "factor": 101,
+          "peak_traced_bytes": 11598352
+        },
+        "cycle09_direct_wheel": {
+          "median_seconds": 4.857000021729618e-06,
+          "times": [
+            1.6975000107777305e-05,
+            4.857000021729618e-06,
+            4.0559998524258845e-06
+          ],
+          "factor": 101,
+          "peak_traced_bytes": 328
+        },
+        "stream_8x1": {
+          "median_seconds": 2.6309000077162636e-05,
+          "times": [
+            5.75359999857028e-05,
+            2.6309000077162636e-05,
+            2.2494000404549297e-05
+          ],
+          "factor": 101,
+          "peak_traced_bytes": 3672
+        },
+        "stream_8x8": {
+          "median_seconds": 4.755100007969304e-05,
+          "times": [
+            5.362999991120887e-05,
+            4.755100007969304e-05,
+            4.543900013231905e-05
+          ],
+          "factor": 101,
+          "peak_traced_bytes": 3696
+        },
+        "stream_32x8": {
+          "median_seconds": 0.0001578880001034122,
+          "times": [
+            0.0001578880001034122,
+            0.00017583499993634177,
+            0.00013729699958275887
+          ],
+          "factor": 101,
+          "peak_traced_bytes": 7604
+        }
+      }
+    },
+    {
+      "n": 99991299973,
+      "reference_least_factor": 99991,
+      "methods": {
+        "cycle12_build_and_query": {
+          "median_seconds": 0.12198681500012754,
+          "times": [
+            0.11892267099983655,
+            0.12231015199995454,
+            0.12198681500012754
+          ],
+          "factor": 99991,
+          "peak_traced_bytes": 2877332
+        },
+        "cycle09_direct_wheel": {
+          "median_seconds": 0.002690582000013819,
+          "times": [
+            0.0027383940000618168,
+            0.002690582000013819,
+            0.002686626000013348
+          ],
+          "factor": 99991,
+          "peak_traced_bytes": 288
+        },
+        "stream_8x1": {
+          "median_seconds": 0.0020083640001757885,
+          "times": [
+            0.0021436689999063674,
+            0.0019894359998033906,
+            0.0020083640001757885
+          ],
+          "factor": 99991,
+          "peak_traced_bytes": 3616
+        },
+        "stream_8x8": {
+          "median_seconds": 0.0017528799999126932,
+          "times": [
+            0.001862353999968036,
+            0.0017528799999126932,
+            0.0017110570001932501
+          ],
+          "factor": 99991,
+          "peak_traced_bytes": 3652
+        },
+        "stream_32x8": {
+          "median_seconds": 0.0018142130002161139,
+          "times": [
+            0.0017809930000112217,
+            0.0021460620000652852,
+            0.0018142130002161139
+          ],
+          "factor": 99991,
+          "peak_traced_bytes": 7496
+        }
+      }
+    }
+  ],
+  "modular_rows": [
+    {
+      "blocks": 1,
+      "count": 1000,
+      "modulus": 999999999989,
+      "paired_median_seconds": 0.0005395729999690957,
+      "differences_median_seconds": 0.000758793000386504
+    },
+    {
+      "blocks": 4,
+      "count": 1000,
+      "modulus": 999999999989,
+      "paired_median_seconds": 0.0020625859997380758,
+      "differences_median_seconds": 0.0026195250002274406
+    },
+    {
+      "blocks": 8,
+      "count": 1000,
+      "modulus": 999999999989,
+      "paired_median_seconds": 0.004382050000003801,
+      "differences_median_seconds": 0.00512607000018761
+    },
+    {
+      "blocks": 16,
+      "count": 1000,
+      "modulus": 999999999989,
+      "paired_median_seconds": 0.008389063999857171,
+      "differences_median_seconds": 0.010633664000124554
+    }
+  ]
+}

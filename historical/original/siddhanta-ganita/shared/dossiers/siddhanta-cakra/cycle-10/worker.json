@@ -1,0 +1,8 @@
+{
+  "cycle": "SC-10",
+  "worker_pid": 5273,
+  "test": "test_sc10_refusal_and_public_contract",
+  "passed": true,
+  "seconds": 3.01737471099932,
+  "output": "test_sc10_refusal_and_public_contract (test_siddhanta_cakra.TestCakra.test_sc10_refusal_and_public_contract) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+}

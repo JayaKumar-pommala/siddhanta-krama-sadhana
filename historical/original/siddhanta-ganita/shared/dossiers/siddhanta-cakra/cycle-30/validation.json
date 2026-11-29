@@ -1,0 +1,23 @@
+{
+  "sc_cycle": 30,
+  "benchmark_occurrences": 2194499,
+  "prime_pass_occurrences": 104842,
+  "within_dataset_distinct_pass_checks": 104514,
+  "observed_errors": 0,
+  "exact_status_occurrences": {
+    "sc28": 241,
+    "sc29": 3260,
+    "observed": 2604,
+    "positions": 2719,
+    "remaining": 6651
+  },
+  "extra_witness_calls_sc29": 48915,
+  "extra_witness_calls_sc30_remaining": 32798,
+  "previous_python_modules_preserved": 75,
+  "documentation_checks_passed": 45,
+  "historical_gate_promotions": 0,
+  "scope": "uint64; exact only under verified divisor coverage or order exclusion; otherwise candidate; modern controls separate; no recursive certificates",
+  "unit_tests_passed": 324,
+  "checked_local_link_targets": 869,
+  "missing_checked_local_link_targets": 0
+}

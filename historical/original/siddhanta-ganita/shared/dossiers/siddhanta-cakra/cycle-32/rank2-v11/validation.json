@@ -1,0 +1,24 @@
+{
+  "version": "SC-32-R2-V11",
+  "new_test_methods_passed": 4,
+  "rank_family_regression": "execution limit; not confirmed",
+  "documentation_arithmetic_checks": 45,
+  "final_benchmark_ranks": 361,
+  "first_benchmark_ranks": 361,
+  "exact_endpoint_checks_final": 722,
+  "exact_endpoint_checks_first": 722,
+  "small_rank_profile_checks": 18036,
+  "additional_medium_default_exhaustive_checks": 99001,
+  "bounded_count_comparisons": 3240,
+  "stream_count_comparisons": 20,
+  "stream_rank_endpoint_checks": 14,
+  "previous_python_modules_preserved": 93,
+  "observed_errors": 0,
+  "final_stats": {
+    "calls": 361,
+    "one_chart": 361,
+    "small_route": 330,
+    "fallback": 0
+  },
+  "scope": "exact arbitrary rank to 4118054813, numerical limit 1e11; small route rank<=100000; no preceding prime enumeration, no precomputed nth-prime table; modern reference separate"
+}

@@ -1,0 +1,1018 @@
+{
+  "seed": 321391,
+  "rounds": 3,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "protocol": "Independent arbitrary scalar ranks; prepared immutable wheels and native reference tables; matched initial prediction for seeded references; median 3 alternating rounds, validation outside timing; no precomputed rank results.",
+  "results": {
+    "small": {
+      "indices": [
+        363,
+        81,
+        380,
+        432,
+        836,
+        194,
+        383,
+        414,
+        502,
+        360,
+        226,
+        597,
+        818,
+        755,
+        732,
+        918,
+        856,
+        254,
+        558,
+        665,
+        216,
+        474,
+        106,
+        201,
+        400,
+        123,
+        112,
+        47,
+        270,
+        849
+      ],
+      "primes": [
+        2447,
+        419,
+        2617,
+        3011,
+        6427,
+        1181,
+        2647,
+        2851,
+        3583,
+        2423,
+        1429,
+        4373,
+        6287,
+        5741,
+        5531,
+        7187,
+        6637,
+        1609,
+        4049,
+        4969,
+        1321,
+        3361,
+        577,
+        1229,
+        2741,
+        677,
+        613,
+        211,
+        1733,
+        6569
+      ],
+      "modes": {
+        "V11": {
+          "median_ms": 0.02916690000347444,
+          "runs_ms": [
+            0.030698849968757713,
+            0.02916690000347444,
+            0.027932900047744624
+          ]
+        },
+        "V12": {
+          "median_ms": 0.03619914996306761,
+          "runs_ms": [
+            0.03414764996705344,
+            0.03871540002364782,
+            0.03619914996306761
+          ]
+        },
+        "V12_primary": {
+          "median_ms": 0.07530375005444512,
+          "runs_ms": [
+            0.07530375005444512,
+            0.06996080001044902,
+            0.07819965003363905
+          ]
+        },
+        "V13_symmetric": {
+          "median_ms": 0.03613364997363533,
+          "runs_ms": [
+            0.036307099981058855,
+            0.032289299997501075,
+            0.03613364997363533
+          ]
+        },
+        "V13_paired": {
+          "median_ms": 0.0341232999744534,
+          "runs_ms": [
+            0.03376005006430205,
+            0.0341232999744534,
+            0.03967180000472581
+          ]
+        },
+        "Lehmer_matched": {
+          "median_ms": 0.05010310005673091,
+          "runs_ms": [
+            0.05010310005673091,
+            0.04983349999747588,
+            0.05625574995065108
+          ]
+        },
+        "Meissel_matched": {
+          "median_ms": 0.05061550000391435,
+          "runs_ms": [
+            0.04857799995079404,
+            0.05061550000391435,
+            0.06336004998956923
+          ]
+        },
+        "Legendre_matched": {
+          "median_ms": 0.04937205003443523,
+          "runs_ms": [
+            0.048115050049091224,
+            0.04937205003443523,
+            0.05359645001590252
+          ]
+        },
+        "Lehmer": {
+          "median_ms": 0.04288595000616624,
+          "runs_ms": [
+            0.06277030006458517,
+            0.04256679994796286,
+            0.04288595000616624
+          ]
+        }
+      },
+      "stats": {
+        "V11": {
+          "calls": 30,
+          "updates": 531,
+          "one_chart": 30,
+          "tail_terms": 0,
+          "tail_sources": 0,
+          "tail_outputs": 0,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 4384
+        },
+        "V12": {
+          "calls": 30,
+          "updates": 531,
+          "one_chart": 30,
+          "tail_terms": 0,
+          "tail_sources": 0,
+          "tail_outputs": 0,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 4384
+        },
+        "V12_primary": {
+          "calls": 30,
+          "updates": 250,
+          "one_chart": 30,
+          "tail_terms": 0,
+          "tail_sources": 221,
+          "tail_outputs": 221,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 712
+        },
+        "V13_symmetric": {
+          "calls": 30,
+          "updates": 531,
+          "one_chart": 30,
+          "tail_terms": 0,
+          "tail_sources": 0,
+          "tail_outputs": 0,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 4384
+        },
+        "V13_paired": {
+          "calls": 30,
+          "updates": 531,
+          "one_chart": 30,
+          "tail_terms": 0,
+          "tail_sources": 0,
+          "tail_outputs": 0,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 4384
+        }
+      }
+    },
+    "medium": {
+      "indices": [
+        81129,
+        73606,
+        91098,
+        53868,
+        61902,
+        16005,
+        93230,
+        30197,
+        89517,
+        72908,
+        79157,
+        61441,
+        55584,
+        68577,
+        6404,
+        31130,
+        75098,
+        58656,
+        2399,
+        99941,
+        98116,
+        10891,
+        64943,
+        94910,
+        80635,
+        5190,
+        18979,
+        42531,
+        55364,
+        87612,
+        29256,
+        25192,
+        99237,
+        93885,
+        51755,
+        85158,
+        88811,
+        39983,
+        8881,
+        92481,
+        8473,
+        91760,
+        20990,
+        71365,
+        5994,
+        28107,
+        80900,
+        74134,
+        63021,
+        43272
+      ],
+      "primes": [
+        1036027,
+        931921,
+        1174709,
+        663997,
+        772231,
+        176153,
+        1204219,
+        352771,
+        1152979,
+        922351,
+        1008793,
+        766079,
+        687019,
+        863003,
+        63853,
+        364879,
+        952597,
+        728293,
+        21379,
+        1298887,
+        1272913,
+        115223,
+        813503,
+        1228021,
+        1029139,
+        50593,
+        212039,
+        513157,
+        684053,
+        1126361,
+        340909,
+        289577,
+        1288697,
+        1213607,
+        635461,
+        1092353,
+        1142969,
+        479701,
+        91943,
+        1193567,
+        87257,
+        1183613,
+        237089,
+        901207,
+        59273,
+        326171,
+        1032853,
+        939203,
+        787513,
+        522703
+      ],
+      "modes": {
+        "V11": {
+          "median_ms": 0.3015109999978449,
+          "runs_ms": [
+            0.3015109999978449,
+            0.3821793998213252,
+            0.29468380016623996
+          ]
+        },
+        "V12": {
+          "median_ms": 0.28868359986518044,
+          "runs_ms": [
+            0.27112720017612446,
+            0.37869259977014735,
+            0.28868359986518044
+          ]
+        },
+        "V12_primary": {
+          "median_ms": 0.6157653999252943,
+          "runs_ms": [
+            0.6419495999580249,
+            0.6157653999252943,
+            0.6041655997250928
+          ]
+        },
+        "V13_symmetric": {
+          "median_ms": 0.3003800000442425,
+          "runs_ms": [
+            0.3003800000442425,
+            0.3384643998288084,
+            0.2821152000251459
+          ]
+        },
+        "V13_paired": {
+          "median_ms": 0.27879959998244885,
+          "runs_ms": [
+            0.27879959998244885,
+            0.28241439977136906,
+            0.2535897998313885
+          ]
+        },
+        "Lehmer_matched": {
+          "median_ms": 0.5194419998588273,
+          "runs_ms": [
+            0.47460060013690963,
+            0.5194419998588273,
+            0.7955080000101589
+          ]
+        },
+        "Meissel_matched": {
+          "median_ms": 0.21876760001759976,
+          "runs_ms": [
+            0.20032959982927423,
+            0.21876760001759976,
+            0.5211272000451572
+          ]
+        },
+        "Legendre_matched": {
+          "median_ms": 0.2329612001631176,
+          "runs_ms": [
+            0.2329612001631176,
+            0.2702448000491131,
+            0.2243339997221483
+          ]
+        },
+        "Lehmer": {
+          "median_ms": 1.9591778000176419,
+          "runs_ms": [
+            1.9591778000176419,
+            1.9025435998628382,
+            1.9852885998261627
+          ]
+        }
+      },
+      "stats": {
+        "V11": {
+          "calls": 50,
+          "updates": 78102,
+          "one_chart": 50,
+          "tail_terms": 0,
+          "tail_sources": 0,
+          "tail_outputs": 0,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 8480
+        },
+        "V12": {
+          "calls": 50,
+          "updates": 78102,
+          "one_chart": 50,
+          "tail_terms": 0,
+          "tail_sources": 0,
+          "tail_outputs": 0,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 8480
+        },
+        "V12_primary": {
+          "calls": 58,
+          "updates": 73975,
+          "one_chart": 48,
+          "tail_terms": 25410,
+          "tail_sources": 6408,
+          "tail_outputs": 6408,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 8,
+          "peak_bytes": 8640
+        },
+        "V13_symmetric": {
+          "calls": 50,
+          "updates": 78102,
+          "one_chart": 50,
+          "tail_terms": 0,
+          "tail_sources": 0,
+          "tail_outputs": 0,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 8480
+        },
+        "V13_paired": {
+          "calls": 50,
+          "updates": 78102,
+          "one_chart": 50,
+          "tail_terms": 0,
+          "tail_sources": 0,
+          "tail_outputs": 0,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 8480
+        }
+      }
+    },
+    "large": {
+      "indices": [
+        3192863,
+        5927590,
+        8735737,
+        9467799,
+        2564999,
+        163389,
+        2164509,
+        6835142,
+        4690320,
+        7790974,
+        1810992,
+        8421855,
+        4813401,
+        637051,
+        4833951,
+        8340528
+      ],
+      "primes": [
+        53405351,
+        103060721,
+        155494243,
+        169332439,
+        42303277,
+        2210291,
+        35308687,
+        119879713,
+        80381053,
+        137726513,
+        29195329,
+        149575633,
+        82620893,
+        9555593,
+        82993343,
+        148043303
+      ],
+      "modes": {
+        "V11": {
+          "median_ms": 2.6167839987465413,
+          "runs_ms": [
+            3.1959789994289167,
+            2.6167839987465413,
+            2.2138419990369584
+          ]
+        },
+        "V12": {
+          "median_ms": 2.809584000715404,
+          "runs_ms": [
+            2.809584000715404,
+            3.9353459997073514,
+            2.5703239989525173
+          ]
+        },
+        "V12_primary": {
+          "median_ms": 2.731475000473438,
+          "runs_ms": [
+            2.930468999693403,
+            2.561744000558974,
+            2.731475000473438
+          ]
+        },
+        "V13_symmetric": {
+          "median_ms": 2.1373250001488486,
+          "runs_ms": [
+            2.1373250001488486,
+            1.8395700008113636,
+            2.653149000252597
+          ]
+        },
+        "V13_paired": {
+          "median_ms": 2.0269420001568506,
+          "runs_ms": [
+            2.0416679999470944,
+            1.814021001337096,
+            2.0269420001568506
+          ]
+        },
+        "Lehmer_matched": {
+          "median_ms": 5.0449249993107514,
+          "runs_ms": [
+            5.3570110012515215,
+            5.0449249993107514,
+            4.777836998982821
+          ]
+        },
+        "Lehmer": {
+          "median_ms": 32.5128410004254,
+          "runs_ms": [
+            27.296455000396236,
+            32.5128410004254,
+            32.73229800106492
+          ]
+        }
+      },
+      "stats": {
+        "V11": {
+          "calls": 16,
+          "updates": 789899,
+          "one_chart": 16,
+          "tail_terms": 234413,
+          "tail_sources": 17884,
+          "tail_outputs": 21311,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 94832
+        },
+        "V12": {
+          "calls": 16,
+          "updates": 789899,
+          "one_chart": 16,
+          "tail_terms": 234413,
+          "tail_sources": 17884,
+          "tail_outputs": 21311,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 94832
+        },
+        "V12_primary": {
+          "calls": 16,
+          "updates": 1005493,
+          "one_chart": 16,
+          "tail_terms": 229049,
+          "tail_sources": 16868,
+          "tail_outputs": 16868,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 94832
+        },
+        "V13_symmetric": {
+          "calls": 16,
+          "updates": 827386,
+          "one_chart": 16,
+          "tail_terms": 50050,
+          "tail_sources": 16868,
+          "tail_outputs": 16868,
+          "symmetric_terms": 50050,
+          "boundary_groups": 892,
+          "fallback_calls": 0,
+          "peak_bytes": 94832
+        },
+        "V13_paired": {
+          "calls": 16,
+          "updates": 596961,
+          "one_chart": 16,
+          "tail_terms": 50050,
+          "tail_sources": 16868,
+          "tail_outputs": 16868,
+          "symmetric_terms": 50050,
+          "boundary_groups": 892,
+          "fallback_calls": 0,
+          "peak_bytes": 94832
+        }
+      }
+    },
+    "very_large": {
+      "indices": [
+        18363364,
+        51560274,
+        19622692,
+        97356796,
+        82987678,
+        20124575,
+        56182478,
+        54249209
+      ],
+      "primes": [
+        341348507,
+        1014773467,
+        366137627,
+        1981461491,
+        1675030403,
+        376041511,
+        1110826399,
+        1070607323
+      ],
+      "modes": {
+        "V11": {
+          "median_ms": 5.307215000357246,
+          "runs_ms": [
+            6.368708998707007,
+            5.307215000357246,
+            4.921517000184394
+          ]
+        },
+        "V12": {
+          "median_ms": 5.0856830002885545,
+          "runs_ms": [
+            5.458061001263559,
+            5.0856830002885545,
+            4.8795519996929215
+          ]
+        },
+        "V12_primary": {
+          "median_ms": 5.507730000317679,
+          "runs_ms": [
+            5.596872999376501,
+            5.507730000317679,
+            5.202713999096886
+          ]
+        },
+        "V13_symmetric": {
+          "median_ms": 4.4607540003198665,
+          "runs_ms": [
+            4.554314000415616,
+            4.4607540003198665,
+            4.1600439999456285
+          ]
+        },
+        "V13_paired": {
+          "median_ms": 4.328317998442799,
+          "runs_ms": [
+            4.297780998967937,
+            4.882602999714436,
+            4.328317998442799
+          ]
+        },
+        "Lehmer_matched": {
+          "median_ms": 28.169116001663497,
+          "runs_ms": [
+            28.169116001663497,
+            34.724770001048455,
+            27.90739699958067
+          ]
+        },
+        "Lehmer": {
+          "median_ms": 151.8460919996869,
+          "runs_ms": [
+            153.5384710005019,
+            150.91560799919534,
+            151.8460919996869
+          ]
+        }
+      },
+      "stats": {
+        "V11": {
+          "calls": 8,
+          "updates": 2232781,
+          "one_chart": 8,
+          "tail_terms": 646926,
+          "tail_sources": 26939,
+          "tail_outputs": 31743,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 308764
+        },
+        "V12": {
+          "calls": 8,
+          "updates": 2210965,
+          "one_chart": 8,
+          "tail_terms": 631275,
+          "tail_sources": 25580,
+          "tail_outputs": 25580,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 308764
+        },
+        "V12_primary": {
+          "calls": 8,
+          "updates": 2880553,
+          "one_chart": 8,
+          "tail_terms": 631275,
+          "tail_sources": 25580,
+          "tail_outputs": 25580,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 308764
+        },
+        "V13_symmetric": {
+          "calls": 8,
+          "updates": 2369386,
+          "one_chart": 8,
+          "tail_terms": 119131,
+          "tail_sources": 25580,
+          "tail_outputs": 25580,
+          "symmetric_terms": 119131,
+          "boundary_groups": 977,
+          "fallback_calls": 0,
+          "peak_bytes": 308764
+        },
+        "V13_paired": {
+          "calls": 8,
+          "updates": 1699798,
+          "one_chart": 8,
+          "tail_terms": 119131,
+          "tail_sources": 25580,
+          "tail_outputs": 25580,
+          "symmetric_terms": 119131,
+          "boundary_groups": 977,
+          "fallback_calls": 0,
+          "peak_bytes": 308764
+        }
+      }
+    },
+    "extended": {
+      "indices": [
+        331845352,
+        245722292,
+        152071065,
+        222419552
+      ],
+      "primes": [
+        7182394091,
+        5240726567,
+        3166518041,
+        4720388401
+      ],
+      "modes": {
+        "V11": {
+          "median_ms": 8.495420999679482,
+          "runs_ms": [
+            9.127098999670125,
+            8.495420999679482,
+            7.831192000594456
+          ]
+        },
+        "V12": {
+          "median_ms": 7.64551899919752,
+          "runs_ms": [
+            7.64551899919752,
+            7.2544120012025815,
+            8.357314000022598
+          ]
+        },
+        "V12_primary": {
+          "median_ms": 7.045521999316406,
+          "runs_ms": [
+            7.210814999780268,
+            6.890098000440048,
+            7.045521999316406
+          ]
+        },
+        "V13_symmetric": {
+          "median_ms": 6.073316000765772,
+          "runs_ms": [
+            6.073316000765772,
+            5.57433299945842,
+            6.599692000236246
+          ]
+        },
+        "V13_paired": {
+          "median_ms": 6.290195000474341,
+          "runs_ms": [
+            6.290195000474341,
+            7.372564001343562,
+            5.900657999518444
+          ]
+        },
+        "Lehmer_matched": {
+          "median_ms": 68.34396900012507,
+          "runs_ms": [
+            63.947340999220614,
+            68.63727599920821,
+            68.34396900012507
+          ]
+        },
+        "Lehmer": {
+          "median_ms": 339.2785579999327,
+          "runs_ms": [
+            340.8375109993358,
+            339.2785579999327,
+            338.28827800061845
+          ]
+        }
+      },
+      "stats": {
+        "V11": {
+          "calls": 4,
+          "updates": 4955896,
+          "one_chart": 4,
+          "tail_terms": 1029125,
+          "tail_sources": 29262,
+          "tail_outputs": 34392,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 583360
+        },
+        "V12": {
+          "calls": 4,
+          "updates": 4955896,
+          "one_chart": 4,
+          "tail_terms": 1029125,
+          "tail_sources": 29262,
+          "tail_outputs": 34392,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 583360
+        },
+        "V12_primary": {
+          "calls": 4,
+          "updates": 4920060,
+          "one_chart": 4,
+          "tail_terms": 1000138,
+          "tail_sources": 27735,
+          "tail_outputs": 27735,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 583360
+        },
+        "V13_symmetric": {
+          "calls": 4,
+          "updates": 4091755,
+          "one_chart": 4,
+          "tail_terms": 170999,
+          "tail_sources": 27735,
+          "tail_outputs": 27735,
+          "symmetric_terms": 170999,
+          "boundary_groups": 834,
+          "fallback_calls": 0,
+          "peak_bytes": 583360
+        },
+        "V13_paired": {
+          "calls": 4,
+          "updates": 2947667,
+          "one_chart": 4,
+          "tail_terms": 170999,
+          "tail_sources": 27735,
+          "tail_outputs": 27735,
+          "symmetric_terms": 170999,
+          "boundary_groups": 834,
+          "fallback_calls": 0,
+          "peak_bytes": 583360
+        }
+      }
+    },
+    "upper": {
+      "indices": [
+        2838064959,
+        3205395899,
+        673752791
+      ],
+      "primes": [
+        67813077919,
+        76998033379,
+        15083705759
+      ],
+      "modes": {
+        "V11": {
+          "median_ms": 23.126174999561044,
+          "runs_ms": [
+            31.965254000169807,
+            23.126174999561044,
+            22.884314999828348
+          ]
+        },
+        "V12": {
+          "median_ms": 24.771832000624272,
+          "runs_ms": [
+            24.771832000624272,
+            20.45610799905262,
+            24.974676000056206
+          ]
+        },
+        "V12_primary": {
+          "median_ms": 22.65304699903936,
+          "runs_ms": [
+            22.65304699903936,
+            23.489121998863993,
+            21.354498001528555
+          ]
+        },
+        "V13_symmetric": {
+          "median_ms": 19.280417000118177,
+          "runs_ms": [
+            21.619037999698776,
+            19.280417000118177,
+            17.34370600024704
+          ]
+        },
+        "V13_paired": {
+          "median_ms": 22.613989998717443,
+          "runs_ms": [
+            22.94808499937062,
+            22.613989998717443,
+            21.93987600003311
+          ]
+        },
+        "Lehmer_matched": {
+          "median_ms": 525.0250270000834,
+          "runs_ms": [
+            532.1516860003612,
+            519.4033400002809,
+            525.0250270000834
+          ]
+        },
+        "Lehmer": {
+          "median_ms": 2639.915662999556,
+          "runs_ms": [
+            2639.915662999556,
+            2640.0591839992558,
+            2453.270539999721
+          ]
+        }
+      },
+      "stats": {
+        "V11": {
+          "calls": 3,
+          "updates": 18964937,
+          "one_chart": 3,
+          "tail_terms": 3744041,
+          "tail_sources": 60995,
+          "tail_outputs": 70912,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 1838292
+        },
+        "V12": {
+          "calls": 3,
+          "updates": 18859444,
+          "one_chart": 3,
+          "tail_terms": 3651317,
+          "tail_sources": 58382,
+          "tail_outputs": 58382,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 1838292
+        },
+        "V12_primary": {
+          "calls": 3,
+          "updates": 18859444,
+          "one_chart": 3,
+          "tail_terms": 3651317,
+          "tail_sources": 58382,
+          "tail_outputs": 58382,
+          "symmetric_terms": 0,
+          "boundary_groups": 0,
+          "fallback_calls": 0,
+          "peak_bytes": 1838292
+        },
+        "V13_symmetric": {
+          "calls": 3,
+          "updates": 15746864,
+          "one_chart": 3,
+          "tail_terms": 537495,
+          "tail_sources": 58382,
+          "tail_outputs": 58382,
+          "symmetric_terms": 537495,
+          "boundary_groups": 1242,
+          "fallback_calls": 0,
+          "peak_bytes": 1838292
+        },
+        "V13_paired": {
+          "calls": 3,
+          "updates": 11232231,
+          "one_chart": 3,
+          "tail_terms": 537495,
+          "tail_sources": 58382,
+          "tail_outputs": 58382,
+          "symmetric_terms": 537495,
+          "boundary_groups": 1242,
+          "fallback_calls": 0,
+          "peak_bytes": 1838292
+        }
+      }
+    }
+  }
+}

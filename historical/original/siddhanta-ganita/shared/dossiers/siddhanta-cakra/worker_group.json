@@ -1,0 +1,76 @@
+{
+  "mode": "local on-demand verification worker processes",
+  "schedules_enabled": false,
+  "workers": [
+    {
+      "id": "SC-01",
+      "assignment": "Directional relationships",
+      "implementation": "diagonal_hits, pair_groups, grouped_strip",
+      "test": "test_sc01_diagonals_and_unpaired",
+      "status": "scoped_completed"
+    },
+    {
+      "id": "SC-02",
+      "assignment": "Combined exclusion",
+      "implementation": "permitted_primes, intersection_support",
+      "test": "test_sc02_intersection_and_exceptions",
+      "status": "scoped_completed"
+    },
+    {
+      "id": "SC-03",
+      "assignment": "Shared multidirectional arithmetic",
+      "implementation": "shared_remainders, tree_strip",
+      "test": "test_sc03_remainder_tree",
+      "status": "scoped_completed"
+    },
+    {
+      "id": "SC-04",
+      "assignment": "Multidimensional constraint mapping",
+      "implementation": "tile_coordinate, untile",
+      "test": "test_sc04_tile9",
+      "status": "scoped_completed"
+    },
+    {
+      "id": "SC-05",
+      "assignment": "Coordinate-based search index",
+      "implementation": "index_entries, tile_coordinate, untile",
+      "test": "test_sc05_tile10_and_preserve_associations",
+      "status": "scoped_completed"
+    },
+    {
+      "id": "SC-06",
+      "assignment": "Recursive transformations",
+      "implementation": "chart_certificate: success memo",
+      "test": "test_sc06_recursive_budget_guard",
+      "status": "scoped_completed"
+    },
+    {
+      "id": "SC-07",
+      "assignment": "Alternative proof paths",
+      "implementation": "rank_candidates, chart_certificate: retry_pending",
+      "test": "test_sc07_alternative_order_retention",
+      "status": "scoped_completed"
+    },
+    {
+      "id": "SC-08",
+      "assignment": "Radial and hierarchical grouping",
+      "implementation": "radial_layer, rank_candidates",
+      "test": "test_sc08_radial_layer",
+      "status": "scoped_completed"
+    },
+    {
+      "id": "SC-09",
+      "assignment": "Combined chart proof engine",
+      "implementation": "chart_certificate",
+      "test": "test_sc09_exact_certificate_and_corruption",
+      "status": "scoped_completed"
+    },
+    {
+      "id": "SC-10",
+      "assignment": "Benchmark against other implementations",
+      "implementation": "benchmark_siddhanta_cakra.py, benchmark_sc_followup.py",
+      "test": "test_sc10_refusal_and_public_contract",
+      "status": "scoped_completed"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "unit_tests": 250,
+  "documentation_arithmetic_checks": 45,
+  "prior_python_modules_preserved": 55,
+  "cm_order_sets_checked": 12600,
+  "archive_order_entries": 598,
+  "archive_distinct_orders": 408,
+  "proof_runs": 476,
+  "verified_prime_certificates": 454,
+  "inconclusive": 22,
+  "new_dossier_local_links_checked": 6,
+  "missing": 0,
+  "scope": "Repeated candidates; verifier rechecked each certificate, not serialized replay."
+}

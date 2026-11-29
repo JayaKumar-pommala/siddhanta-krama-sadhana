@@ -1,0 +1,18 @@
+{
+  "root_loci": 129,
+  "previous_root_loci_preserved": 102,
+  "new_root_loci": 27,
+  "previous_quote_lines_preserved": 216,
+  "public_functions_added": 22,
+  "new_modules": 5,
+  "existing_source_modules_byte_identical": 11,
+  "local_file_links_checked": 1270,
+  "broken_local_file_links_or_new_explicit_anchors": 0,
+  "technical_images": 18,
+  "unit_tests_passed": 34,
+  "existing_documentation_examples_passed": 45,
+  "root_invariant_inputs_per_power": 10004,
+  "new_direct_manuscript_folios": 0,
+  "new_early_commentary_checks": 0,
+  "hosted_ci_verified": false
+}

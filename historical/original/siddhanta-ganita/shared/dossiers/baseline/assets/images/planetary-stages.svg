@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" role="img">
+<title>Mean position and correction stages</title><desc>SS 1.53–54; 2.29, 2.38–39 | implemented and outstanding stages</desc>
+<rect width="900" height="460" rx="16" fill="#ffffff"/>
+<text x="32" y="41" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" fill="#172b3d" text-anchor="start" font-weight="600">Mean position and correction stages</text>
+<text x="32" y="67" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">SS 1.53–54; 2.29, 2.38–39 | implemented and outstanding stages</text>
+<line x1="32" y1="84" x2="868" y2="84" stroke="#d8e0e6" stroke-width="1" stroke-linecap="round"/>
+<rect x="55" y="102" width="790" height="48" rx="7" fill="#f0f7f6" stroke="#087d79"/>
+<text x="72" y="122" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#172b3d" text-anchor="start" font-weight="600">Elapsed days</text>
+<text x="290" y="131" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#536579" text-anchor="start" font-weight="400">Explicit origin + cycle counts</text>
+<line x1="450" y1="151" x2="450" y2="166" stroke="#536579" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="55" y="166" width="790" height="48" rx="7" fill="#f0f7f6" stroke="#087d79"/>
+<text x="72" y="186" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#172b3d" text-anchor="start" font-weight="600">Mean arc</text>
+<text x="290" y="195" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#536579" text-anchor="start" font-weight="400">Multiply, divide, reduce turn</text>
+<line x1="450" y1="215" x2="450" y2="230" stroke="#536579" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="55" y="230" width="790" height="48" rx="7" fill="#f0f7f6" stroke="#087d79"/>
+<text x="72" y="250" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#172b3d" text-anchor="start" font-weight="600">Kendra</text>
+<text x="290" y="259" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#536579" text-anchor="start" font-weight="400">High point minus body arc</text>
+<line x1="450" y1="279" x2="450" y2="294" stroke="#536579" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="55" y="294" width="790" height="48" rx="7" fill="#f0f7f6" stroke="#087d79"/>
+<text x="72" y="314" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#172b3d" text-anchor="start" font-weight="600">Manda magnitude</text>
+<text x="290" y="323" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#536579" text-anchor="start" font-weight="400">Periphery × J / 360; inverse</text>
+<line x1="450" y1="343" x2="450" y2="358" stroke="#536579" stroke-width="1.5" stroke-linecap="round"/>
+<rect x="55" y="358" width="790" height="48" rx="7" fill="#fff6e7" stroke="#a66b13"/>
+<text x="72" y="378" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#172b3d" text-anchor="start" font-weight="600">Full corrected graha</text>
+<text x="290" y="387" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#536579" text-anchor="start" font-weight="400">Sign / sighra / motion: open</text>
+<line x1="32" y1="423" x2="868" y2="423" stroke="#d8e0e6" stroke-width="1" stroke-linecap="round"/>
+<text x="32" y="445" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#536579" text-anchor="start" font-weight="400">Flow is an explanatory dependency map; no full planetary ephemeris or correction sequence claimed.</text>
+</svg>

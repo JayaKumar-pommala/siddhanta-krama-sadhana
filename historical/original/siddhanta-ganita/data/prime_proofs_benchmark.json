@@ -1,0 +1,1108 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "note": "Classification/count only. Separate validation outside timing. Peak traced Python allocations, not RSS. All sample proof candidates must have verified certificates; SymPy candidate selection is not a proof.",
+  "ranges": [
+    {
+      "limit": 10000000,
+      "primes": 664579,
+      "errors": 0,
+      "full": {
+        "times_seconds": [
+          0.02733002800050599,
+          0.014484594000350626,
+          0.014490413000203262
+        ],
+        "median_seconds": 0.014490413000203262
+      },
+      "segmented": {
+        "times_seconds": [
+          0.03239078000024165,
+          0.03135321900026611,
+          0.03154959299990878
+        ],
+        "median_seconds": 0.03154959299990878
+      },
+      "full_peak_bytes": 8333551,
+      "segmented_peak_bytes": 104594
+    },
+    {
+      "limit": 100000000,
+      "primes": 5761455,
+      "errors": 0,
+      "full": {
+        "times_seconds": [
+          0.30588388799969835,
+          0.28485530000034487,
+          0.288540059999832
+        ],
+        "median_seconds": 0.288540059999832
+      },
+      "segmented": {
+        "times_seconds": [
+          0.6180085669993787,
+          0.6416615279995312,
+          0.6568607569997766
+        ],
+        "median_seconds": 0.6416615279995312
+      },
+      "full_peak_bytes": 83333551,
+      "segmented_peak_bytes": 135914
+    }
+  ],
+  "high_interval": {
+    "start": 1000000000000,
+    "stop": 1000000099999,
+    "primes": 3614,
+    "errors": 0,
+    "segmented": {
+      "times_seconds": [
+        0.05701009599943063,
+        0.05600198800038925,
+        0.05575597699953505
+      ],
+      "median_seconds": 0.05600198800038925
+    },
+    "bounded_mr": {
+      "times_seconds": [
+        0.16485945400017954,
+        0.1633117339997625,
+        0.16547738499957632
+      ],
+      "median_seconds": 0.16485945400017954
+    },
+    "first_prime": 1000000000039,
+    "last_prime": 1000000099841
+  },
+  "proofs": [
+    {
+      "n": "337",
+      "old_status": "prime",
+      "old": {
+        "times_seconds": [
+          1.3541000043915119e-05,
+          4.866999915975612e-06,
+          1.6629992387606762e-06
+        ],
+        "median_seconds": 4.866999915975612e-06
+      },
+      "status": "prime",
+      "method": "bounded MR",
+      "new": {
+        "times_seconds": [
+          3.224000465706922e-06,
+          1.4720008039148524e-06,
+          9.510004019830376e-07
+        ],
+        "median_seconds": 1.4720008039148524e-06
+      },
+      "verified": false,
+      "verification": null,
+      "certificate": null
+    },
+    {
+      "n": "9999999999999999999999877",
+      "old_status": "prime",
+      "old": {
+        "times_seconds": [
+          0.0007659530001546955,
+          0.0006025880002198392,
+          0.0005866429992238409
+        ],
+        "median_seconds": 0.0006025880002198392
+      },
+      "status": "prime",
+      "method": "recursive certificate",
+      "new": {
+        "times_seconds": [
+          0.0009448929995414801,
+          0.0008989640000436339,
+          0.0008944170003815088
+        ],
+        "median_seconds": 0.0008989640000436339
+      },
+      "verified": true,
+      "verification": {
+        "times_seconds": [
+          0.0001646979999350151,
+          0.00016325599972333293,
+          0.000176255000042147,
+          0.00016359700020984747,
+          0.00017891900006361539,
+          0.00016270499963866314,
+          0.00015848799921514,
+          0.0001573370000187424,
+          0.0001814440001908224,
+          0.00016520899953320622
+        ],
+        "median_seconds": 0.00016414750007243128
+      },
+      "certificate": {
+        "n": "9999999999999999999999877",
+        "known_factor_product": "9999999999999999999999876",
+        "criterion": "square",
+        "factors": [
+          {
+            "q": "2",
+            "exponent": 2,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "3",
+            "exponent": 1,
+            "witness": 3,
+            "child": null
+          },
+          {
+            "q": "41",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "461",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "44089377987055358623",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          }
+        ]
+      }
+    },
+    {
+      "n": "999999999999999999999999999989",
+      "old_status": "prime",
+      "old": {
+        "times_seconds": [
+          0.0018539020002208417,
+          0.0018387789996268111,
+          0.0016845669997564983
+        ],
+        "median_seconds": 0.0018387789996268111
+      },
+      "status": "prime",
+      "method": "recursive certificate",
+      "new": {
+        "times_seconds": [
+          0.0013763630004177685,
+          0.0013616010000987444,
+          0.0013721559998884914
+        ],
+        "median_seconds": 0.0013721559998884914
+      },
+      "verified": true,
+      "verification": {
+        "times_seconds": [
+          0.0001688739994278876,
+          0.000166951000210247,
+          0.00016691200016794028,
+          0.00016583999968133867,
+          0.00018161299976782175,
+          0.00016605000018898863,
+          0.00016582900025241543,
+          0.00018462799926055595,
+          0.00016575900008319877,
+          0.0001673219994700048
+        ],
+        "median_seconds": 0.00016693150018909364
+      },
+      "certificate": {
+        "n": "999999999999999999999999999989",
+        "known_factor_product": "20270407232481300549328036",
+        "criterion": "square",
+        "factors": [
+          {
+            "q": "2",
+            "exponent": 2,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "11",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "460691073465484103393819",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          }
+        ]
+      }
+    },
+    {
+      "n": "9999999999999999999999999999999999999983",
+      "old_status": "inconclusive",
+      "old": {
+        "times_seconds": [
+          0.0022094969999670866,
+          0.0021848200003660168,
+          0.002170229000512336
+        ],
+        "median_seconds": 0.0021848200003660168
+      },
+      "status": "prime",
+      "method": "recursive certificate",
+      "new": {
+        "times_seconds": [
+          0.029048015000626037,
+          0.029290149999724235,
+          0.02922589399986464
+        ],
+        "median_seconds": 0.02922589399986464
+      },
+      "verified": true,
+      "verification": {
+        "times_seconds": [
+          0.00027945100009674206,
+          0.00029665700003533857,
+          0.0002758050004558754,
+          0.0002865110000129789,
+          0.00026502900072955526,
+          0.00028418800047802506,
+          0.00026212500051769894,
+          0.00026077199981955346,
+          0.0002737019995038281,
+          0.0002644579999468988
+        ],
+        "median_seconds": 0.00027475349997985177
+      },
+      "certificate": {
+        "n": "9999999999999999999999999999999999999983",
+        "known_factor_product": "1358444819767654314916579941285298",
+        "criterion": "square",
+        "factors": [
+          {
+            "q": "2",
+            "exponent": 1,
+            "witness": 5,
+            "child": null
+          },
+          {
+            "q": "7",
+            "exponent": 1,
+            "witness": 3,
+            "child": null
+          },
+          {
+            "q": "311",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "2081",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "149927568276670622397029177",
+            "exponent": 1,
+            "witness": 2,
+            "child": {
+              "n": "149927568276670622397029177",
+              "known_factor_product": "89441996134828856",
+              "criterion": "square",
+              "factors": [
+                {
+                  "q": "2",
+                  "exponent": 3,
+                  "witness": 3,
+                  "child": null
+                },
+                {
+                  "q": "769",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "2957",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "4916701379",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "n": "999999999999999999999999999999999999999999999999999999999839",
+      "old_status": "inconclusive",
+      "old": {
+        "times_seconds": [
+          0.002715709999392857,
+          0.002832195999872056,
+          0.0026780930002132664
+        ],
+        "median_seconds": 0.002715709999392857
+      },
+      "status": "inconclusive",
+      "method": "bounded proof attempt exhausted",
+      "new": {
+        "times_seconds": [
+          0.15729696000016702,
+          0.15723407099994802,
+          0.15781650899953092
+        ],
+        "median_seconds": 0.15729696000016702
+      },
+      "verified": false,
+      "verification": null,
+      "certificate": null
+    }
+  ],
+  "sample_candidates": [
+    {
+      "digits": 40,
+      "n": "3564709057769235019330224731840047492457",
+      "status": "inconclusive",
+      "seconds": 0.09189669500028685,
+      "certificate": null
+    },
+    {
+      "digits": 40,
+      "n": "6880676111852865129287564195815552608511",
+      "status": "prime",
+      "seconds": 0.0028336570003375527,
+      "certificate": {
+        "n": "6880676111852865129287564195815552608511",
+        "known_factor_product": "6880676111852865129287564195815552608510",
+        "criterion": "square",
+        "factors": [
+          {
+            "q": "2",
+            "exponent": 1,
+            "witness": 3,
+            "child": null
+          },
+          {
+            "q": "3",
+            "exponent": 1,
+            "witness": 3,
+            "child": null
+          },
+          {
+            "q": "5",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "19",
+            "exponent": 2,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "109",
+            "exponent": 1,
+            "witness": 3,
+            "child": null
+          },
+          {
+            "q": "223",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "26137936439669466339289136206771",
+            "exponent": 1,
+            "witness": 2,
+            "child": {
+              "n": "26137936439669466339289136206771",
+              "known_factor_product": "9291512395230",
+              "criterion": "cubic",
+              "factors": [
+                {
+                  "q": "2",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "3",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "5",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "13",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "19",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "43",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "47",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "101",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "6143",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "digits": 40,
+      "n": "8028198418660090884511933055941150127509",
+      "status": "prime",
+      "seconds": 0.003963619000387553,
+      "certificate": {
+        "n": "8028198418660090884511933055941150127509",
+        "known_factor_product": "24035011028229036151954317411004548",
+        "criterion": "square",
+        "factors": [
+          {
+            "q": "2",
+            "exponent": 2,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "3",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "11",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "182083416880523001151169071295489",
+            "exponent": 1,
+            "witness": 2,
+            "child": {
+              "n": "182083416880523001151169071295489",
+              "known_factor_product": "99322077239499901948928",
+              "criterion": "square",
+              "factors": [
+                {
+                  "q": "2",
+                  "exponent": 10,
+                  "witness": 3,
+                  "child": null
+                },
+                {
+                  "q": "13",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "7461093542630701769",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "digits": 40,
+      "n": "6224148966764424790143392434431678536137",
+      "status": "inconclusive",
+      "seconds": 0.08966769800008478,
+      "certificate": null
+    },
+    {
+      "digits": 40,
+      "n": "6345233191975241045523981022747591903267",
+      "status": "prime",
+      "seconds": 0.006396222000148555,
+      "certificate": {
+        "n": "6345233191975241045523981022747591903267",
+        "known_factor_product": "15431277263900993075086348801530162",
+        "criterion": "square",
+        "factors": [
+          {
+            "q": "2",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "3",
+            "exponent": 1,
+            "witness": 7,
+            "child": null
+          },
+          {
+            "q": "2571879543983498845847724800255027",
+            "exponent": 1,
+            "witness": 2,
+            "child": {
+              "n": "2571879543983498845847724800255027",
+              "known_factor_product": "1371052175836105391642",
+              "criterion": "square",
+              "factors": [
+                {
+                  "q": "2",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "13",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "73",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "722366794434196729",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "digits": 40,
+      "n": "8756744833950160193599367275003553320211",
+      "status": "prime",
+      "seconds": 0.022080073000324774,
+      "certificate": {
+        "n": "8756744833950160193599367275003553320211",
+        "known_factor_product": "23313900616536579250990",
+        "criterion": "square",
+        "factors": [
+          {
+            "q": "2",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "5",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "17",
+            "exponent": 1,
+            "witness": 3,
+            "child": null
+          },
+          {
+            "q": "1621",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          },
+          {
+            "q": "84602462592214607",
+            "exponent": 1,
+            "witness": 2,
+            "child": null
+          }
+        ]
+      }
+    },
+    {
+      "digits": 60,
+      "n": "375920815963646766688545743317304966394859163370872237413319",
+      "status": "inconclusive",
+      "seconds": 0.10354012900006637,
+      "certificate": null
+    },
+    {
+      "digits": 60,
+      "n": "456593117208045589813293475767094246896386184435431819278591",
+      "status": "inconclusive",
+      "seconds": 0.11854712900003506,
+      "certificate": null
+    },
+    {
+      "digits": 60,
+      "n": "883649194673250788118371350958344549582604055010407644189731",
+      "status": "inconclusive",
+      "seconds": 0.1686827120001908,
+      "certificate": null
+    },
+    {
+      "digits": 60,
+      "n": "198670936371383348493673398288881878955577551127266286873791",
+      "status": "inconclusive",
+      "seconds": 0.1457117489999291,
+      "certificate": null
+    },
+    {
+      "digits": 60,
+      "n": "565600715072241986543677472874069210275897538068585910935167",
+      "status": "inconclusive",
+      "seconds": 0.1637326469999607,
+      "certificate": null
+    },
+    {
+      "digits": 60,
+      "n": "200616486903300357179859988679243007509545261005853005883579",
+      "status": "inconclusive",
+      "seconds": 0.17632699299974774,
+      "certificate": null
+    },
+    {
+      "digits": 80,
+      "n": "75855720611594487212182916235652713386436214745583852883877392008445094917504433",
+      "status": "inconclusive",
+      "seconds": 0.22151370400024462,
+      "certificate": null
+    },
+    {
+      "digits": 80,
+      "n": "72145170700451368352236825684942265072186494670324131709889001100800086956192797",
+      "status": "inconclusive",
+      "seconds": 0.20671737199972995,
+      "certificate": null
+    },
+    {
+      "digits": 80,
+      "n": "93679393966696661702167924848449682597538299734676562051435465960025661761059399",
+      "status": "inconclusive",
+      "seconds": 0.1773570249997647,
+      "certificate": null
+    },
+    {
+      "digits": 80,
+      "n": "50072200132996433920702573675519021788609495817195267899396188305840453838054549",
+      "status": "inconclusive",
+      "seconds": 0.18132697400051256,
+      "certificate": null
+    },
+    {
+      "digits": 80,
+      "n": "57482273439845450190371043277387062261539657480646050912995996374517805245399969",
+      "status": "inconclusive",
+      "seconds": 0.22084652400008054,
+      "certificate": null
+    },
+    {
+      "digits": 80,
+      "n": "46498660092167394611868212379692178249582135847593519309684732810143210735397497",
+      "status": "inconclusive",
+      "seconds": 0.17199180500028888,
+      "certificate": null
+    }
+  ],
+  "structured_generation": [
+    {
+      "digits": 60,
+      "n": "100000000000000000619999999999999999999829999999999999998947",
+      "timing": {
+        "times_seconds": [
+          0.002193332999922859,
+          0.0018144719997508219,
+          0.0016503950000696932
+        ],
+        "median_seconds": 0.0018144719997508219
+      },
+      "verification": {
+        "times_seconds": [
+          0.0003430360002312227,
+          0.00034175399923697114,
+          0.00032353700044041034,
+          0.00033706800059007946,
+          0.0003196910001861397,
+          0.00031478399978368543,
+          0.0003292559995315969,
+          0.00031434300035471097,
+          0.00031362299978354713,
+          0.00033530500058986945
+        ],
+        "median_seconds": 0.0003263964999860036
+      },
+      "certificate": {
+        "n": "100000000000000000619999999999999999999829999999999999998947",
+        "known_factor_product": "9999999999999999999999999999999999999983",
+        "criterion": "square",
+        "factors": [
+          {
+            "q": "9999999999999999999999999999999999999983",
+            "exponent": 1,
+            "witness": 2,
+            "child": {
+              "n": "9999999999999999999999999999999999999983",
+              "known_factor_product": "1358444819767654314916579941285298",
+              "criterion": "square",
+              "factors": [
+                {
+                  "q": "2",
+                  "exponent": 1,
+                  "witness": 5,
+                  "child": null
+                },
+                {
+                  "q": "7",
+                  "exponent": 1,
+                  "witness": 3,
+                  "child": null
+                },
+                {
+                  "q": "311",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "2081",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": null
+                },
+                {
+                  "q": "149927568276670622397029177",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": {
+                    "n": "149927568276670622397029177",
+                    "known_factor_product": "89441996134828856",
+                    "criterion": "square",
+                    "factors": [
+                      {
+                        "q": "2",
+                        "exponent": 3,
+                        "witness": 3,
+                        "child": null
+                      },
+                      {
+                        "q": "769",
+                        "exponent": 1,
+                        "witness": 2,
+                        "child": null
+                      },
+                      {
+                        "q": "2957",
+                        "exponent": 1,
+                        "witness": 2,
+                        "child": null
+                      },
+                      {
+                        "q": "4916701379",
+                        "exponent": 1,
+                        "witness": 2,
+                        "child": null
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "digits": 100,
+      "n": "1000000000000000000000000000000000000026900000000000238505329999999999999999889379999999999594925643",
+      "timing": {
+        "times_seconds": [
+          0.00708561000010377,
+          0.0070866229998500785,
+          0.006801222999456513
+        ],
+        "median_seconds": 0.00708561000010377
+      },
+      "verification": {
+        "times_seconds": [
+          0.0005540040001505986,
+          0.0005070530005468754,
+          0.0005159069996807375,
+          0.0004889259998890338,
+          0.0004968180001014844,
+          0.00048472999969817465,
+          0.0004989719991499442,
+          0.0005073440006526653,
+          0.0005023570001867483,
+          0.0004915099998470396
+        ],
+        "median_seconds": 0.0005006644996683463
+      },
+      "certificate": {
+        "n": "1000000000000000000000000000000000000026900000000000238505329999999999999999889379999999999594925643",
+        "known_factor_product": "100000000000000000619999999999999999999829999999999999998947",
+        "criterion": "square",
+        "factors": [
+          {
+            "q": "100000000000000000619999999999999999999829999999999999998947",
+            "exponent": 1,
+            "witness": 2,
+            "child": {
+              "n": "100000000000000000619999999999999999999829999999999999998947",
+              "known_factor_product": "9999999999999999999999999999999999999983",
+              "criterion": "square",
+              "factors": [
+                {
+                  "q": "9999999999999999999999999999999999999983",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": {
+                    "n": "9999999999999999999999999999999999999983",
+                    "known_factor_product": "1358444819767654314916579941285298",
+                    "criterion": "square",
+                    "factors": [
+                      {
+                        "q": "2",
+                        "exponent": 1,
+                        "witness": 5,
+                        "child": null
+                      },
+                      {
+                        "q": "7",
+                        "exponent": 1,
+                        "witness": 3,
+                        "child": null
+                      },
+                      {
+                        "q": "311",
+                        "exponent": 1,
+                        "witness": 2,
+                        "child": null
+                      },
+                      {
+                        "q": "2081",
+                        "exponent": 1,
+                        "witness": 2,
+                        "child": null
+                      },
+                      {
+                        "q": "149927568276670622397029177",
+                        "exponent": 1,
+                        "witness": 2,
+                        "child": {
+                          "n": "149927568276670622397029177",
+                          "known_factor_product": "89441996134828856",
+                          "criterion": "square",
+                          "factors": [
+                            {
+                              "q": "2",
+                              "exponent": 3,
+                              "witness": 3,
+                              "child": null
+                            },
+                            {
+                              "q": "769",
+                              "exponent": 1,
+                              "witness": 2,
+                              "child": null
+                            },
+                            {
+                              "q": "2957",
+                              "exponent": 1,
+                              "witness": 2,
+                              "child": null
+                            },
+                            {
+                              "q": "4916701379",
+                              "exponent": 1,
+                              "witness": 2,
+                              "child": null
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "digits": 180,
+      "n": "100000000000000000000000000000000000000000000000000000000000000000000000000000906999999998676333888899994311520758725154800000023841150459690009661239309753696399999965840079474191",
+      "timing": {
+        "times_seconds": [
+          0.08269560799999454,
+          0.0862591249997422,
+          0.08423247300015646
+        ],
+        "median_seconds": 0.08423247300015646
+      },
+      "verification": {
+        "times_seconds": [
+          0.0017080529996746918,
+          0.0014304249998531304,
+          0.0014807099996687612,
+          0.0014088819998505642,
+          0.0013828629998897668,
+          0.0014351209993037628,
+          0.001320508999924641,
+          0.0012999979999221978,
+          0.001331315000243194,
+          0.0013076499999442603
+        ],
+        "median_seconds": 0.0013958724998701655
+      },
+      "certificate": {
+        "n": "100000000000000000000000000000000000000000000000000000000000000000000000000000906999999998676333888899994311520758725154800000023841150459690009661239309753696399999965840079474191",
+        "known_factor_product": "1000000000000000000000000000000000000026900000000000238505329999999999999999889379999999999594925643",
+        "criterion": "square",
+        "factors": [
+          {
+            "q": "1000000000000000000000000000000000000026900000000000238505329999999999999999889379999999999594925643",
+            "exponent": 1,
+            "witness": 2,
+            "child": {
+              "n": "1000000000000000000000000000000000000026900000000000238505329999999999999999889379999999999594925643",
+              "known_factor_product": "100000000000000000619999999999999999999829999999999999998947",
+              "criterion": "square",
+              "factors": [
+                {
+                  "q": "100000000000000000619999999999999999999829999999999999998947",
+                  "exponent": 1,
+                  "witness": 2,
+                  "child": {
+                    "n": "100000000000000000619999999999999999999829999999999999998947",
+                    "known_factor_product": "9999999999999999999999999999999999999983",
+                    "criterion": "square",
+                    "factors": [
+                      {
+                        "q": "9999999999999999999999999999999999999983",
+                        "exponent": 1,
+                        "witness": 2,
+                        "child": {
+                          "n": "9999999999999999999999999999999999999983",
+                          "known_factor_product": "1358444819767654314916579941285298",
+                          "criterion": "square",
+                          "factors": [
+                            {
+                              "q": "2",
+                              "exponent": 1,
+                              "witness": 5,
+                              "child": null
+                            },
+                            {
+                              "q": "7",
+                              "exponent": 1,
+                              "witness": 3,
+                              "child": null
+                            },
+                            {
+                              "q": "311",
+                              "exponent": 1,
+                              "witness": 2,
+                              "child": null
+                            },
+                            {
+                              "q": "2081",
+                              "exponent": 1,
+                              "witness": 2,
+                              "child": null
+                            },
+                            {
+                              "q": "149927568276670622397029177",
+                              "exponent": 1,
+                              "witness": 2,
+                              "child": {
+                                "n": "149927568276670622397029177",
+                                "known_factor_product": "89441996134828856",
+                                "criterion": "square",
+                                "factors": [
+                                  {
+                                    "q": "2",
+                                    "exponent": 3,
+                                    "witness": 3,
+                                    "child": null
+                                  },
+                                  {
+                                    "q": "769",
+                                    "exponent": 1,
+                                    "witness": 2,
+                                    "child": null
+                                  },
+                                  {
+                                    "q": "2957",
+                                    "exponent": 1,
+                                    "witness": 2,
+                                    "child": null
+                                  },
+                                  {
+                                    "q": "4916701379",
+                                    "exponent": 1,
+                                    "witness": 2,
+                                    "child": null
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "sc_cycle": 25,
+  "unit_tests_passed": 303,
+  "documentation_checks_passed": 45,
+  "benchmark_occurrences": 3056131,
+  "independently_checked_pass_occurrences": 174947,
+  "observed_errors": 0,
+  "lookup_pairwise_comparisons": 120120,
+  "sevenfold_cross_representation_comparisons": 89352,
+  "small_bitmap_status_comparisons": 1000001,
+  "previous_python_source_modules_preserved": 70,
+  "historical_gate_promotions": 0,
+  "scope": "uint64; exact through configured B\u00b2; candidate above; no new primality predicate; prior defaults unchanged"
+}

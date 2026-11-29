@@ -1,0 +1,60 @@
+{
+  "batch_id": "ONDEMAND-06-S",
+  "worker": "S",
+  "mode": "proposal_only",
+  "visible_baseline_ledger_sha256": "6930b0237aeb1523887b0ffdd9beb89dda1796c0166cfa4556758042ff91b0a8",
+  "candidate_inventory_records": [
+    {
+      "locus_id": "LIL-100",
+      "status": "PARTIAL",
+      "kind": "electronic_numeric_inconsistency",
+      "displayed": "२_९",
+      "calculated": "128/9",
+      "evidence": "A-ondemand-06.md#lil-100",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2"
+    },
+    {
+      "locus_id": "LIL-102",
+      "status": "PARTIAL",
+      "kind": "electronic_numeric_inconsistency",
+      "displayed": "५९६",
+      "calculated": "576",
+      "evidence": "A-ondemand-06.md#lil-102",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2"
+    },
+    {
+      "locus_id": "LIL-099",
+      "status": "PARTIAL",
+      "kind": "electronic_ratio_field",
+      "displayed": "१_२",
+      "calculated": "2",
+      "evidence": "A-ondemand-06.md#lil-099",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2"
+    },
+    {
+      "locus_id": "LIL-188",
+      "status": "PARTIAL",
+      "kind": "commentary_interpolation_report",
+      "locator": "printed p.90 after local 117",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "evidence": "S-ondemand-06.md#textual-issues"
+    },
+    {
+      "id": "SUP-PCL-056",
+      "status": "PARTIAL",
+      "kind": "supplementary_commentary_rule",
+      "locator": "printed pp.93–94, supplementary प.56",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "evidence": "S-ondemand-06.md#supplementary-circle-construction"
+    },
+    {
+      "id": "SUP-PCL-042-043",
+      "status": "PARTIAL",
+      "kind": "supplementary_commentary_rule",
+      "locator": "printed p.68, supplementary प.42–43",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "evidence": "S-ondemand-06.md#additional-supplementary-gold-rule"
+    }
+  ],
+  "note": "No handwritten folio evidence; no gate promotion. Ingest with exact current ledger reconciliation."
+}

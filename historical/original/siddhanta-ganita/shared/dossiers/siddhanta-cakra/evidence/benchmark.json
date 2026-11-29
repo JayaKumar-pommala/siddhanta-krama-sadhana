@@ -1,0 +1,39 @@
+{
+  "inputs": 18,
+  "order_entries": 598,
+  "distinct_parent_order_pairs": 408,
+  "prime_cutoff": 100000,
+  "block_size": 128,
+  "blocks": 75,
+  "prep_seconds": 0.0037285099997461657,
+  "timings": {
+    "direct": {
+      "seconds": [
+        0.42125823500009574,
+        0.41984702500030835,
+        0.41698481399998855
+      ],
+      "median_seconds": 0.41984702500030835
+    },
+    "grouped": {
+      "seconds": [
+        0.1153183739997985,
+        0.11453546400025516,
+        0.11296275200038508
+      ],
+      "median_seconds": 0.11453546400025516
+    },
+    "grouped_deduplicated": {
+      "seconds": [
+        0.07876949599994987,
+        0.07993980099945475,
+        0.07691204899947479
+      ],
+      "median_seconds": 0.07876949599994987
+    }
+  },
+  "eligible_probable_child_rows": 98,
+  "inputs_with_eligible_child": 17,
+  "exact_residual_discrepancies": 0,
+  "scope": "top-level orders only; no curve generation, recursive proofs or primality certificate timing. Direct control strips all primes through bound, without Cycle 23 early termination."
+}

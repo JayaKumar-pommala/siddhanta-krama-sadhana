@@ -1,0 +1,439 @@
+{
+  "scope": "classification only; no factor recovery; decimal conversion, FFI, preparation included; standalone median of 3 batches; range 1 pass with sieve validation",
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+    "gcc": "gcc (Debian 14.2.0-19) 14.2.0",
+    "gmp": "6.3.0"
+  },
+  "derived_exclusive_limit": "18446744073709551616",
+  "modern_exclusive_limit": "3317044064679887385961981",
+  "standalone": [
+    {
+      "n": "9999999967",
+      "prime": true,
+      "timings": {
+        "cycle14_python": {
+          "median_us": 3141.506,
+          "samples_us": [
+            11819.716,
+            3141.506,
+            2900.012
+          ],
+          "calls_per_batch": 1
+        },
+        "cycle14_c_gmp": {
+          "median_us": 208.692,
+          "samples_us": [
+            377.871,
+            208.692,
+            193.081
+          ],
+          "calls_per_batch": 1
+        },
+        "bounded_mr_python": {
+          "median_us": 25.503246999999998,
+          "samples_us": [
+            25.425245999999998,
+            26.040502,
+            25.503246999999998
+          ],
+          "calls_per_batch": 1000
+        },
+        "bounded_mr_c_gmp": {
+          "median_us": 3.2918960000000004,
+          "samples_us": [
+            3.827194,
+            3.2918960000000004,
+            2.986958
+          ],
+          "calls_per_batch": 1000
+        }
+      }
+    },
+    {
+      "n": "999999999989",
+      "prime": true,
+      "timings": {
+        "cycle14_python": {
+          "median_us": 15212.168,
+          "samples_us": [
+            18541.014,
+            15212.168,
+            13884.455
+          ],
+          "calls_per_batch": 1
+        },
+        "cycle14_c_gmp": {
+          "median_us": 1254.676,
+          "samples_us": [
+            1393.198,
+            1195.372,
+            1254.676
+          ],
+          "calls_per_batch": 1
+        },
+        "bounded_mr_python": {
+          "median_us": 30.650899000000003,
+          "samples_us": [
+            30.188678,
+            30.650899000000003,
+            32.295328
+          ],
+          "calls_per_batch": 1000
+        },
+        "bounded_mr_c_gmp": {
+          "median_us": 3.5118560000000003,
+          "samples_us": [
+            3.543184,
+            3.389703,
+            3.5118560000000003
+          ],
+          "calls_per_batch": 1000
+        }
+      }
+    },
+    {
+      "n": "99999999999973",
+      "prime": true,
+      "timings": {
+        "cycle14_python": {
+          "median_us": 72702.099,
+          "samples_us": [
+            79122.276,
+            71396.724,
+            72702.099
+          ],
+          "calls_per_batch": 1
+        },
+        "cycle14_c_gmp": {
+          "median_us": 7530.801,
+          "samples_us": [
+            7957.518,
+            7497.997,
+            7530.801
+          ],
+          "calls_per_batch": 1
+        },
+        "bounded_mr_python": {
+          "median_us": 36.263015,
+          "samples_us": [
+            37.849318,
+            36.263015,
+            35.082767
+          ],
+          "calls_per_batch": 1000
+        },
+        "bounded_mr_c_gmp": {
+          "median_us": 3.7503490000000004,
+          "samples_us": [
+            3.582567,
+            4.037751,
+            3.7503490000000004
+          ],
+          "calls_per_batch": 1000
+        }
+      }
+    },
+    {
+      "n": "9999999999999937",
+      "prime": true,
+      "timings": {
+        "cycle14_python": {
+          "median_us": 361746.119,
+          "samples_us": [
+            398273.451,
+            356125.697,
+            361746.119
+          ],
+          "calls_per_batch": 1
+        },
+        "cycle14_c_gmp": {
+          "median_us": 33195.997,
+          "samples_us": [
+            34704.011,
+            33195.997,
+            30238.91
+          ],
+          "calls_per_batch": 1
+        },
+        "bounded_mr_python": {
+          "median_us": 43.219502,
+          "samples_us": [
+            42.979542,
+            43.219502,
+            46.707137
+          ],
+          "calls_per_batch": 1000
+        },
+        "bounded_mr_c_gmp": {
+          "median_us": 5.06776,
+          "samples_us": [
+            5.06776,
+            5.125138,
+            4.983135
+          ],
+          "calls_per_batch": 1000
+        }
+      }
+    },
+    {
+      "n": "999999999999999989",
+      "prime": true,
+      "timings": {
+        "cycle14_python": {
+          "median_us": 2190015.528,
+          "samples_us": [
+            2278970.663,
+            2190015.528,
+            2183384.571
+          ],
+          "calls_per_batch": 1
+        },
+        "cycle14_c_gmp": {
+          "median_us": 268253.365,
+          "samples_us": [
+            287188.598,
+            268253.365,
+            247969.566
+          ],
+          "calls_per_batch": 1
+        },
+        "bounded_mr_python": {
+          "median_us": 49.993148999999995,
+          "samples_us": [
+            49.993148999999995,
+            51.456281000000004,
+            48.518101
+          ],
+          "calls_per_batch": 1000
+        },
+        "bounded_mr_c_gmp": {
+          "median_us": 4.379301000000001,
+          "samples_us": [
+            4.495453,
+            4.379301000000001,
+            4.155045
+          ],
+          "calls_per_batch": 1000
+        }
+      }
+    },
+    {
+      "n": "18446744073709551557",
+      "prime": true,
+      "timings": {
+        "cycle14_c_gmp": {
+          "median_us": 707366.862,
+          "samples_us": [
+            700882.274,
+            707366.862,
+            751209.414
+          ],
+          "calls_per_batch": 1
+        },
+        "bounded_mr_python": {
+          "median_us": 62.512935,
+          "samples_us": [
+            62.512935,
+            61.379443,
+            67.11957000000001
+          ],
+          "calls_per_batch": 1000
+        },
+        "bounded_mr_c_gmp": {
+          "median_us": 4.977915,
+          "samples_us": [
+            4.977915,
+            4.559426,
+            5.384644000000001
+          ],
+          "calls_per_batch": 1000
+        }
+      }
+    },
+    {
+      "n": "341550071728321",
+      "prime": false,
+      "timings": {
+        "cycle14_python": {
+          "median_us": 111588.293,
+          "samples_us": [
+            111588.293,
+            109835.416,
+            111763.346
+          ],
+          "calls_per_batch": 1
+        },
+        "cycle14_c_gmp": {
+          "median_us": 11087.135,
+          "samples_us": [
+            11087.135,
+            10500.731,
+            11880.06
+          ],
+          "calls_per_batch": 1
+        },
+        "bounded_mr_python": {
+          "median_us": 20.241155,
+          "samples_us": [
+            20.720377,
+            20.083420999999998,
+            20.241155
+          ],
+          "calls_per_batch": 1000
+        },
+        "bounded_mr_c_gmp": {
+          "median_us": 2.9964899999999997,
+          "samples_us": [
+            2.9964899999999997,
+            2.6149630000000004,
+            3.0894470000000003
+          ],
+          "calls_per_batch": 1000
+        }
+      }
+    },
+    {
+      "n": "100001880003211",
+      "prime": false,
+      "timings": {
+        "cycle14_python": {
+          "median_us": 79199.465,
+          "samples_us": [
+            80300.944,
+            79199.465,
+            78673.622
+          ],
+          "calls_per_batch": 1
+        },
+        "cycle14_c_gmp": {
+          "median_us": 7914.569,
+          "samples_us": [
+            9412.638,
+            7914.569,
+            7369.838
+          ],
+          "calls_per_batch": 1
+        },
+        "bounded_mr_python": {
+          "median_us": 5.076784,
+          "samples_us": [
+            5.156374,
+            5.076784,
+            4.982672
+          ],
+          "calls_per_batch": 1000
+        },
+        "bounded_mr_c_gmp": {
+          "median_us": 1.1819819999999999,
+          "samples_us": [
+            1.1819819999999999,
+            1.156197,
+            1.2362819999999999
+          ],
+          "calls_per_batch": 1000
+        }
+      }
+    },
+    {
+      "n": "1000006000009",
+      "prime": false,
+      "timings": {
+        "cycle14_python": {
+          "median_us": 0.253494,
+          "samples_us": [
+            0.367959,
+            0.25154,
+            0.253494
+          ],
+          "calls_per_batch": 1000
+        },
+        "cycle14_c_gmp": {
+          "median_us": 0.620162,
+          "samples_us": [
+            0.710361,
+            0.595697,
+            0.620162
+          ],
+          "calls_per_batch": 1000
+        },
+        "bounded_mr_python": {
+          "median_us": 5.841769,
+          "samples_us": [
+            5.596434,
+            5.841769,
+            8.344489
+          ],
+          "calls_per_batch": 1000
+        },
+        "bounded_mr_c_gmp": {
+          "median_us": 1.4753669999999999,
+          "samples_us": [
+            1.4753669999999999,
+            1.2044169999999998,
+            2.4303209999999997
+          ],
+          "calls_per_batch": 1000
+        }
+      }
+    },
+    {
+      "n": "999999999999999999",
+      "prime": false,
+      "timings": {
+        "cycle14_python": {
+          "median_us": 0.18734299999999998,
+          "samples_us": [
+            0.20144399999999998,
+            0.174091,
+            0.18734299999999998
+          ],
+          "calls_per_batch": 1000
+        },
+        "cycle14_c_gmp": {
+          "median_us": 0.5893550000000001,
+          "samples_us": [
+            0.5893550000000001,
+            0.5878519999999999,
+            0.621776
+          ],
+          "calls_per_batch": 1000
+        },
+        "bounded_mr_python": {
+          "median_us": 0.18166300000000002,
+          "samples_us": [
+            0.18166300000000002,
+            0.161081,
+            0.18293
+          ],
+          "calls_per_batch": 1000
+        },
+        "bounded_mr_c_gmp": {
+          "median_us": 0.787149,
+          "samples_us": [
+            0.70152,
+            0.787149,
+            0.921947
+          ],
+          "calls_per_batch": 1000
+        }
+      }
+    }
+  ],
+  "range_limit": 1000000,
+  "range_results": {
+    "cycle14_c_gmp": {
+      "elapsed_s_including_validation": 1.9095198120000418,
+      "primes": 78498,
+      "composites": 921501,
+      "errors": 0
+    },
+    "bounded_mr_c_gmp": {
+      "elapsed_s_including_validation": 0.9414439160000256,
+      "primes": 78498,
+      "composites": 921501,
+      "errors": 0
+    }
+  }
+}

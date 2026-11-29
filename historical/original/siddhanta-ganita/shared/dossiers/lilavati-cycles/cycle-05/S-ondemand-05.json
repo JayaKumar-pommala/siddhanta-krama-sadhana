@@ -1,0 +1,234 @@
+{
+  "batch_id": "ONDEMAND-05-S",
+  "worker": "S",
+  "mode": "proposal_only",
+  "visible_baseline_ledger_sha256": "6930b0237aeb1523887b0ffdd9beb89dda1796c0166cfa4556758042ff91b0a8",
+  "candidate_gate_reviews": [
+    {
+      "locus_id": "LIL-082",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 82; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-083",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 83; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-085",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 85; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-088",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 88; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-089",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 89; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-090",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 90; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-091",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 91; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-092",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 92; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-093",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 93; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-177",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 177; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-180",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 180; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-181",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 181; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-182",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 182; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-183",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 183; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-184",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 184; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-185",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 185; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-267",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 267; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-270",
+      "gate_names": [
+        "early_commentary",
+        "textual_variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-05.md#findings",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "continuous locus 270; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    }
+  ],
+  "validation": {
+    "accessible_overlay_tests": 93,
+    "new_test_methods": 9,
+    "new_parameter_cases": {
+      "interest": 1100,
+      "equal_interest": 512,
+      "exchange": 729,
+      "scaled_geometry": 50
+    }
+  }
+}

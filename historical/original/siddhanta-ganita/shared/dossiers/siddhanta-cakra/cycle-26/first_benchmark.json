@@ -1,0 +1,1747 @@
+{
+  "seed": 260071,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "results": {
+    "fresh_random_u64": {
+      "count": 1000000,
+      "known_primes": 23366,
+      "sha256_native_u64": "f8e517a3a3795b5bbc0a3cedecb1a34b63304e62f4860cf35401263edc0b6090",
+      "validation_seconds": 1.7226161110011162,
+      "independently_checked_pass_occurrences": 23366,
+      "distinct_passes_validated": 23366,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.08483629600232234,
+          "runs": [
+            0.08407236299899523,
+            0.08686241199757205,
+            0.08483629600232234,
+            0.08385029599958216,
+            0.08694460600236198
+          ],
+          "passes": 23366,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adjacent": {
+          "seconds": 0.08591515899752267,
+          "runs": [
+            0.09032151399878785,
+            0.08550575600020238,
+            0.1012899359993753,
+            0.08407899899975746,
+            0.08591515899752267
+          ],
+          "passes": 23366,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "cache": {
+          "seconds": 0.09306499699960114,
+          "runs": [
+            0.09306499699960114,
+            0.09171327500007465,
+            0.13306030500098132,
+            0.09876368299956084,
+            0.0909640150021005
+          ],
+          "passes": 23366,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression": {
+          "seconds": 0.08414415799779817,
+          "runs": [
+            0.08974788599880412,
+            0.08217059999878984,
+            0.08398354800010566,
+            0.08414415799779817,
+            0.0848480299973744
+          ],
+          "passes": 23366,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adaptive": {
+          "seconds": 0.086339522000344,
+          "runs": [
+            0.08662873999855947,
+            0.086339522000344,
+            0.08355478900193702,
+            0.08581926099941484,
+            0.09290098899873556
+          ],
+          "passes": 23366,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "staged": {
+          "seconds": 0.08834412799842539,
+          "runs": [
+            0.09112063999782549,
+            0.08814651200009394,
+            0.08834412799842539,
+            0.0862700979996589,
+            0.10790503899988835
+          ],
+          "passes": 23366,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression_bits": {
+          "seconds": 0.08677627599900006,
+          "runs": [
+            0.09036367299995618,
+            0.08427371499783476,
+            0.08677627599900006,
+            0.08330383599968627,
+            0.10291580500052078
+          ],
+          "passes": 23366,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.2327327390012215,
+          "runs": [
+            0.24107638299756218,
+            0.23104382900055498,
+            0.23162973500075168,
+            0.2327327390012215,
+            0.25275643300119555
+          ],
+          "passes": 23366,
+          "exact": 4,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.14914838499680627,
+          "runs": [
+            0.14914838499680627,
+            0.2242664559998957,
+            0.14576428700092947,
+            0.14751470400005928,
+            0.15599474900227506
+          ],
+          "passes": 23366,
+          "exact": 23366,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "fresh_odd_u64": {
+      "count": 1000000,
+      "known_primes": 45731,
+      "sha256_native_u64": "ac1a9c3ceac6efbc487464a958eee28c7545f6d19c62a76d420fc96845026009",
+      "validation_seconds": 3.357793226998183,
+      "independently_checked_pass_occurrences": 45731,
+      "distinct_passes_validated": 45731,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.15398970599926542,
+          "runs": [
+            0.15483556300023338,
+            0.1536310039991804,
+            0.15398970599926542,
+            0.15528886999891256,
+            0.1537450380019436
+          ],
+          "passes": 45731,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adjacent": {
+          "seconds": 0.15832703600244713,
+          "runs": [
+            0.15165311099917744,
+            0.15835286299989093,
+            0.15559753799971077,
+            0.17620656800136203,
+            0.15832703600244713
+          ],
+          "passes": 45731,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "cache": {
+          "seconds": 0.16530340800090926,
+          "runs": [
+            0.16530340800090926,
+            0.16065635699851555,
+            0.16231594599958044,
+            0.16559724800026743,
+            0.18378446600036114
+          ],
+          "passes": 45731,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression": {
+          "seconds": 0.15509322499929112,
+          "runs": [
+            0.1609302500000922,
+            0.16027391700117732,
+            0.15135315400038962,
+            0.1516465929998958,
+            0.15509322499929112
+          ],
+          "passes": 45731,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adaptive": {
+          "seconds": 0.1550357760024781,
+          "runs": [
+            0.17851934599821107,
+            0.15465979399959906,
+            0.15412080399983097,
+            0.15839254100137623,
+            0.1550357760024781
+          ],
+          "passes": 45731,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "staged": {
+          "seconds": 0.15553078599987202,
+          "runs": [
+            0.17339842300134478,
+            0.15553078599987202,
+            0.1544961190011236,
+            0.1539247679975233,
+            0.16499405200011097
+          ],
+          "passes": 45731,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression_bits": {
+          "seconds": 0.15337102700141259,
+          "runs": [
+            0.17591508100304054,
+            0.15337102700141259,
+            0.15146034799909103,
+            0.15069597299952875,
+            0.17150471399872913
+          ],
+          "passes": 45731,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.4345949739981734,
+          "runs": [
+            0.43691951999790035,
+            0.4345949739981734,
+            0.4315335779974703,
+            0.4448053269989032,
+            0.4248529790020257
+          ],
+          "passes": 45731,
+          "exact": 7,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.2854006150009809,
+          "runs": [
+            0.2835372009976709,
+            0.2926660119992448,
+            0.27688250400024117,
+            0.2854006150009809,
+            0.30026439699940966
+          ],
+          "passes": 45731,
+          "exact": 45731,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "dense_small": {
+      "count": 1000000,
+      "known_primes": 78498,
+      "sha256_native_u64": "22bfd6d2627e40db8748b193e7d32519f8c328a780d8aebb9ca6d800dc206b9d",
+      "validation_seconds": 0.29193049400055315,
+      "independently_checked_pass_occurrences": 78498,
+      "distinct_passes_validated": 78498,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.0017395050017512403,
+          "runs": [
+            0.0019664179999381304,
+            0.0017395050017512403,
+            0.001463343000068562,
+            0.0016632539991405793,
+            0.0020454850018722937
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adjacent": {
+          "seconds": 0.0029921870009275153,
+          "runs": [
+            0.0032977490009216126,
+            0.0027544040021894034,
+            0.002799907000735402,
+            0.0029921870009275153,
+            0.0033222069978364743
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "cache": {
+          "seconds": 0.007395734999590786,
+          "runs": [
+            0.009002951002912596,
+            0.008167264997609891,
+            0.007395734999590786,
+            0.006314900998404482,
+            0.005688645000191173
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression": {
+          "seconds": 0.0049652519992378075,
+          "runs": [
+            0.0049652519992378075,
+            0.004348563998064492,
+            0.006587077998119639,
+            0.0051585619985417,
+            0.004912976000923663
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adaptive": {
+          "seconds": 0.005583475998719223,
+          "runs": [
+            0.00592315800167853,
+            0.005573929000092903,
+            0.005787658999906853,
+            0.005583475998719223,
+            0.0039877390008769
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "staged": {
+          "seconds": 0.0024995469975692686,
+          "runs": [
+            0.002508754998416407,
+            0.0021236600005067885,
+            0.0027952099990216084,
+            0.0024995469975692686,
+            0.0023211330008052755
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression_bits": {
+          "seconds": 0.005794294000224909,
+          "runs": [
+            0.006624080997426063,
+            0.005465387002914213,
+            0.005794294000224909,
+            0.0058486039997660555,
+            0.0056739280007604975
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.1531686490016,
+          "runs": [
+            0.1531686490016,
+            0.19028803300170694,
+            0.14813351599877933,
+            0.17694469799971557,
+            0.13722271000006003
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.14380927299862378,
+          "runs": [
+            0.13926995899964822,
+            0.14380927299862378,
+            0.16509351399872685,
+            0.20310454599894,
+            0.1342899209994357
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "large_consecutive": {
+      "count": 1000000,
+      "known_primes": 24280,
+      "sha256_native_u64": "97ab13fcfc2817b8c5223ea5b516b6df74153b84bd5f2a4d4500db32bef45595",
+      "validation_seconds": 1.3731334169970069,
+      "independently_checked_pass_occurrences": 24280,
+      "distinct_passes_validated": 24280,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.07443205999879865,
+          "runs": [
+            0.07406047599943122,
+            0.07443205999879865,
+            0.0782758150016889,
+            0.07187354599955142,
+            0.08514919300068868
+          ],
+          "passes": 24280,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adjacent": {
+          "seconds": 0.07913014800215024,
+          "runs": [
+            0.07913014800215024,
+            0.07654676599850063,
+            0.07991518099879613,
+            0.07711786200161441,
+            0.08574281699839048
+          ],
+          "passes": 24280,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "cache": {
+          "seconds": 0.08308567199856043,
+          "runs": [
+            0.08281131200055825,
+            0.09166353799810167,
+            0.08477448099802132,
+            0.08209931699821027,
+            0.08308567199856043
+          ],
+          "passes": 24280,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression": {
+          "seconds": 0.07048493700131075,
+          "runs": [
+            0.07048493700131075,
+            0.06925035500171361,
+            0.07115299200086156,
+            0.06998718500108225,
+            0.07325221700011753
+          ],
+          "passes": 24280,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adaptive": {
+          "seconds": 0.07315322700014804,
+          "runs": [
+            0.0740374340020935,
+            0.07026766400304041,
+            0.07315322700014804,
+            0.07439949999752571,
+            0.07227584200154524
+          ],
+          "passes": 24280,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "staged": {
+          "seconds": 0.07608339000216802,
+          "runs": [
+            0.07362268699944252,
+            0.07754993200069293,
+            0.07608339000216802,
+            0.07567842600110453,
+            0.07666038699971978
+          ],
+          "passes": 24280,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression_bits": {
+          "seconds": 0.07340088800265221,
+          "runs": [
+            0.07328989800225827,
+            0.08020273199872463,
+            0.07414870700085885,
+            0.07197503999850596,
+            0.07340088800265221
+          ],
+          "passes": 24280,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.21163896400321391,
+          "runs": [
+            0.21285856300164596,
+            0.21163896400321391,
+            0.21652208700106712,
+            0.20930384600069374,
+            0.209560348001105
+          ],
+          "passes": 24280,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.13540087699948344,
+          "runs": [
+            0.134752711001056,
+            0.13559612700191792,
+            0.13540087699948344,
+            0.135404145999928,
+            0.13426906400127336
+          ],
+          "passes": 24280,
+          "exact": 24280,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "large_stride_840": {
+      "count": 200000,
+      "known_primes": 21214,
+      "sha256_native_u64": "3433059bcc00b08cf2f4ad9dcc9bbac8c71b2911024b08d6312eed8a68823ca8",
+      "validation_seconds": 1.220838951998303,
+      "independently_checked_pass_occurrences": 21214,
+      "distinct_passes_validated": 21214,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.060306508999929065,
+          "runs": [
+            0.06638598700010334,
+            0.060306508999929065,
+            0.06007145699913963,
+            0.05998894900039886,
+            0.06045672099935473
+          ],
+          "passes": 21214,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adjacent": {
+          "seconds": 0.0604675850008789,
+          "runs": [
+            0.05950934199790936,
+            0.06012549500155728,
+            0.06551571399904788,
+            0.06533633400249528,
+            0.0604675850008789
+          ],
+          "passes": 21214,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "cache": {
+          "seconds": 0.063198507999914,
+          "runs": [
+            0.061684678999881726,
+            0.06772898000053829,
+            0.06517824200273026,
+            0.063198507999914,
+            0.06237303700254415
+          ],
+          "passes": 21214,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression": {
+          "seconds": 0.05818884399923263,
+          "runs": [
+            0.05818884399923263,
+            0.05718691799847875,
+            0.06387786699997378,
+            0.059581935001915554,
+            0.05793542199899093
+          ],
+          "passes": 21214,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adaptive": {
+          "seconds": 0.05884423500174307,
+          "runs": [
+            0.05733276800310705,
+            0.05799472199942102,
+            0.059409506000520196,
+            0.0701836309999635,
+            0.05884423500174307
+          ],
+          "passes": 21214,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "staged": {
+          "seconds": 0.06072944500192534,
+          "runs": [
+            0.060204741999768885,
+            0.06026733800172224,
+            0.06072944500192534,
+            0.06260851800107048,
+            0.06132506900030421
+          ],
+          "passes": 21214,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression_bits": {
+          "seconds": 0.05877002599663683,
+          "runs": [
+            0.06566486999872723,
+            0.05859989400050836,
+            0.07015914899966447,
+            0.05877002599663683,
+            0.05779496300237952
+          ],
+          "passes": 21214,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.22130834099880303,
+          "runs": [
+            0.22130834099880303,
+            0.22082223699908354,
+            0.2461954419995891,
+            0.24320231800084002,
+            0.21806154399746447
+          ],
+          "passes": 21214,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.13349712399940472,
+          "runs": [
+            0.12599040599889122,
+            0.12793175900151255,
+            0.13349712399940472,
+            0.13643426100315992,
+            0.1337669829990773
+          ],
+          "passes": 21214,
+          "exact": 21214,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "large_stride_210": {
+      "count": 200000,
+      "known_primes": 21100,
+      "sha256_native_u64": "9379c63c7f4310c72715dbdb647cfaeb5bbf91ef13178bd6e0417bc6fe8c1bc2",
+      "validation_seconds": 1.1335849829993094,
+      "independently_checked_pass_occurrences": 21100,
+      "distinct_passes_validated": 21100,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.060703981998813106,
+          "runs": [
+            0.058753689998411573,
+            0.05871960400327225,
+            0.0737802939984249,
+            0.060703981998813106,
+            0.08449405200008187
+          ],
+          "passes": 21100,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adjacent": {
+          "seconds": 0.06107660400084569,
+          "runs": [
+            0.06568103700192296,
+            0.06044639999890933,
+            0.05884013900140417,
+            0.06107660400084569,
+            0.06620374499834725
+          ],
+          "passes": 21100,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "cache": {
+          "seconds": 0.06396309100091457,
+          "runs": [
+            0.06396309100091457,
+            0.09442636699895957,
+            0.062264166997920256,
+            0.06942653700025403,
+            0.062319914999534376
+          ],
+          "passes": 21100,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression": {
+          "seconds": 0.05866540400165832,
+          "runs": [
+            0.05608523100090679,
+            0.05866540400165832,
+            0.05848578700170037,
+            0.0965367819990206,
+            0.06214597399957711
+          ],
+          "passes": 21100,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adaptive": {
+          "seconds": 0.05847664899920346,
+          "runs": [
+            0.0578971700015245,
+            0.05828136899799574,
+            0.05847664899920346,
+            0.07624437299818965,
+            0.06735674399897107
+          ],
+          "passes": 21100,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "staged": {
+          "seconds": 0.06618874899868388,
+          "runs": [
+            0.06542893599907984,
+            0.06618874899868388,
+            0.08304069500081823,
+            0.06535109700052999,
+            0.09350283700041473
+          ],
+          "passes": 21100,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression_bits": {
+          "seconds": 0.06582055699982448,
+          "runs": [
+            0.058250471996871056,
+            0.06582055699982448,
+            0.06687665899880813,
+            0.09065304399700835,
+            0.05800523400102975
+          ],
+          "passes": 21100,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.20315698999911547,
+          "runs": [
+            0.20079308899948956,
+            0.21425677899969742,
+            0.20253265999781433,
+            0.25997238300260506,
+            0.20315698999911547
+          ],
+          "passes": 21100,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.11364320200300426,
+          "runs": [
+            0.10783868499856908,
+            0.10874718999912147,
+            0.17316866900000605,
+            0.1310721759982698,
+            0.11364320200300426
+          ],
+          "passes": 21100,
+          "exact": 21100,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "all_composite_stride": {
+      "count": 200000,
+      "known_primes": 0,
+      "sha256_native_u64": "ed2713610a468dcf311f55a3a71d2a5661f6c7c29b4fdbadfe19a5d35464eca4",
+      "validation_seconds": 4.755998816108331e-06,
+      "independently_checked_pass_occurrences": 0,
+      "distinct_passes_validated": 0,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.0013202990012359805,
+          "runs": [
+            0.001363824001600733,
+            0.0013202990012359805,
+            0.001241242000105558,
+            0.0011345329985488206,
+            0.0014115890007815324
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adjacent": {
+          "seconds": 0.0013622540027427021,
+          "runs": [
+            0.001704325000901008,
+            0.0013622540027427021,
+            0.0013734660024056211,
+            0.0012938740001118276,
+            0.0012108679984521586
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "cache": {
+          "seconds": 0.0027379240018490236,
+          "runs": [
+            0.0029394140001386404,
+            0.0031159510035649873,
+            0.0027379240018490236,
+            0.002473260999977356,
+            0.0025553609993949067
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression": {
+          "seconds": 0.00043050100066466257,
+          "runs": [
+            0.0005091550010547508,
+            0.00046644599933642894,
+            0.00041022100049303845,
+            0.0004264250019332394,
+            0.00043050100066466257
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adaptive": {
+          "seconds": 0.00040685999920242466,
+          "runs": [
+            0.00047432799692614935,
+            0.00040685999920242466,
+            0.0003973970015067607,
+            0.000431322001531953,
+            0.0003995750012109056
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "staged": {
+          "seconds": 0.0012299449990678113,
+          "runs": [
+            0.0012299449990678113,
+            0.0012573109997902066,
+            0.0011092040003859438,
+            0.0011947349994443357,
+            0.0014824629979557358
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression_bits": {
+          "seconds": 0.0006736420000379439,
+          "runs": [
+            0.0006736420000379439,
+            0.0008867319993441924,
+            0.0006379470032698009,
+            0.0006699219993606675,
+            0.0007074420027493034
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.002275782000651816,
+          "runs": [
+            0.002275782000651816,
+            0.0021672330003639217,
+            0.0023799620030331425,
+            0.0022179139996296726,
+            0.002439127998513868
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.0009180029992421623,
+          "runs": [
+            0.0010444079998706002,
+            0.0008679339989612345,
+            0.0008692620031069964,
+            0.0009180029992421623,
+            0.0010800370000652038
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "repeated_shuffled": {
+      "count": 200000,
+      "known_primes": 5021,
+      "sha256_native_u64": "41633d7d0a6904ac673168fd7912557d44aa7ff8911829e55a14d41d5de965d3",
+      "validation_seconds": 0.0013826849972247146,
+      "independently_checked_pass_occurrences": 5021,
+      "distinct_passes_validated": 13,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.017676321000180906,
+          "runs": [
+            0.017676321000180906,
+            0.020230498997989343,
+            0.018637353998201434,
+            0.017147208000096725,
+            0.01758613999845693
+          ],
+          "passes": 5021,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adjacent": {
+          "seconds": 0.01675644100032514,
+          "runs": [
+            0.01675644100032514,
+            0.016735240998968948,
+            0.01749807699889061,
+            0.016650636000122176,
+            0.01778616900264751
+          ],
+          "passes": 5021,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "cache": {
+          "seconds": 0.0011923009988095146,
+          "runs": [
+            0.0011552409996511415,
+            0.0012218589981785044,
+            0.0013260009982332122,
+            0.0011923009988095146,
+            0.00118450300215045
+          ],
+          "passes": 5021,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression": {
+          "seconds": 0.017147703001683112,
+          "runs": [
+            0.01636369700281648,
+            0.017615633998502744,
+            0.017542014000355266,
+            0.0171320290028234,
+            0.017147703001683112
+          ],
+          "passes": 5021,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adaptive": {
+          "seconds": 0.0011108420003438368,
+          "runs": [
+            0.001083500999811804,
+            0.0012157269993622322,
+            0.001314105000346899,
+            0.0011108420003438368,
+            0.0010920219974650536
+          ],
+          "passes": 5021,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "staged": {
+          "seconds": 0.017266433998884168,
+          "runs": [
+            0.016825216000142973,
+            0.017681632001767866,
+            0.017295303998253075,
+            0.017266433998884168,
+            0.016455008000775706
+          ],
+          "passes": 5021,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression_bits": {
+          "seconds": 0.016936645999521716,
+          "runs": [
+            0.01781048200064106,
+            0.017697407998639392,
+            0.01655513099831296,
+            0.01690142699953867,
+            0.016936645999521716
+          ],
+          "passes": 5021,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.046618441003374755,
+          "runs": [
+            0.059204649998719105,
+            0.04395188399939798,
+            0.05097919600302703,
+            0.04517639000187046,
+            0.046618441003374755
+          ],
+          "passes": 5021,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.030043732997000916,
+          "runs": [
+            0.04858645400236128,
+            0.03002957900025649,
+            0.03026479400068638,
+            0.028117207999457605,
+            0.030043732997000916
+          ],
+          "passes": 5021,
+          "exact": 5021,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "adjacent_repeats": {
+      "count": 200000,
+      "known_primes": 4530,
+      "sha256_native_u64": "a879b4dee5599193c525a29e0eb62673a711925a1e9eef66bac25b49ec3b2e92",
+      "validation_seconds": 0.06497553900044295,
+      "independently_checked_pass_occurrences": 4530,
+      "distinct_passes_validated": 453,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.026026409002952278,
+          "runs": [
+            0.015699436000431888,
+            0.023028325002087513,
+            0.026026409002952278,
+            0.029704908996791346,
+            0.029823509998095687
+          ],
+          "passes": 4530,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adjacent": {
+          "seconds": 0.0031182479979179334,
+          "runs": [
+            0.002290873999299947,
+            0.0031182479979179334,
+            0.0018143929992220365,
+            0.004845773000852205,
+            0.005883693000214407
+          ],
+          "passes": 4530,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "cache": {
+          "seconds": 0.0024920749965531286,
+          "runs": [
+            0.0021812849990965333,
+            0.006198005001351703,
+            0.0024920749965531286,
+            0.004566389998217346,
+            0.0023999549994186964
+          ],
+          "passes": 4530,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression": {
+          "seconds": 0.026386175999505213,
+          "runs": [
+            0.013473677001456963,
+            0.02033845299956738,
+            0.026386175999505213,
+            0.028441099002520787,
+            0.031102721997740446
+          ],
+          "passes": 4530,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adaptive": {
+          "seconds": 0.004801579998456873,
+          "runs": [
+            0.00205606600138708,
+            0.005094723997899564,
+            0.004801579998456873,
+            0.008866251999279484,
+            0.0030598329976783134
+          ],
+          "passes": 4530,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "staged": {
+          "seconds": 0.025775161000638036,
+          "runs": [
+            0.014461464001215063,
+            0.01677624699732405,
+            0.025775161000638036,
+            0.02619821500047692,
+            0.029903864000516478
+          ],
+          "passes": 4530,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression_bits": {
+          "seconds": 0.029548308997618733,
+          "runs": [
+            0.014359388002048945,
+            0.013890544996684184,
+            0.031263452998246066,
+            0.029548308997618733,
+            0.03457517700007884
+          ],
+          "passes": 4530,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.07743910999852233,
+          "runs": [
+            0.040492635998816695,
+            0.03920553799980553,
+            0.07743910999852233,
+            0.07949890799864079,
+            0.1284889730013674
+          ],
+          "passes": 4530,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.05253781699866522,
+          "runs": [
+            0.026176562998443842,
+            0.026751740999316098,
+            0.05253781699866522,
+            0.053094738999789115,
+            0.147825448999356
+          ],
+          "passes": 4530,
+          "exact": 4530,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "mixed_64bit": {
+      "count": 10000,
+      "known_primes": 2560,
+      "sha256_native_u64": "26f8b60b13258e01c7d486dcc6d9445cb648fd40b16892065cccbc77f8761785",
+      "validation_seconds": 0.01634950199877494,
+      "independently_checked_pass_occurrences": 2560,
+      "distinct_passes_validated": 2560,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.0025687216669515087,
+          "runs": [
+            0.002680743666132912,
+            0.0025687216669515087,
+            0.002748915332631441,
+            0.002453078000447325,
+            0.0024887610003740215
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adjacent": {
+          "seconds": 0.002490449666462761,
+          "runs": [
+            0.002490449666462761,
+            0.002699771666812012,
+            0.0027472493335759887,
+            0.0024555606663246485,
+            0.0024337989998457488
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "cache": {
+          "seconds": 0.0026371236660149102,
+          "runs": [
+            0.0026371236660149102,
+            0.0026899483333788035,
+            0.0026849670005807034,
+            0.0026223663335258607,
+            0.002536438000485456
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression": {
+          "seconds": 0.002570738666690886,
+          "runs": [
+            0.0025282443336133533,
+            0.0026037643328891136,
+            0.002628026999445865,
+            0.002482342333678389,
+            0.002570738666690886
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adaptive": {
+          "seconds": 0.0025477726667304523,
+          "runs": [
+            0.002494837000995176,
+            0.0026184543336664015,
+            0.002612472333566984,
+            0.0025477726667304523,
+            0.0025152776664375174
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "staged": {
+          "seconds": 0.0025797413327381946,
+          "runs": [
+            0.002479149666517818,
+            0.0027225276668711254,
+            0.0024337486659836336,
+            0.0025797413327381946,
+            0.0030906249994586688
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression_bits": {
+          "seconds": 0.002723360333523791,
+          "runs": [
+            0.0024532433332448513,
+            0.002838596666454881,
+            0.002723360333523791,
+            0.0025062366670075185,
+            0.0034242450007392713
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.009114630332381543,
+          "runs": [
+            0.010111808999984836,
+            0.009349182999964492,
+            0.009034274332710387,
+            0.008800744333711918,
+            0.009114630332381543
+          ],
+          "passes": 2560,
+          "exact": 2500,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.007106157999563341,
+          "runs": [
+            0.00738601333432598,
+            0.007741907000308856,
+            0.006844507666149487,
+            0.006898047333379509,
+            0.007106157999563341
+          ],
+          "passes": 2560,
+          "exact": 2560,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "adversarial": {
+      "count": 489,
+      "known_primes": 0,
+      "sha256_native_u64": "e41ec696ea602fcdd9138d405f43d94451e51a7b6d6fee1e75dca53c4ae55b46",
+      "validation_seconds": 1.4360011846292764e-06,
+      "independently_checked_pass_occurrences": 0,
+      "distinct_passes_validated": 0,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.00022372775001713307,
+          "runs": [
+            0.00023717834992567077,
+            0.0002228422999905888,
+            0.00023027470015222207,
+            0.00022372775001713307,
+            0.00022272610003710725
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adjacent": {
+          "seconds": 0.00022415240000555058,
+          "runs": [
+            0.0002217500499682501,
+            0.0002253684999232064,
+            0.00022415240000555058,
+            0.00024069315004453528,
+            0.00022139239990792703
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "cache": {
+          "seconds": 0.00024836299999151377,
+          "runs": [
+            0.00024836299999151377,
+            0.00024930580002546776,
+            0.0002466106001520529,
+            0.00025910249987646237,
+            0.00024709760000405365
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression": {
+          "seconds": 0.00022291149998636682,
+          "runs": [
+            0.00022361480005201885,
+            0.00022291149998636682,
+            0.00022284320002654567,
+            0.00022109894998720848,
+            0.00027092115014966113
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adaptive": {
+          "seconds": 0.00022686734992021228,
+          "runs": [
+            0.00022594970014324644,
+            0.00022686734992021228,
+            0.0002252391499496298,
+            0.00022960400001466043,
+            0.0003025588499440346
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "staged": {
+          "seconds": 0.00023348265003733104,
+          "runs": [
+            0.00023483419990952826,
+            0.0002203309000833542,
+            0.00023348265003733104,
+            0.00021995239985699299,
+            0.00023822524999559392
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression_bits": {
+          "seconds": 0.00022919985003682085,
+          "runs": [
+            0.00024090440001600655,
+            0.0002516885499062482,
+            0.000228852799955348,
+            0.00022919985003682085,
+            0.00022579385004064533
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.0006901044998812722,
+          "runs": [
+            0.0006901044998812722,
+            0.0006612746999962837,
+            0.0006699875500999041,
+            0.0007266439000886748,
+            0.0007068479499139357
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.00022987600004853448,
+          "runs": [
+            0.00022987600004853448,
+            0.00022822355003881967,
+            0.00022813875002611895,
+            0.00026106985005753814,
+            0.0006920797501152265
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "fresh_carmichael": {
+      "count": 1181,
+      "known_primes": 0,
+      "sha256_native_u64": "168e92c4df05eae85a55a03968082c022a34c550bfd28179c66750e1a8b31bd7",
+      "validation_seconds": 1.5500008885283023e-06,
+      "independently_checked_pass_occurrences": 0,
+      "distinct_passes_validated": 0,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.0006784474000596675,
+          "runs": [
+            0.0006784474000596675,
+            0.0006513951499073301,
+            0.000651559100151644,
+            0.0006890827500683372,
+            0.000683259250035917
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adjacent": {
+          "seconds": 0.0006524821999846608,
+          "runs": [
+            0.0007218177501272294,
+            0.0006482679000328062,
+            0.0006343146500512375,
+            0.0006524821999846608,
+            0.0006568680999407661
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "cache": {
+          "seconds": 0.0006994264000240946,
+          "runs": [
+            0.0007535626000390039,
+            0.0006994264000240946,
+            0.0006738175499776844,
+            0.0008174453500032541,
+            0.0006967678498767782
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression": {
+          "seconds": 0.0007044037998639397,
+          "runs": [
+            0.0007044037998639397,
+            0.0007624392999787232,
+            0.0006337373499263777,
+            0.0008446107500276412,
+            0.0006516340499729267
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "adaptive": {
+          "seconds": 0.0006939075499758473,
+          "runs": [
+            0.0006939075499758473,
+            0.0006360995999784791,
+            0.0006418270999347442,
+            0.0006968744000914739,
+            0.0009370580501126824
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "staged": {
+          "seconds": 0.0006615662001422607,
+          "runs": [
+            0.0006615662001422607,
+            0.0006337714999972377,
+            0.0006380024498866988,
+            0.0008413640998696792,
+            0.0008792497999820625
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "progression_bits": {
+          "seconds": 0.0006576581001354498,
+          "runs": [
+            0.0006498352498965687,
+            0.0006576581001354498,
+            0.0006300150498645962,
+            0.0006871245501315571,
+            0.0011717082999894047
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.0018045270999209606,
+          "runs": [
+            0.002132048449857393,
+            0.0017678464000709937,
+            0.0017312737500105868,
+            0.0018045270999209606,
+            0.0034331973500229653
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.0006354941499012057,
+          "runs": [
+            0.0006133611999757704,
+            0.0006354941499012057,
+            0.0006212622500243014,
+            0.0007006180499956827,
+            0.0007199797000794206
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    }
+  }
+}

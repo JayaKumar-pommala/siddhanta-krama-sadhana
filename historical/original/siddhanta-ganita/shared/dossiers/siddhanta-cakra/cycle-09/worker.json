@@ -1,0 +1,8 @@
+{
+  "cycle": "SC-09",
+  "worker_pid": 5272,
+  "test": "test_sc09_exact_certificate_and_corruption",
+  "passed": true,
+  "seconds": 2.8902471370001876,
+  "output": "test_sc09_exact_certificate_and_corruption (test_siddhanta_cakra.TestCakra.test_sc09_exact_certificate_and_corruption) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.254s\n\nOK\n"
+}

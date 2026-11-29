@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 510" role="img">
+<title>Eclipse contact geometry</title><desc>SS 4.10–13 | diameters 30 and 50 kala, transverse departure 6 kala</desc>
+<rect width="900" height="510" rx="16" fill="#ffffff"/>
+<text x="32" y="41" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" fill="#172b3d" text-anchor="start" font-weight="600">Eclipse contact geometry</text>
+<text x="32" y="67" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">SS 4.10–13 | diameters 30 and 50 kala, transverse departure 6 kala</text>
+<line x1="32" y1="84" x2="868" y2="84" stroke="#d8e0e6" stroke-width="1" stroke-linecap="round"/>
+<circle cx="245" cy="300" r="78.0" stroke="#a66b13" stroke-width="3" fill="#fff3d8"/>
+<circle cx="450.646687306166" cy="268.8" r="130.0" stroke="#087d79" stroke-width="2" fill="none"/>
+<circle cx="245" cy="300" r="208.0" stroke="#d8e0e6" stroke-width="1" fill="none" stroke-dasharray="5 5"/>
+<line x1="145" y1="268.8" x2="600.646687306166" y2="268.8" stroke="#536579" stroke-width="1.5" stroke-linecap="round" stroke-dasharray="5 5"/>
+<line x1="245" y1="300" x2="245" y2="268.8" stroke="#356bb2" stroke-width="3" stroke-linecap="round"/>
+<line x1="245" y1="268.8" x2="450.646687306166" y2="268.8" stroke="#087d79" stroke-width="3" stroke-linecap="round"/>
+<line x1="245" y1="300" x2="450.646687306166" y2="268.8" stroke="#172b3d" stroke-width="2" stroke-linecap="round"/>
+<circle cx="245" cy="300" r="3.8" stroke="#172b3d" stroke-width="0" fill="#172b3d"/>
+<circle cx="450.646687306166" cy="268.8" r="3.8" stroke="#172b3d" stroke-width="0" fill="#172b3d"/>
+<text x="235" y="321" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#172b3d" text-anchor="start" font-weight="400">O</text>
+<text x="459.646687306166" y="260.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#172b3d" text-anchor="start" font-weight="400">C</text>
+<text x="235" y="285.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#356bb2" text-anchor="end" font-weight="400">b = 6</text>
+<text x="347.823343653083" y="256.8" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#087d79" text-anchor="middle" font-weight="400">outer root</text>
+<text x="30" y="106" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#a66b13" text-anchor="start" font-weight="400">Obscured disc radius = 15</text>
+<text x="30" y="127" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#087d79" text-anchor="start" font-weight="400">Obscurer radius = 25</text>
+<rect x="596" y="310" width="265" height="156" rx="7" fill="#f3f7fa" stroke="#d8e0e6"/>
+<text x="613" y="337" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#172b3d" text-anchor="start" font-weight="600">Contact roots</text>
+<text x="613" y="366" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">Half-sum = 40</text>
+<text x="613" y="393" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">Half-difference = 10</text>
+<text x="613" y="420" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">Outer: √1564</text>
+<text x="613" y="447" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">Inner: √64 = 8</text>
+<line x1="32" y1="473" x2="868" y2="473" stroke="#d8e0e6" stroke-width="1" stroke-linecap="round"/>
+<text x="32" y="495" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#536579" text-anchor="start" font-weight="400">Fixed supplied geometry. Not a dated eclipse or obscured-area calculation.</text>
+</svg>

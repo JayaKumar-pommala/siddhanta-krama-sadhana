@@ -1,0 +1,31 @@
+{
+  "benchmark_occurrences": 222,
+  "endpoint_checks": 444,
+  "profiles_per_query": 7,
+  "single_chart_per_profile_per_workload": 111,
+  "bounded_count_comparisons": 9270,
+  "independent_large_count_comparisons": 75,
+  "bounded_rank_comparisons": 435,
+  "extra_rank_endpoint_checks": 20,
+  "invalid_rank_checks": 20,
+  "explicit_chart_wheel_identity_cases": 12,
+  "new_test_methods_passed": 6,
+  "documentation_checks_passed": 45,
+  "observed_mismatches": 0,
+  "broader_regression": "not rerun",
+  "integrated_suite": "not rerun",
+  "python_modules_preserved": 98,
+  "max_x": 100000000000,
+  "max_rank": 4118054813,
+  "external": {
+    "threads": 1,
+    "source": "actual installed libraries/CLI only",
+    "rank": {},
+    "count": {},
+    "missing": [
+      "libprimecount",
+      "libprimesieve",
+      "primecount CLI"
+    ]
+  }
+}

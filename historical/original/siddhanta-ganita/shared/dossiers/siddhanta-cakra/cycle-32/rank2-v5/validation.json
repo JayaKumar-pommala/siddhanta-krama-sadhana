@@ -1,0 +1,46 @@
+{
+  "version": "SC-32-R2-V5",
+  "rank_family_tests_passed": 22,
+  "new_v5_tests_passed": 3,
+  "bounded_rank_comparisons": 2556,
+  "boundary_endpoint_checks": 54,
+  "benchmark_rank_occurrences": 182,
+  "benchmark_endpoint_checks": 364,
+  "observed_rank_errors": 0,
+  "exploratory_single_count": 91,
+  "holdout_single_count": 90,
+  "documentation_checks_passed": 45,
+  "previous_python_source_modules_preserved": 86,
+  "calibration_occurrences": 192,
+  "runtime_coefficients": 27,
+  "holdout_metrics": {
+    "V4_anchor": {
+      "ms": 176.76965679938803,
+      "calls": 164,
+      "updates": 108418740,
+      "local_marks": 2596142,
+      "local_span": 1319834,
+      "single_count_actual": 18,
+      "peak_bytes": 1642004
+    },
+    "V5_tight": {
+      "ms": 89.91243810005471,
+      "calls": 92,
+      "updates": 53924975,
+      "local_marks": 500529,
+      "local_span": 224666,
+      "single_count_actual": 90,
+      "peak_bytes": 1681924
+    },
+    "Lehmer": {
+      "ms": 4008.3725836018857,
+      "calls": 0,
+      "updates": 0,
+      "local_marks": 0,
+      "local_span": 0,
+      "single_count_actual": 0,
+      "peak_bytes": 0
+    }
+  },
+  "scope": "x<=10^11; exact count and bounded correction; empirical predictor only; reference bounds separate; full integrated suite not rerun"
+}

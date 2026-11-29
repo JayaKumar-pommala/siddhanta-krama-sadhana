@@ -1,0 +1,19 @@
+{
+  "benchmark_ranks": 462,
+  "benchmark_endpoints": 924,
+  "single_chart": 462,
+  "exhaustive_small_ranks": 100000,
+  "small_count_comparisons": 1212,
+  "bounded_count_comparisons": 5760,
+  "large_count_comparisons": 60,
+  "additional_endpoint_checks": 12,
+  "new_tests_passed": 5,
+  "rank_family_passed": 59,
+  "rank_family_scope": "before stable route addition; V14 suite and stable benchmark passed after",
+  "documentation_checks": 45,
+  "full_integration": "not rerun",
+  "incorrect_observed": 0,
+  "primecount": "unavailable",
+  "limit": 100000000000,
+  "earlier_python_modules_preserved": 96
+}

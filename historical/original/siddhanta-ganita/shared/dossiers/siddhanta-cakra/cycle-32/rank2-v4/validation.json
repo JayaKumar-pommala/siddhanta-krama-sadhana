@@ -1,0 +1,74 @@
+{
+  "version": "SC-32-R2-V4",
+  "new_test_methods_passed": 3,
+  "bounded_rank_comparisons": 4944,
+  "independent_high_anchor_comparisons": "more than 800",
+  "independent_boundary_endpoint_checks": 48,
+  "rank_family_regression_status": "attempted; execution limit reached, no pass claimed",
+  "full_regression_status": "not completed",
+  "documentation_arithmetic_checks_passed": 45,
+  "benchmark_occurrences": 182,
+  "holdout_occurrences": 91,
+  "benchmark_endpoint_checks": 364,
+  "observed_rank_errors": 0,
+  "previous_src_python_modules_preserved": 85,
+  "max_x": 100000000000,
+  "max_rank": 4118054813,
+  "max_rank_verified_prime": 99999999977,
+  "holdout_ms": {
+    "V1": 225.25271109989262,
+    "V2_compact": 227.80393380080568,
+    "V3_grouped_late": 182.77167300184374,
+    "V4_anchor": 122.7339462985583,
+    "Lehmer": 2398.9245319991824
+  },
+  "holdout_stats": {
+    "V1": {
+      "calls": 170,
+      "updates": 115470239,
+      "local_marks": 8084023,
+      "anchors_used": 0,
+      "predict_calls": 0,
+      "anchor_probes": 0,
+      "peak_bytes": 2207960
+    },
+    "V2_compact": {
+      "calls": 170,
+      "updates": 115470239,
+      "local_marks": 8084023,
+      "anchors_used": 0,
+      "predict_calls": 0,
+      "anchor_probes": 0,
+      "peak_bytes": 1375328
+    },
+    "V3_grouped_late": {
+      "calls": 170,
+      "updates": 115470239,
+      "local_marks": 8084023,
+      "anchors_used": 0,
+      "predict_calls": 0,
+      "anchor_probes": 0,
+      "peak_bytes": 1375328
+    },
+    "V4_anchor": {
+      "calls": 160,
+      "updates": 79266092,
+      "local_marks": 2039334,
+      "anchors_used": 138,
+      "predict_calls": 69,
+      "anchor_probes": 0,
+      "peak_bytes": 1351973
+    },
+    "Lehmer": {
+      "calls": 0,
+      "updates": 0,
+      "local_marks": 0,
+      "anchors_used": 0,
+      "predict_calls": 0,
+      "anchor_probes": 0,
+      "peak_bytes": 0
+    }
+  },
+  "default": "anchor, frozen before holdout",
+  "reference_scope": "native Lehmer reference only; optimized primecount/Gourdon not tested"
+}

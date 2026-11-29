@@ -1,0 +1,10 @@
+{
+  "unit_tests_passed": 225,
+  "new_worker_tests_passed": 10,
+  "documentation_checks_passed": 45,
+  "serialized_certificates_reverified": 111,
+  "historical_ledger_preserved": true,
+  "original_sg23_python_modules_preserved": 46,
+  "local_sc_links_checked": 102,
+  "unresolved_local_sc_links": 0
+}

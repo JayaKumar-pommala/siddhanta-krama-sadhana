@@ -1,0 +1,1450 @@
+{
+  "seed": 3202463,
+  "rounds": 5,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "lehmer_setup_ms": 40.752806000455166,
+  "results": {
+    "small": {
+      "indices": [
+        693,
+        678,
+        223,
+        211,
+        904,
+        996,
+        170,
+        677,
+        529,
+        189,
+        296,
+        791,
+        412,
+        744,
+        957,
+        324,
+        396,
+        374,
+        826,
+        817,
+        620,
+        366,
+        331,
+        605,
+        793,
+        704,
+        153,
+        498,
+        628,
+        822
+      ],
+      "primes": [
+        5209,
+        5077,
+        1409,
+        1297,
+        7027,
+        7879,
+        1013,
+        5059,
+        3803,
+        1129,
+        1949,
+        6067,
+        2837,
+        5653,
+        7547,
+        2143,
+        2713,
+        2551,
+        6343,
+        6277,
+        4583,
+        2473,
+        2221,
+        4451,
+        6079,
+        5309,
+        883,
+        3557,
+        4649,
+        6317
+      ],
+      "count": 30,
+      "modes": {
+        "R2": {
+          "median_ms": 0.1335508000011032,
+          "runs_ms": [
+            0.1600200000211771,
+            0.1348456000414444,
+            0.1335508000011032,
+            0.1331699999354896,
+            0.12720519998765667
+          ],
+          "stats": {
+            "calls": 56,
+            "updates": 5365,
+            "local_span": 1637,
+            "local_marks": 1992,
+            "local_attempts": 30,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 90,
+            "peak_bytes": 927
+          }
+        },
+        "V1": {
+          "median_ms": 0.11928849999094382,
+          "runs_ms": [
+            0.1311409999289026,
+            0.11936359996980173,
+            0.11805659996753093,
+            0.11928849999094382,
+            0.1122579000366386
+          ],
+          "stats": {
+            "calls": 56,
+            "updates": 2967,
+            "local_span": 1826,
+            "local_marks": 2236,
+            "local_attempts": 30,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 48,
+            "peak_bytes": 1123
+          }
+        },
+        "V2_compact": {
+          "median_ms": 0.12975590007044957,
+          "runs_ms": [
+            0.14232570001695422,
+            0.1358362999781093,
+            0.1288809000470792,
+            0.12975590007044957,
+            0.12631099998543505
+          ],
+          "stats": {
+            "calls": 56,
+            "updates": 2967,
+            "local_span": 1826,
+            "local_marks": 2236,
+            "local_attempts": 30,
+            "map_positions": 1893,
+            "map_reused": 1525,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 48,
+            "peak_bytes": 875
+          }
+        },
+        "V3_grouped": {
+          "median_ms": 0.13890119998904993,
+          "runs_ms": [
+            0.16695479998816154,
+            0.1368084999739949,
+            0.14355480006997823,
+            0.1374805000523338,
+            0.13890119998904993
+          ],
+          "stats": {
+            "calls": 56,
+            "updates": 2967,
+            "local_span": 1826,
+            "local_marks": 2236,
+            "local_attempts": 30,
+            "map_positions": 1893,
+            "map_reused": 1525,
+            "group_runs": 99,
+            "group_cells": 244,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 48,
+            "peak_bytes": 875
+          }
+        },
+        "V3_combined": {
+          "median_ms": 0.14143420003165375,
+          "runs_ms": [
+            0.14110800002526958,
+            0.14143420003165375,
+            0.14079360007599462,
+            0.1522431999546825,
+            0.16218320006373688
+          ],
+          "stats": {
+            "calls": 56,
+            "updates": 2967,
+            "local_span": 1826,
+            "local_marks": 2236,
+            "local_attempts": 30,
+            "map_positions": 1893,
+            "map_reused": 1525,
+            "group_runs": 99,
+            "group_cells": 244,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 48,
+            "peak_bytes": 875
+          }
+        },
+        "V3_grouped_late": {
+          "median_ms": 0.1431108999895514,
+          "runs_ms": [
+            0.13706270001421217,
+            0.14555529996869154,
+            0.14474129993686802,
+            0.13889210003981134,
+            0.1431108999895514
+          ],
+          "stats": {
+            "calls": 56,
+            "updates": 2967,
+            "local_span": 1826,
+            "local_marks": 2236,
+            "local_attempts": 30,
+            "map_positions": 1893,
+            "map_reused": 1525,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 48,
+            "peak_bytes": 875
+          }
+        },
+        "V3_combined_late": {
+          "median_ms": 0.15184009998847614,
+          "runs_ms": [
+            0.15184009998847614,
+            0.15373579999504727,
+            0.1476857999477943,
+            0.16082760002973373,
+            0.1339636999546201
+          ],
+          "stats": {
+            "calls": 56,
+            "updates": 2967,
+            "local_span": 1826,
+            "local_marks": 2236,
+            "local_attempts": 30,
+            "map_positions": 1893,
+            "map_reused": 1525,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 48,
+            "peak_bytes": 875
+          }
+        },
+        "Lehmer": {
+          "median_ms": 0.04016339998997864,
+          "runs_ms": [
+            0.03975199997512391,
+            0.04124340002817917,
+            0.04396719996293541,
+            0.04016339998997864,
+            0.03754680001293309
+          ],
+          "stats": {
+            "calls": 0,
+            "updates": 0,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 0,
+            "peak_bytes": 0
+          }
+        }
+      },
+      "validation_seconds": 8.412100032728631e-05
+    },
+    "medium": {
+      "indices": [
+        14247,
+        97649,
+        46090,
+        92445,
+        20209,
+        52689,
+        14607,
+        11670,
+        18574,
+        73592,
+        80563,
+        44611,
+        99191,
+        9146,
+        39723,
+        39305,
+        16258,
+        22119,
+        91239,
+        98612,
+        23118,
+        89026,
+        84685,
+        87142,
+        62239,
+        67870,
+        5852,
+        72515,
+        97592,
+        46754
+      ],
+      "primes": [
+        154691,
+        1266409,
+        560173,
+        1193057,
+        227377,
+        648173,
+        159119,
+        124247,
+        207329,
+        931757,
+        1028089,
+        540517,
+        1288037,
+        94847,
+        476219,
+        470941,
+        179107,
+        251057,
+        1176647,
+        1280101,
+        263597,
+        1146091,
+        1085771,
+        1119623,
+        776983,
+        853543,
+        57773,
+        917083,
+        1265777,
+        569159
+      ],
+      "count": 30,
+      "modes": {
+        "R2": {
+          "median_ms": 1.4010719996804255,
+          "runs_ms": [
+            1.4010719996804255,
+            1.2958919996890472,
+            1.3421439998637652,
+            1.4257499997256673,
+            1.564441000482475
+          ],
+          "stats": {
+            "calls": 49,
+            "updates": 280736,
+            "local_span": 232993,
+            "local_marks": 397363,
+            "local_attempts": 30,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 1146,
+            "peak_bytes": 45608
+          }
+        },
+        "V1": {
+          "median_ms": 1.0955150000881986,
+          "runs_ms": [
+            1.0222380005870946,
+            1.0955150000881986,
+            1.0615159999360912,
+            1.1591330003284384,
+            1.2905289995615021
+          ],
+          "stats": {
+            "calls": 49,
+            "updates": 129091,
+            "local_span": 245043,
+            "local_marks": 417488,
+            "local_attempts": 30,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 522,
+            "peak_bytes": 47440
+          }
+        },
+        "V2_compact": {
+          "median_ms": 1.0718129997258075,
+          "runs_ms": [
+            1.0699909998947987,
+            1.0627569999996922,
+            1.0718129997258075,
+            1.0750689998531016,
+            1.088017999791191
+          ],
+          "stats": {
+            "calls": 49,
+            "updates": 129091,
+            "local_span": 245043,
+            "local_marks": 417488,
+            "local_attempts": 30,
+            "map_positions": 23421,
+            "map_reused": 13499,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 522,
+            "peak_bytes": 43780
+          }
+        },
+        "V3_grouped": {
+          "median_ms": 1.1259439997957088,
+          "runs_ms": [
+            1.1733080000340124,
+            1.1259439997957088,
+            1.1068179992435034,
+            1.121328000408539,
+            1.137985000241315
+          ],
+          "stats": {
+            "calls": 49,
+            "updates": 129091,
+            "local_span": 245043,
+            "local_marks": 417488,
+            "local_attempts": 30,
+            "map_positions": 23421,
+            "map_reused": 13499,
+            "group_runs": 4758,
+            "group_cells": 36774,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 522,
+            "peak_bytes": 43780
+          }
+        },
+        "V3_combined": {
+          "median_ms": 1.1800500005847425,
+          "runs_ms": [
+            1.1800500005847425,
+            1.228359999913664,
+            1.1138150002807379,
+            1.146651999988535,
+            1.2245549996805494
+          ],
+          "stats": {
+            "calls": 49,
+            "updates": 119467,
+            "local_span": 245043,
+            "local_marks": 417488,
+            "local_attempts": 30,
+            "map_positions": 23421,
+            "map_reused": 13499,
+            "group_runs": 4758,
+            "group_cells": 36774,
+            "reused_cells": 9624,
+            "snapshot_cells": 31818,
+            "peak_cells": 522,
+            "peak_bytes": 108292
+          }
+        },
+        "V3_grouped_late": {
+          "median_ms": 1.0653150002326583,
+          "runs_ms": [
+            1.0653150002326583,
+            1.055795999491238,
+            1.0544249998929445,
+            1.3257370001156232,
+            1.0874910003622063
+          ],
+          "stats": {
+            "calls": 49,
+            "updates": 129091,
+            "local_span": 245043,
+            "local_marks": 417488,
+            "local_attempts": 30,
+            "map_positions": 23421,
+            "map_reused": 13499,
+            "group_runs": 512,
+            "group_cells": 5872,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 522,
+            "peak_bytes": 43780
+          }
+        },
+        "V3_combined_late": {
+          "median_ms": 1.1526650005180272,
+          "runs_ms": [
+            1.0466969997651177,
+            1.1526650005180272,
+            1.0444740000821184,
+            1.3654009999299888,
+            1.1645200002021738
+          ],
+          "stats": {
+            "calls": 49,
+            "updates": 119467,
+            "local_span": 245043,
+            "local_marks": 417488,
+            "local_attempts": 30,
+            "map_positions": 23421,
+            "map_reused": 13499,
+            "group_runs": 512,
+            "group_cells": 5872,
+            "reused_cells": 9624,
+            "snapshot_cells": 31818,
+            "peak_cells": 522,
+            "peak_bytes": 108292
+          }
+        },
+        "Lehmer": {
+          "median_ms": 1.2428080008248799,
+          "runs_ms": [
+            1.2641509993045474,
+            1.2428080008248799,
+            1.2766919999194215,
+            1.1768280000978848,
+            1.2160569995103288
+          ],
+          "stats": {
+            "calls": 0,
+            "updates": 0,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 0,
+            "peak_bytes": 0
+          }
+        }
+      },
+      "validation_seconds": 0.000379868999516475
+    },
+    "large": {
+      "indices": [
+        7427310,
+        9141656,
+        7799275,
+        179043,
+        4670754,
+        113462,
+        4778876,
+        1044089,
+        4045451,
+        6970143,
+        2392704,
+        2143440,
+        8105682,
+        5395729,
+        3610197,
+        9028402
+      ],
+      "primes": [
+        130918223,
+        163161637,
+        137882611,
+        2440693,
+        80025683,
+        1490051,
+        81990533,
+        16215779,
+        68689121,
+        122393911,
+        39284477,
+        34941923,
+        143629363,
+        93276907,
+        60859103,
+        161016797
+      ],
+      "count": 16,
+      "modes": {
+        "R2": {
+          "median_ms": 15.115356999558571,
+          "runs_ms": [
+            15.423096999256813,
+            14.71528300044156,
+            15.242804000081378,
+            15.115356999558571,
+            14.897170000040205
+          ],
+          "stats": {
+            "calls": 27,
+            "updates": 6250261,
+            "local_span": 1206511,
+            "local_marks": 2372610,
+            "local_attempts": 16,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 13004,
+            "peak_bytes": 370813
+          }
+        },
+        "V1": {
+          "median_ms": 9.809869000491744,
+          "runs_ms": [
+            9.701882000626938,
+            9.754808000252524,
+            10.227867000139668,
+            9.809869000491744,
+            10.333594000258017
+          ],
+          "stats": {
+            "calls": 27,
+            "updates": 2601502,
+            "local_span": 1776955,
+            "local_marks": 3505288,
+            "local_attempts": 16,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 5406,
+            "peak_bytes": 401412
+          }
+        },
+        "V2_compact": {
+          "median_ms": 11.014552999768057,
+          "runs_ms": [
+            10.975729999699979,
+            11.043497999708052,
+            12.19165200018324,
+            11.014552999768057,
+            10.413310999865644
+          ],
+          "stats": {
+            "calls": 27,
+            "updates": 2601502,
+            "local_span": 1776955,
+            "local_marks": 3505288,
+            "local_attempts": 16,
+            "map_positions": 135760,
+            "map_reused": 107399,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 5406,
+            "peak_bytes": 356232
+          }
+        },
+        "V3_grouped": {
+          "median_ms": 11.215131999961159,
+          "runs_ms": [
+            11.703768999723252,
+            11.215131999961159,
+            11.520985000061046,
+            10.728893999839784,
+            10.971100000460865
+          ],
+          "stats": {
+            "calls": 27,
+            "updates": 2601502,
+            "local_span": 1776955,
+            "local_marks": 3505288,
+            "local_attempts": 16,
+            "map_positions": 135760,
+            "map_reused": 107399,
+            "group_runs": 84411,
+            "group_cells": 1083985,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 5406,
+            "peak_bytes": 356232
+          }
+        },
+        "V3_combined": {
+          "median_ms": 10.561234999840963,
+          "runs_ms": [
+            13.346104999982344,
+            10.847327000192308,
+            10.561234999840963,
+            10.503712000172527,
+            10.445664000144461
+          ],
+          "stats": {
+            "calls": 27,
+            "updates": 2297759,
+            "local_span": 1776955,
+            "local_marks": 3505288,
+            "local_attempts": 16,
+            "map_positions": 135760,
+            "map_reused": 107399,
+            "group_runs": 84411,
+            "group_cells": 1083985,
+            "reused_cells": 303743,
+            "snapshot_cells": 588829,
+            "peak_cells": 5406,
+            "peak_bytes": 1044104
+          }
+        },
+        "V3_grouped_late": {
+          "median_ms": 10.152044000278693,
+          "runs_ms": [
+            9.563206999700924,
+            11.598298000535578,
+            10.152044000278693,
+            9.711760999380203,
+            10.506819000511314
+          ],
+          "stats": {
+            "calls": 27,
+            "updates": 2601502,
+            "local_span": 1776955,
+            "local_marks": 3505288,
+            "local_attempts": 16,
+            "map_positions": 135760,
+            "map_reused": 107399,
+            "group_runs": 19323,
+            "group_cells": 577772,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 5406,
+            "peak_bytes": 356232
+          }
+        },
+        "V3_combined_late": {
+          "median_ms": 10.174438000831287,
+          "runs_ms": [
+            9.827376000430377,
+            10.174438000831287,
+            10.33354999981384,
+            9.91328199961572,
+            10.586082999907376
+          ],
+          "stats": {
+            "calls": 27,
+            "updates": 2297759,
+            "local_span": 1776955,
+            "local_marks": 3505288,
+            "local_attempts": 16,
+            "map_positions": 135760,
+            "map_reused": 107399,
+            "group_runs": 19323,
+            "group_cells": 577772,
+            "reused_cells": 303743,
+            "snapshot_cells": 588829,
+            "peak_cells": 5406,
+            "peak_bytes": 1044104
+          }
+        },
+        "Lehmer": {
+          "median_ms": 24.201636000725557,
+          "runs_ms": [
+            24.201636000725557,
+            24.037496999881114,
+            26.19073000005301,
+            23.412098999870068,
+            24.4511330001842
+          ],
+          "stats": {
+            "calls": 0,
+            "updates": 0,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 0,
+            "peak_bytes": 0
+          }
+        }
+      },
+      "validation_seconds": 0.04141849600000569
+    },
+    "very_large": {
+      "indices": [
+        76164387,
+        70985407,
+        69034549,
+        56711717,
+        48857696,
+        90266530,
+        58371033,
+        23943292
+      ],
+      "primes": [
+        1530389323,
+        1421067371,
+        1379981587,
+        1121855129,
+        958810343,
+        1829944951,
+        1156473859,
+        451797877
+      ],
+      "count": 8,
+      "modes": {
+        "R2": {
+          "median_ms": 63.459793999754766,
+          "runs_ms": [
+            70.38980000015727,
+            61.99914200078638,
+            62.762391999967804,
+            63.459793999754766,
+            64.24739999965823
+          ],
+          "stats": {
+            "calls": 20,
+            "updates": 33380005,
+            "local_span": 1243046,
+            "local_marks": 2604339,
+            "local_attempts": 8,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 43278,
+            "peak_bytes": 690193
+          }
+        },
+        "V1": {
+          "median_ms": 30.71112199995696,
+          "runs_ms": [
+            31.773785000041244,
+            29.278228000293893,
+            30.761708999307302,
+            29.893182000705565,
+            30.71112199995696
+          ],
+          "stats": {
+            "calls": 22,
+            "updates": 15070808,
+            "local_span": 880766,
+            "local_marks": 1837266,
+            "local_attempts": 8,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 17986,
+            "peak_bytes": 777411
+          }
+        },
+        "V2_compact": {
+          "median_ms": 31.737430000248423,
+          "runs_ms": [
+            31.737430000248423,
+            31.916392000312044,
+            31.194672000310675,
+            31.221924000419676,
+            32.86664500046754
+          ],
+          "stats": {
+            "calls": 22,
+            "updates": 15070808,
+            "local_span": 880766,
+            "local_marks": 1837266,
+            "local_attempts": 8,
+            "map_positions": 279829,
+            "map_reused": 497790,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 17986,
+            "peak_bytes": 655603
+          }
+        },
+        "V3_grouped": {
+          "median_ms": 33.80968799956463,
+          "runs_ms": [
+            34.47821400004614,
+            34.14384400002746,
+            32.62419600014255,
+            33.80968799956463,
+            33.458005000284174
+          ],
+          "stats": {
+            "calls": 22,
+            "updates": 15070808,
+            "local_span": 880766,
+            "local_marks": 1837266,
+            "local_attempts": 8,
+            "map_positions": 279829,
+            "map_reused": 497790,
+            "group_runs": 439468,
+            "group_cells": 7015709,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 17986,
+            "peak_bytes": 655603
+          }
+        },
+        "V3_combined": {
+          "median_ms": 31.02237200073432,
+          "runs_ms": [
+            31.020108000120672,
+            31.51555400017969,
+            31.35838500020327,
+            30.861240999911388,
+            31.02237200073432
+          ],
+          "stats": {
+            "calls": 22,
+            "updates": 12536927,
+            "local_span": 880766,
+            "local_marks": 1837266,
+            "local_attempts": 8,
+            "map_positions": 279829,
+            "map_reused": 497790,
+            "group_runs": 439468,
+            "group_cells": 7015709,
+            "reused_cells": 2533881,
+            "snapshot_cells": 1902822,
+            "peak_cells": 17986,
+            "peak_bytes": 1678003
+          }
+        },
+        "V3_grouped_late": {
+          "median_ms": 27.87847200033866,
+          "runs_ms": [
+            26.907342000413337,
+            28.62431999983528,
+            27.481499999339576,
+            27.93956599998637,
+            27.87847200033866
+          ],
+          "stats": {
+            "calls": 22,
+            "updates": 15070808,
+            "local_span": 880766,
+            "local_marks": 1837266,
+            "local_attempts": 8,
+            "map_positions": 279829,
+            "map_reused": 497790,
+            "group_runs": 121064,
+            "group_cells": 4538276,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 17986,
+            "peak_bytes": 655603
+          }
+        },
+        "V3_combined_late": {
+          "median_ms": 26.603591999446508,
+          "runs_ms": [
+            26.63034599936509,
+            26.148709999688435,
+            27.116966999528813,
+            26.603591999446508,
+            26.071033000334864
+          ],
+          "stats": {
+            "calls": 22,
+            "updates": 12536927,
+            "local_span": 880766,
+            "local_marks": 1837266,
+            "local_attempts": 8,
+            "map_positions": 279829,
+            "map_reused": 497790,
+            "group_runs": 121064,
+            "group_cells": 4538276,
+            "reused_cells": 2533881,
+            "snapshot_cells": 1902822,
+            "peak_cells": 17986,
+            "peak_bytes": 1678003
+          }
+        },
+        "Lehmer": {
+          "median_ms": 175.1991099999941,
+          "runs_ms": [
+            174.58586100019602,
+            175.1991099999941,
+            185.32141800005775,
+            172.37562899936165,
+            191.00127500041708
+          ],
+          "stats": {
+            "calls": 0,
+            "updates": 0,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 0,
+            "peak_bytes": 0
+          }
+        }
+      },
+      "validation_seconds": 0.0634730080000736
+    },
+    "extended": {
+      "indices": [
+        302225832,
+        109974763,
+        209983748,
+        172260228
+      ],
+      "primes": [
+        6511616611,
+        2252401343,
+        4443760661,
+        3609526289
+      ],
+      "count": 4,
+      "modes": {
+        "R2": {
+          "median_ms": 81.46088900048198,
+          "runs_ms": [
+            81.54408800055535,
+            82.31866499954776,
+            79.2976249995263,
+            81.46088900048198,
+            81.37837300000683
+          ],
+          "stats": {
+            "calls": 12,
+            "updates": 46821089,
+            "local_span": 21652,
+            "local_marks": 47127,
+            "local_attempts": 4,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 82004,
+            "peak_bytes": 667324
+          }
+        },
+        "V1": {
+          "median_ms": 34.44893200048682,
+          "runs_ms": [
+            34.21224500016251,
+            34.233455000503454,
+            35.09806300007767,
+            34.44893200048682,
+            34.74077999999281
+          ],
+          "stats": {
+            "calls": 12,
+            "updates": 19468830,
+            "local_span": 28061,
+            "local_marks": 61159,
+            "local_attempts": 4,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 34080,
+            "peak_bytes": 782506
+          }
+        },
+        "V2_compact": {
+          "median_ms": 36.39898399978847,
+          "runs_ms": [
+            34.61730900016846,
+            36.619493999751285,
+            36.39898399978847,
+            35.81065500020486,
+            36.71385600046051
+          ],
+          "stats": {
+            "calls": 12,
+            "updates": 19468830,
+            "local_span": 28061,
+            "local_marks": 61159,
+            "local_attempts": 4,
+            "map_positions": 257821,
+            "map_reused": 509890,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 34080,
+            "peak_bytes": 488702
+          }
+        },
+        "V3_grouped": {
+          "median_ms": 35.304942000038864,
+          "runs_ms": [
+            35.007765000045765,
+            35.495005000484525,
+            34.27643099985289,
+            35.69527800027572,
+            35.304942000038864
+          ],
+          "stats": {
+            "calls": 12,
+            "updates": 19468830,
+            "local_span": 28061,
+            "local_marks": 61159,
+            "local_attempts": 4,
+            "map_positions": 257821,
+            "map_reused": 509890,
+            "group_runs": 533002,
+            "group_cells": 9477616,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 34080,
+            "peak_bytes": 488702
+          }
+        },
+        "V3_combined": {
+          "median_ms": 34.27641200050857,
+          "runs_ms": [
+            34.43568900001992,
+            35.76713100028428,
+            34.27641200050857,
+            34.02082599950518,
+            33.30257200013875
+          ],
+          "stats": {
+            "calls": 12,
+            "updates": 17571879,
+            "local_span": 28061,
+            "local_marks": 61159,
+            "local_attempts": 4,
+            "map_positions": 257821,
+            "map_reused": 509890,
+            "group_runs": 533002,
+            "group_cells": 9477616,
+            "reused_cells": 1896951,
+            "snapshot_cells": 1017910,
+            "peak_cells": 34080,
+            "peak_bytes": 1511102
+          }
+        },
+        "V3_grouped_late": {
+          "median_ms": 30.14028999950824,
+          "runs_ms": [
+            29.251515999931144,
+            30.14028999950824,
+            30.064785999456944,
+            30.784707999373495,
+            30.782237000494206
+          ],
+          "stats": {
+            "calls": 12,
+            "updates": 19468830,
+            "local_span": 28061,
+            "local_marks": 61159,
+            "local_attempts": 4,
+            "map_positions": 257821,
+            "map_reused": 509890,
+            "group_runs": 156409,
+            "group_cells": 6541250,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 34080,
+            "peak_bytes": 488702
+          }
+        },
+        "V3_combined_late": {
+          "median_ms": 28.322863999164838,
+          "runs_ms": [
+            27.058845999818004,
+            28.322863999164838,
+            28.83177799958503,
+            28.699995999886596,
+            27.943039999627217
+          ],
+          "stats": {
+            "calls": 12,
+            "updates": 17571879,
+            "local_span": 28061,
+            "local_marks": 61159,
+            "local_attempts": 4,
+            "map_positions": 257821,
+            "map_reused": 509890,
+            "group_runs": 156409,
+            "group_cells": 6541250,
+            "reused_cells": 1896951,
+            "snapshot_cells": 1017910,
+            "peak_cells": 34080,
+            "peak_bytes": 1511102
+          }
+        },
+        "Lehmer": {
+          "median_ms": 277.03271500013216,
+          "runs_ms": [
+            277.07614799965086,
+            275.5198869999731,
+            277.03271500013216,
+            271.8316059999779,
+            282.83898099925864
+          ],
+          "stats": {
+            "calls": 0,
+            "updates": 0,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 0,
+            "peak_bytes": 0
+          }
+        }
+      },
+      "validation_seconds": 0.10147020399926987
+    },
+    "upper": {
+      "indices": [
+        1111329202,
+        3562107334,
+        2818219396
+      ],
+      "primes": [
+        25463298379,
+        85959749999,
+        67318244527
+      ],
+      "count": 3,
+      "modes": {
+        "R2": {
+          "median_ms": 406.4200900002106,
+          "runs_ms": [
+            406.4200900002106,
+            429.8979750001308,
+            406.65661100047146,
+            398.7677139994048,
+            401.18605499992555
+          ],
+          "stats": {
+            "calls": 9,
+            "updates": 235413217,
+            "local_span": 34581,
+            "local_marks": 78787,
+            "local_attempts": 3,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 295418,
+            "peak_bytes": 2364244
+          }
+        },
+        "V1": {
+          "median_ms": 166.7803720001757,
+          "runs_ms": [
+            165.38181600026292,
+            168.60802399969543,
+            166.7803720001757,
+            170.3682449997359,
+            163.87124500033678
+          ],
+          "stats": {
+            "calls": 9,
+            "updates": 97863727,
+            "local_span": 71804,
+            "local_marks": 164103,
+            "local_attempts": 3,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 122772,
+            "peak_bytes": 2773140
+          }
+        },
+        "V2_compact": {
+          "median_ms": 167.00565300016024,
+          "runs_ms": [
+            168.2449469999483,
+            166.23687299943413,
+            169.1761129995939,
+            167.00565300016024,
+            166.78504799983784
+          ],
+          "stats": {
+            "calls": 9,
+            "updates": 97863727,
+            "local_span": 71804,
+            "local_marks": 164103,
+            "local_attempts": 3,
+            "map_positions": 720645,
+            "map_reused": 1424705,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 122772,
+            "peak_bytes": 1697836
+          }
+        },
+        "V3_grouped": {
+          "median_ms": 146.62921400031337,
+          "runs_ms": [
+            146.62921400031337,
+            149.0774189996955,
+            146.17503699992085,
+            145.4393270005312,
+            148.81716599938954
+          ],
+          "stats": {
+            "calls": 9,
+            "updates": 97863727,
+            "local_span": 71804,
+            "local_marks": 164103,
+            "local_attempts": 3,
+            "map_positions": 720645,
+            "map_reused": 1424705,
+            "group_runs": 2284579,
+            "group_cells": 51852898,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 122772,
+            "peak_bytes": 1697836
+          }
+        },
+        "V3_combined": {
+          "median_ms": 142.70100300018385,
+          "runs_ms": [
+            142.87781799976074,
+            142.27238900002703,
+            142.42271700004494,
+            142.70100300018385,
+            144.71742099976836
+          ],
+          "stats": {
+            "calls": 9,
+            "updates": 96483536,
+            "local_span": 71804,
+            "local_marks": 164103,
+            "local_attempts": 3,
+            "map_positions": 720645,
+            "map_reused": 1424705,
+            "group_runs": 2284579,
+            "group_cells": 51852898,
+            "reused_cells": 1380191,
+            "snapshot_cells": 700254,
+            "peak_cells": 122772,
+            "peak_bytes": 2680012
+          }
+        },
+        "V3_grouped_late": {
+          "median_ms": 119.14897899987409,
+          "runs_ms": [
+            119.85630300023331,
+            119.00571399928594,
+            119.10123300003761,
+            119.14897899987409,
+            122.49277899991284
+          ],
+          "stats": {
+            "calls": 9,
+            "updates": 97863727,
+            "local_span": 71804,
+            "local_marks": 164103,
+            "local_attempts": 3,
+            "map_positions": 720645,
+            "map_reused": 1424705,
+            "group_runs": 743991,
+            "group_cells": 39793037,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 122772,
+            "peak_bytes": 1697836
+          }
+        },
+        "V3_combined_late": {
+          "median_ms": 120.34968099942489,
+          "runs_ms": [
+            119.58051800047542,
+            125.35901699993701,
+            119.97120099931635,
+            121.47301499953755,
+            120.34968099942489
+          ],
+          "stats": {
+            "calls": 9,
+            "updates": 96483536,
+            "local_span": 71804,
+            "local_marks": 164103,
+            "local_attempts": 3,
+            "map_positions": 720645,
+            "map_reused": 1424705,
+            "group_runs": 743991,
+            "group_cells": 39793037,
+            "reused_cells": 1380191,
+            "snapshot_cells": 700254,
+            "peak_cells": 122772,
+            "peak_bytes": 2680012
+          }
+        },
+        "Lehmer": {
+          "median_ms": 2424.7873630001777,
+          "runs_ms": [
+            2424.7873630001777,
+            2415.4346060004173,
+            2416.8470220001836,
+            2424.902163000297,
+            2482.114974999604
+          ],
+          "stats": {
+            "calls": 0,
+            "updates": 0,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "map_positions": 0,
+            "map_reused": 0,
+            "group_runs": 0,
+            "group_cells": 0,
+            "reused_cells": 0,
+            "snapshot_cells": 0,
+            "peak_cells": 0,
+            "peak_bytes": 0
+          }
+        }
+      },
+      "validation_seconds": 1.0830151689997365
+    }
+  }
+}

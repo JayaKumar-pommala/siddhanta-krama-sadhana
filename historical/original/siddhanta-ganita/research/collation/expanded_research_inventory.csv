@@ -1,0 +1,13 @@
+topic_id,sanskrit_topic,mathematical_scope,candidate_witness_or_text,priority,status,verified_new_loci
+E01,"ज्या, कोटिज्या, उत्क्रमज्या","Trigonometric tables, interpolation and applications",SS 2; AB Gaṇita; both Mumbai witnesses for applications,high,PLANNED; exact new loci not registered,0
+E02,"वृत्त, धनुः, शर, त्रिज्या","Circle geometry, arcs, chords and sagittas",SS 2; AB Gaṇita; further mathematical passages,high,PLANNED; exact new loci not registered,0
+E03,गोलगणित,Spherical geometry and coordinate relations,SS XII–XIII; SS-MUM-293; SS-MUM-294,high,PLANNED; exact new loci not registered,0
+E04,कालगणना,Astronomical time and rotation,SS 1; SS XII; SS-MUM-293,high,PLANNED; exact new loci not registered,0
+E05,क्रान्ति,Declination and angular relationships,SS 2; SS XI–XII; SS-MUM-293,high,PLANNED; exact new loci not registered,0
+E06,"अक्षांश, अक्षज्या",Latitude and latitude-dependent geometry,SS-MUM-293; SS-MUM-294; locate exact verses,high,PLANNED; exact new loci not registered,0
+E07,छायागणित,Shadow lengths and geometrical procedures,SS and AB; locate exact verses,medium,PLANNED; exact new loci not registered,0
+E08,उदयास्त,"Rising, setting and ascensional geometry",SS 9 and related chapters; locate exact verses,medium,PLANNED; exact new loci not registered,0
+E09,ग्रहणगणित,Eclipse geometry and contact calculations,SS eclipse chapters; locate exact verses,medium,PLANNED; exact new loci not registered,0
+E10,ग्रहगणित,Planetary positions and correction procedures,SS planetary chapters; locate exact verses,medium,PLANNED; exact new loci not registered,0
+E11,यन्त्र,Astronomical instruments and graduated circles,SS XIII; SS-MUM-293; यन्त्रप्रकाशः acquisition lead,high,PLANNED; exact new loci not registered,0
+E12,छेद्यक,Geometrical construction and projection,SS-MUM-293; SS-MUM-294; locate exact verses,medium,PLANNED; exact new loci not registered,0

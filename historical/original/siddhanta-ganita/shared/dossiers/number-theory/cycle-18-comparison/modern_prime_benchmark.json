@@ -1,0 +1,1317 @@
+{
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "sympy": "1.14.0",
+  "gmp": "6.3.0",
+  "notes": "Standalone microseconds per call, median of 5 repeated batches; GMP includes Python ctypes and conversion. Seeded random-base tests are reproducible experiments not proof or security RNG. Proof verification is not generation. Range screen timings include validation; sieve counts not exported. Above deterministic bound PRP passes are not proof. Exact GMP comparison uses same finite bounds and bases, including string conversion, parsing and allocation; C compiled with gcc -O3. -1 means unsupported.",
+  "standalone": [
+    {
+      "n": "999999999989",
+      "digits": 12,
+      "reference": "bounded theorem",
+      "measurements": {
+        "Cycle17_bounded": {
+          "result": true,
+          "median_us": 27.112419999999997,
+          "samples_us": [
+            27.433106666666667,
+            27.112419999999997,
+            28.31416666666667,
+            25.687213333333332,
+            25.07936
+          ],
+          "loops": 150
+        },
+        "SymPy_isprime": {
+          "result": true,
+          "median_us": 16.685253333333335,
+          "samples_us": [
+            16.900446666666667,
+            16.844826666666666,
+            16.63418,
+            16.628573333333335,
+            16.685253333333335
+          ],
+          "loops": 150
+        },
+        "BPSW": {
+          "result": true,
+          "median_us": 25.17878,
+          "samples_us": [
+            25.78656,
+            25.17778,
+            25.17878,
+            24.982286666666667,
+            25.901266666666665
+          ],
+          "loops": 150
+        },
+        "GMP25": {
+          "result": 2,
+          "median_us": 5.049,
+          "samples_us": [
+            5.189946666666667,
+            5.049,
+            4.9767600000000005,
+            5.20878,
+            5.046593333333333
+          ],
+          "loops": 150
+        },
+        "MR16_seeded": {
+          "result": true,
+          "median_us": 70.19575999999999,
+          "samples_us": [
+            68.67126666666667,
+            70.65746,
+            70.19575999999999,
+            68.06281333333334,
+            75.53139333333333
+          ],
+          "loops": 150
+        },
+        "SolovayStrassen8_seeded": {
+          "result": true,
+          "median_us": 56.499206666666666,
+          "samples_us": [
+            58.809419999999996,
+            56.234606666666664,
+            56.322806666666665,
+            56.524440000000006,
+            56.499206666666666
+          ],
+          "loops": 150
+        },
+        "Fermat_base2": {
+          "result": true,
+          "median_us": 3.3542533333333338,
+          "samples_us": [
+            3.3039133333333335,
+            3.4104666666666668,
+            3.3047733333333333,
+            3.3957800000000002,
+            3.3542533333333338
+          ],
+          "loops": 150
+        },
+        "GMP_exact_bounded": {
+          "result": 1,
+          "median_us": 3.06281,
+          "samples_us": [
+            3.07406,
+            3.0568366666666664,
+            3.06281,
+            3.06879,
+            3.06031
+          ],
+          "loops": 300
+        }
+      }
+    },
+    {
+      "n": "999999999999999989",
+      "digits": 18,
+      "reference": "bounded theorem",
+      "measurements": {
+        "Cycle17_bounded": {
+          "result": true,
+          "median_us": 42.024546666666666,
+          "samples_us": [
+            42.25335333333333,
+            42.889246666666665,
+            42.024546666666666,
+            41.92893333333333,
+            39.93713333333333
+          ],
+          "loops": 150
+        },
+        "SymPy_isprime": {
+          "result": true,
+          "median_us": 43.27896666666667,
+          "samples_us": [
+            42.10366666666666,
+            43.51532,
+            42.24220666666667,
+            43.319026666666666,
+            43.27896666666667
+          ],
+          "loops": 150
+        },
+        "BPSW": {
+          "result": true,
+          "median_us": 38.47172666666667,
+          "samples_us": [
+            39.6284,
+            37.67619333333334,
+            41.40120666666667,
+            38.41430666666666,
+            38.47172666666667
+          ],
+          "loops": 150
+        },
+        "GMP25": {
+          "result": 1,
+          "median_us": 7.524666666666667,
+          "samples_us": [
+            7.524666666666667,
+            7.424373333333333,
+            7.527866666666667,
+            8.675126666666667,
+            7.40268
+          ],
+          "loops": 150
+        },
+        "MR16_seeded": {
+          "result": true,
+          "median_us": 109.33475999999999,
+          "samples_us": [
+            109.33475999999999,
+            118.10523333333333,
+            108.34653999999999,
+            111.09948,
+            108.30767999999999
+          ],
+          "loops": 150
+        },
+        "SolovayStrassen8_seeded": {
+          "result": true,
+          "median_us": 91.27977333333332,
+          "samples_us": [
+            93.88028666666666,
+            89.81897333333333,
+            95.81833999999999,
+            91.27977333333332,
+            90.80112
+          ],
+          "loops": 150
+        },
+        "Fermat_base2": {
+          "result": true,
+          "median_us": 5.716806666666667,
+          "samples_us": [
+            6.79336,
+            5.259053333333333,
+            5.905293333333333,
+            5.370686666666667,
+            5.716806666666667
+          ],
+          "loops": 150
+        },
+        "GMP_exact_bounded": {
+          "result": 1,
+          "median_us": 4.08238,
+          "samples_us": [
+            4.114263333333334,
+            4.076703333333334,
+            4.08238,
+            4.022223333333334,
+            4.625430000000001
+          ],
+          "loops": 300
+        }
+      }
+    },
+    {
+      "n": "99999999999999999989",
+      "digits": 20,
+      "reference": "bounded theorem",
+      "measurements": {
+        "Cycle17_bounded": {
+          "result": true,
+          "median_us": 86.09222666666668,
+          "samples_us": [
+            87.88078666666667,
+            85.07249333333333,
+            86.43167333333334,
+            83.549,
+            86.09222666666668
+          ],
+          "loops": 150
+        },
+        "SymPy_isprime": {
+          "result": true,
+          "median_us": 87.28402,
+          "samples_us": [
+            89.9696,
+            87.28402,
+            88.82681333333333,
+            86.43814666666667,
+            86.22389333333332
+          ],
+          "loops": 150
+        },
+        "BPSW": {
+          "result": true,
+          "median_us": 42.96242,
+          "samples_us": [
+            42.96242,
+            42.45666000000001,
+            41.93254,
+            43.73398666666667,
+            43.695193333333336
+          ],
+          "loops": 150
+        },
+        "GMP25": {
+          "result": 1,
+          "median_us": 10.565513333333334,
+          "samples_us": [
+            11.331193333333333,
+            10.565513333333334,
+            11.359506666666666,
+            10.515766666666666,
+            9.938360000000001
+          ],
+          "loops": 150
+        },
+        "MR16_seeded": {
+          "result": true,
+          "median_us": 140.63889333333333,
+          "samples_us": [
+            139.81191333333334,
+            140.63889333333333,
+            137.86464666666666,
+            141.83235333333334,
+            142.00094666666666
+          ],
+          "loops": 150
+        },
+        "SolovayStrassen8_seeded": {
+          "result": true,
+          "median_us": 113.25580000000001,
+          "samples_us": [
+            113.91198,
+            113.85903333333334,
+            111.06923333333334,
+            113.25580000000001,
+            111.36167999999999
+          ],
+          "loops": 150
+        },
+        "Fermat_base2": {
+          "result": true,
+          "median_us": 6.341613333333334,
+          "samples_us": [
+            7.366886666666666,
+            6.0907,
+            6.341613333333334,
+            6.911073333333333,
+            6.287
+          ],
+          "loops": 150
+        },
+        "GMP_exact_bounded": {
+          "result": 1,
+          "median_us": 9.875236666666666,
+          "samples_us": [
+            10.400093333333334,
+            9.92154,
+            9.72274,
+            9.875236666666666,
+            9.55926
+          ],
+          "loops": 300
+        }
+      }
+    },
+    {
+      "n": "999999999999999999999743",
+      "digits": 24,
+      "reference": "bounded theorem",
+      "measurements": {
+        "Cycle17_bounded": {
+          "result": true,
+          "median_us": 108.50243333333333,
+          "samples_us": [
+            113.11818666666666,
+            106.81002666666667,
+            109.49066,
+            108.50243333333333,
+            106.84995333333333
+          ],
+          "loops": 150
+        },
+        "SymPy_isprime": {
+          "result": true,
+          "median_us": 111.91384,
+          "samples_us": [
+            115.40456666666667,
+            111.91384,
+            114.68594666666667,
+            111.29824666666667,
+            110.63632000000001
+          ],
+          "loops": 150
+        },
+        "BPSW": {
+          "result": true,
+          "median_us": 35.429480000000005,
+          "samples_us": [
+            37.59326666666667,
+            33.740606666666665,
+            35.429480000000005,
+            34.23714666666667,
+            35.66676666666667
+          ],
+          "loops": 150
+        },
+        "GMP25": {
+          "result": 1,
+          "median_us": 9.46118,
+          "samples_us": [
+            9.46118,
+            10.150286666666666,
+            8.99882,
+            9.907046666666668,
+            9.260546666666666
+          ],
+          "loops": 150
+        },
+        "MR16_seeded": {
+          "result": true,
+          "median_us": 161.33352,
+          "samples_us": [
+            162.98480666666666,
+            161.33352,
+            157.08064666666667,
+            159.23362,
+            161.42986666666667
+          ],
+          "loops": 150
+        },
+        "SolovayStrassen8_seeded": {
+          "result": true,
+          "median_us": 138.2476266666667,
+          "samples_us": [
+            138.2476266666667,
+            143.68494666666666,
+            135.36315333333332,
+            145.536,
+            135.76348666666667
+          ],
+          "loops": 150
+        },
+        "Fermat_base2": {
+          "result": true,
+          "median_us": 7.296786666666667,
+          "samples_us": [
+            7.303466666666666,
+            7.296786666666667,
+            7.364486666666667,
+            7.268680000000001,
+            7.273413333333333
+          ],
+          "loops": 150
+        },
+        "GMP_exact_bounded": {
+          "result": 1,
+          "median_us": 11.982543333333332,
+          "samples_us": [
+            12.02938,
+            11.982543333333332,
+            11.949293333333333,
+            12.03055,
+            11.97777
+          ],
+          "loops": 300
+        }
+      }
+    },
+    {
+      "n": "999999999999999999999999999989",
+      "digits": 30,
+      "reference": "verified recursive certificate",
+      "measurements": {
+        "SymPy_isprime": {
+          "result": true,
+          "median_us": 76.87715333333334,
+          "samples_us": [
+            76.42106666666666,
+            78.72406666666667,
+            80.37368,
+            76.87715333333334,
+            75.67448
+          ],
+          "loops": 150
+        },
+        "BPSW": {
+          "result": true,
+          "median_us": 76.52302666666667,
+          "samples_us": [
+            78.92624,
+            75.54694666666667,
+            76.52302666666667,
+            75.48178666666666,
+            78.43162
+          ],
+          "loops": 150
+        },
+        "GMP25": {
+          "result": 1,
+          "median_us": 14.462846666666666,
+          "samples_us": [
+            18.85912666666667,
+            15.021886666666667,
+            14.451293333333332,
+            14.462846666666666,
+            14.40716
+          ],
+          "loops": 150
+        },
+        "MR16_seeded": {
+          "result": true,
+          "median_us": 245.38194000000001,
+          "samples_us": [
+            242.79324666666668,
+            245.55553333333333,
+            240.5334333333333,
+            248.84128,
+            245.38194000000001
+          ],
+          "loops": 150
+        },
+        "SolovayStrassen8_seeded": {
+          "result": true,
+          "median_us": 188.72022,
+          "samples_us": [
+            187.55133333333333,
+            188.72022,
+            189.87535999999997,
+            185.36824,
+            190.16232666666667
+          ],
+          "loops": 150
+        },
+        "Fermat_base2": {
+          "result": true,
+          "median_us": 11.712033333333332,
+          "samples_us": [
+            12.35226,
+            11.500913333333333,
+            11.729926666666666,
+            11.536773333333333,
+            11.712033333333332
+          ],
+          "loops": 150
+        },
+        "Cycle17_verify_existing_certificate": {
+          "result": true,
+          "median_us": 173.47920000000002,
+          "samples_us": [
+            182.72965,
+            177.645,
+            171.98145000000002,
+            173.47920000000002,
+            166.714
+          ],
+          "loops": 20
+        }
+      }
+    },
+    {
+      "n": "9999999999999999999999999999999999999983",
+      "digits": 40,
+      "reference": "verified recursive certificate",
+      "measurements": {
+        "SymPy_isprime": {
+          "result": true,
+          "median_us": 79.2755,
+          "samples_us": [
+            80.87631333333334,
+            79.10804666666667,
+            81.33860666666668,
+            78.45866666666667,
+            79.2755
+          ],
+          "loops": 150
+        },
+        "BPSW": {
+          "result": true,
+          "median_us": 78.79804666666666,
+          "samples_us": [
+            77.67522,
+            78.79804666666666,
+            80.39905333333333,
+            80.72214666666667,
+            77.26219999999999
+          ],
+          "loops": 150
+        },
+        "GMP25": {
+          "result": 1,
+          "median_us": 21.463853333333333,
+          "samples_us": [
+            21.540433333333333,
+            21.463853333333333,
+            21.240913333333335,
+            21.430066666666665,
+            22.446466666666666
+          ],
+          "loops": 150
+        },
+        "MR16_seeded": {
+          "result": true,
+          "median_us": 388.75962,
+          "samples_us": [
+            388.75962,
+            379.60317333333336,
+            385.57836,
+            389.35985999999997,
+            429.29238666666663
+          ],
+          "loops": 150
+        },
+        "SolovayStrassen8_seeded": {
+          "result": true,
+          "median_us": 288.17564,
+          "samples_us": [
+            288.17564,
+            286.34682,
+            294.1684666666667,
+            296.2835533333333,
+            288.14844
+          ],
+          "loops": 150
+        },
+        "Fermat_base2": {
+          "result": true,
+          "median_us": 18.382546666666666,
+          "samples_us": [
+            18.382546666666666,
+            18.476093333333335,
+            18.36098666666667,
+            19.71956,
+            18.321786666666668
+          ],
+          "loops": 150
+        },
+        "Cycle17_verify_existing_certificate": {
+          "result": true,
+          "median_us": 271.0717,
+          "samples_us": [
+            271.0717,
+            264.622,
+            266.02709999999996,
+            304.00175,
+            275.68015
+          ],
+          "loops": 20
+        }
+      }
+    },
+    {
+      "n": "100000000000000000619999999999999999999829999999999999998947",
+      "digits": 60,
+      "reference": "verified recursive certificate",
+      "measurements": {
+        "SymPy_isprime": {
+          "result": true,
+          "median_us": 155.18408,
+          "samples_us": [
+            154.22764,
+            159.49891333333332,
+            155.18408,
+            157.80983333333333,
+            154.45745333333335
+          ],
+          "loops": 150
+        },
+        "BPSW": {
+          "result": true,
+          "median_us": 160.32689333333335,
+          "samples_us": [
+            176.45798000000002,
+            160.42584,
+            152.20785999999998,
+            155.14174666666668,
+            160.32689333333335
+          ],
+          "loops": 150
+        },
+        "GMP25": {
+          "result": 1,
+          "median_us": 42.209493333333334,
+          "samples_us": [
+            44.01034,
+            41.94336,
+            42.12249333333333,
+            42.38509333333333,
+            42.209493333333334
+          ],
+          "loops": 150
+        },
+        "MR16_seeded": {
+          "result": true,
+          "median_us": 823.4225333333334,
+          "samples_us": [
+            817.33236,
+            845.2586066666667,
+            822.1024133333333,
+            823.4225333333334,
+            866.36352
+          ],
+          "loops": 150
+        },
+        "SolovayStrassen8_seeded": {
+          "result": true,
+          "median_us": 543.0397266666666,
+          "samples_us": [
+            557.0111666666667,
+            540.4057533333333,
+            537.2536733333334,
+            610.1027733333333,
+            543.0397266666666
+          ],
+          "loops": 150
+        },
+        "Fermat_base2": {
+          "result": true,
+          "median_us": 40.04396666666667,
+          "samples_us": [
+            41.09682,
+            39.36554666666667,
+            39.50168,
+            40.04396666666667,
+            41.1025
+          ],
+          "loops": 150
+        },
+        "Cycle17_verify_existing_certificate": {
+          "result": true,
+          "median_us": 336.6945,
+          "samples_us": [
+            355.85535,
+            327.6499,
+            336.6945,
+            329.0725,
+            406.92625
+          ],
+          "loops": 20
+        }
+      }
+    },
+    {
+      "n": "1000000000000000000000000000000000000026900000000000238505329999999999999999889379999999999594925643",
+      "digits": 100,
+      "reference": "verified recursive certificate",
+      "measurements": {
+        "SymPy_isprime": {
+          "result": true,
+          "median_us": 429.796,
+          "samples_us": [
+            421.75388,
+            429.796,
+            422.06976000000003,
+            433.7764,
+            436.1063
+          ],
+          "loops": 50
+        },
+        "BPSW": {
+          "result": true,
+          "median_us": 432.83538,
+          "samples_us": [
+            417.14634,
+            433.42246,
+            434.60664,
+            427.45288,
+            432.83538
+          ],
+          "loops": 50
+        },
+        "GMP25": {
+          "result": 1,
+          "median_us": 125.94726,
+          "samples_us": [
+            122.15956,
+            123.77258,
+            125.94726,
+            127.31832,
+            134.2061
+          ],
+          "loops": 50
+        },
+        "MR16_seeded": {
+          "result": true,
+          "median_us": 2298.70404,
+          "samples_us": [
+            2289.8429,
+            2269.1367400000004,
+            2298.70404,
+            2317.38236,
+            2344.84452
+          ],
+          "loops": 50
+        },
+        "SolovayStrassen8_seeded": {
+          "result": true,
+          "median_us": 1461.94182,
+          "samples_us": [
+            1500.33484,
+            1447.52672,
+            1461.94182,
+            1461.8803400000002,
+            1538.77172
+          ],
+          "loops": 50
+        },
+        "Fermat_base2": {
+          "result": true,
+          "median_us": 119.32106,
+          "samples_us": [
+            125.50016000000001,
+            122.02836,
+            119.32106,
+            117.93758,
+            116.49464
+          ],
+          "loops": 50
+        },
+        "Cycle17_verify_existing_certificate": {
+          "result": true,
+          "median_us": 525.62745,
+          "samples_us": [
+            524.9915500000001,
+            519.3770999999999,
+            532.7347,
+            551.6537,
+            525.62745
+          ],
+          "loops": 20
+        }
+      }
+    },
+    {
+      "n": "100000000000000000000000000000000000000000000000000000000000000000000000000000906999999998676333888899994311520758725154800000023841150459690009661239309753696399999965840079474191",
+      "digits": 180,
+      "reference": "verified recursive certificate",
+      "measurements": {
+        "SymPy_isprime": {
+          "result": true,
+          "median_us": 2510.72492,
+          "samples_us": [
+            2500.87628,
+            2521.1374,
+            2541.77788,
+            2487.1726400000002,
+            2510.72492
+          ],
+          "loops": 50
+        },
+        "BPSW": {
+          "result": true,
+          "median_us": 2456.5922,
+          "samples_us": [
+            2450.9388599999997,
+            2456.5922,
+            2521.42524,
+            2585.25994,
+            2445.22962
+          ],
+          "loops": 50
+        },
+        "GMP25": {
+          "result": 1,
+          "median_us": 472.03856,
+          "samples_us": [
+            482.42718,
+            488.16404,
+            469.50014,
+            472.03856,
+            460.94926
+          ],
+          "loops": 50
+        },
+        "MR16_seeded": {
+          "result": true,
+          "median_us": 10907.47832,
+          "samples_us": [
+            10702.3711,
+            10907.47832,
+            11144.12926,
+            10954.79434,
+            10855.08684
+          ],
+          "loops": 50
+        },
+        "SolovayStrassen8_seeded": {
+          "result": true,
+          "median_us": 6211.8859,
+          "samples_us": [
+            6211.8859,
+            6167.49406,
+            6227.01808,
+            6153.407980000001,
+            6234.5398
+          ],
+          "loops": 50
+        },
+        "Fermat_base2": {
+          "result": true,
+          "median_us": 553.59614,
+          "samples_us": [
+            553.59614,
+            556.5501999999999,
+            547.2728199999999,
+            548.5219000000001,
+            613.0586999999999
+          ],
+          "loops": 50
+        },
+        "Cycle17_verify_existing_certificate": {
+          "result": true,
+          "median_us": 1353.95265,
+          "samples_us": [
+            1367.25315,
+            1353.95265,
+            1340.6271000000002,
+            1371.96375,
+            1349.91905
+          ],
+          "loops": 20
+        }
+      }
+    }
+  ],
+  "screen_range_100000": {
+    "Cycle17_bounded": {
+      "seconds": 0.07334837700000207,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    "SymPy_isprime": {
+      "seconds": 0.06440277500041702,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    "BPSW": {
+      "seconds": 0.12474147900138632,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    "GMP25": {
+      "seconds": 0.26981321499988553,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    "MR16_seeded": {
+      "seconds": 0.5221125650004979,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    "SolovayStrassen8_seeded": {
+      "seconds": 0.46240461099841923,
+      "false_positive": 0,
+      "false_negative": 0
+    },
+    "Fermat_base2": {
+      "seconds": 0.07979366399922583,
+      "false_positive": 78,
+      "false_negative": 0
+    }
+  },
+  "adversarial": [
+    {
+      "n": "341",
+      "factor": "11",
+      "results": {
+        "Cycle17_bounded": false,
+        "SymPy_isprime": false,
+        "BPSW": false,
+        "GMP25": 0,
+        "MR16_seeded": false,
+        "SolovayStrassen8_seeded": false,
+        "Fermat_base2": true,
+        "GMP_exact_bounded": 0
+      }
+    },
+    {
+      "n": "561",
+      "factor": "3",
+      "results": {
+        "Cycle17_bounded": false,
+        "SymPy_isprime": false,
+        "BPSW": false,
+        "GMP25": 0,
+        "MR16_seeded": false,
+        "SolovayStrassen8_seeded": false,
+        "Fermat_base2": true,
+        "GMP_exact_bounded": 0
+      }
+    },
+    {
+      "n": "2047",
+      "factor": "23",
+      "results": {
+        "Cycle17_bounded": false,
+        "SymPy_isprime": false,
+        "BPSW": false,
+        "GMP25": 0,
+        "MR16_seeded": false,
+        "SolovayStrassen8_seeded": false,
+        "Fermat_base2": true,
+        "GMP_exact_bounded": 0
+      }
+    },
+    {
+      "n": "1373653",
+      "factor": "829",
+      "results": {
+        "Cycle17_bounded": false,
+        "SymPy_isprime": false,
+        "BPSW": false,
+        "GMP25": 0,
+        "MR16_seeded": false,
+        "SolovayStrassen8_seeded": false,
+        "Fermat_base2": true,
+        "GMP_exact_bounded": 0
+      }
+    },
+    {
+      "n": "25326001",
+      "factor": "2251",
+      "results": {
+        "Cycle17_bounded": false,
+        "SymPy_isprime": false,
+        "BPSW": false,
+        "GMP25": 0,
+        "MR16_seeded": false,
+        "SolovayStrassen8_seeded": false,
+        "Fermat_base2": true,
+        "GMP_exact_bounded": 0
+      }
+    },
+    {
+      "n": "3215031751",
+      "factor": "151",
+      "results": {
+        "Cycle17_bounded": false,
+        "SymPy_isprime": false,
+        "BPSW": false,
+        "GMP25": 0,
+        "MR16_seeded": false,
+        "SolovayStrassen8_seeded": false,
+        "Fermat_base2": true,
+        "GMP_exact_bounded": 0
+      }
+    },
+    {
+      "n": "341550071728321",
+      "factor": "10670053",
+      "results": {
+        "Cycle17_bounded": false,
+        "SymPy_isprime": false,
+        "BPSW": false,
+        "GMP25": 0,
+        "MR16_seeded": false,
+        "SolovayStrassen8_seeded": false,
+        "Fermat_base2": true,
+        "GMP_exact_bounded": 0
+      }
+    },
+    {
+      "n": "3825123056546413051",
+      "factor": "149491",
+      "results": {
+        "Cycle17_bounded": false,
+        "SymPy_isprime": false,
+        "BPSW": false,
+        "GMP25": 0,
+        "MR16_seeded": false,
+        "SolovayStrassen8_seeded": false,
+        "Fermat_base2": true,
+        "GMP_exact_bounded": 0
+      }
+    },
+    {
+      "n": "318665857834031151167461",
+      "factor": "399165290221",
+      "results": {
+        "Cycle17_bounded": false,
+        "SymPy_isprime": false,
+        "BPSW": false,
+        "GMP25": 0,
+        "MR16_seeded": false,
+        "SolovayStrassen8_seeded": false,
+        "Fermat_base2": true,
+        "GMP_exact_bounded": 0
+      }
+    },
+    {
+      "n": "3317044064679887385961981",
+      "factor": "1287836182261",
+      "results": {
+        "SymPy_isprime": false,
+        "BPSW": false,
+        "GMP25": 0,
+        "MR16_seeded": false,
+        "SolovayStrassen8_seeded": false,
+        "Fermat_base2": true,
+        "GMP_exact_bounded": -1
+      }
+    }
+  ],
+  "general_proof_retest": [
+    {
+      "digits": 40,
+      "n": "3564709057769235019330224731840047492457",
+      "status": "inconclusive",
+      "seconds": 0.09691193599974213,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 40,
+      "n": "6880676111852865129287564195815552608511",
+      "status": "prime",
+      "seconds": 0.0027553899999475107,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 40,
+      "n": "8028198418660090884511933055941150127509",
+      "status": "prime",
+      "seconds": 0.0034682530003919965,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 40,
+      "n": "6224148966764424790143392434431678536137",
+      "status": "inconclusive",
+      "seconds": 0.09293365400117182,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 40,
+      "n": "6345233191975241045523981022747591903267",
+      "status": "prime",
+      "seconds": 0.0064742199992906535,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 40,
+      "n": "8756744833950160193599367275003553320211",
+      "status": "prime",
+      "seconds": 0.02264141899831884,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 60,
+      "n": "375920815963646766688545743317304966394859163370872237413319",
+      "status": "inconclusive",
+      "seconds": 0.10418206499889493,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 60,
+      "n": "456593117208045589813293475767094246896386184435431819278591",
+      "status": "inconclusive",
+      "seconds": 0.11948747600035858,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 60,
+      "n": "883649194673250788118371350958344549582604055010407644189731",
+      "status": "inconclusive",
+      "seconds": 0.15557323300163262,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 60,
+      "n": "198670936371383348493673398288881878955577551127266286873791",
+      "status": "inconclusive",
+      "seconds": 0.1381331569991744,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 60,
+      "n": "565600715072241986543677472874069210275897538068585910935167",
+      "status": "inconclusive",
+      "seconds": 0.15694540000004054,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 60,
+      "n": "200616486903300357179859988679243007509545261005853005883579",
+      "status": "inconclusive",
+      "seconds": 0.1639382419998583,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 80,
+      "n": "75855720611594487212182916235652713386436214745583852883877392008445094917504433",
+      "status": "inconclusive",
+      "seconds": 0.19967052599895396,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 80,
+      "n": "72145170700451368352236825684942265072186494670324131709889001100800086956192797",
+      "status": "inconclusive",
+      "seconds": 0.2127167750004446,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 80,
+      "n": "93679393966696661702167924848449682597538299734676562051435465960025661761059399",
+      "status": "inconclusive",
+      "seconds": 0.17322842299836338,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 80,
+      "n": "50072200132996433920702573675519021788609495817195267899396188305840453838054549",
+      "status": "inconclusive",
+      "seconds": 0.1823011510005017,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 80,
+      "n": "57482273439845450190371043277387062261539657480646050912995996374517805245399969",
+      "status": "inconclusive",
+      "seconds": 0.21572761599963997,
+      "GMP25": 1,
+      "SymPy": true
+    },
+    {
+      "digits": 80,
+      "n": "46498660092167394611868212379692178249582135847593519309684732810143210735397497",
+      "status": "inconclusive",
+      "seconds": 0.16201205499965,
+      "GMP25": 1,
+      "SymPy": true
+    }
+  ],
+  "range_counts": [
+    {
+      "limit": 10000000,
+      "methods": {
+        "Cycle17_full": {
+          "count": 664579,
+          "median_seconds": 0.013618416000099387,
+          "samples_seconds": [
+            0.034346836000622716,
+            0.013618416000099387,
+            0.013600829001006787
+          ]
+        },
+        "Cycle17_segmented": {
+          "count": 664579,
+          "median_seconds": 0.03146555899911618,
+          "samples_seconds": [
+            0.030241135000323993,
+            0.03146555899911618,
+            0.03283226599887712
+          ]
+        },
+        "NumPy_odd": {
+          "count": 664579,
+          "median_seconds": 0.005414592000306584,
+          "samples_seconds": [
+            0.011484122000183561,
+            0.005358848999094334,
+            0.005414592000306584
+          ]
+        }
+      }
+    },
+    {
+      "limit": 100000000,
+      "methods": {
+        "Cycle17_full": {
+          "count": 5761455,
+          "median_seconds": 0.30603785300081654,
+          "samples_seconds": [
+            0.4716923180003505,
+            0.2986564939983509,
+            0.30603785300081654
+          ]
+        },
+        "Cycle17_segmented": {
+          "count": 5761455,
+          "median_seconds": 0.6125608659986028,
+          "samples_seconds": [
+            0.6125608659986028,
+            0.6174136640001961,
+            0.6059879299991735
+          ]
+        },
+        "NumPy_odd": {
+          "count": 5761455,
+          "median_seconds": 0.1695129800009454,
+          "samples_seconds": [
+            0.1692313350013137,
+            0.1695129800009454,
+            0.17316847300025984
+          ]
+        }
+      }
+    }
+  ],
+  "exact_GMP_range_100000": {
+    "seconds": 0.0777253690012003,
+    "errors": 0
+  },
+  "sieve_family_1000000": {
+    "Cycle17_full": {
+      "count": 78498,
+      "median_seconds": 0.0012551700001495192,
+      "samples_seconds": [
+        0.0034189979996881448,
+        0.0012551700001495192,
+        0.0012214400012453552
+      ]
+    },
+    "Cycle17_segmented": {
+      "count": 78498,
+      "median_seconds": 0.002039101000264054,
+      "samples_seconds": [
+        0.0020826859999942826,
+        0.0019499169993650867,
+        0.002039101000264054
+      ]
+    },
+    "Euler_linear": {
+      "count": 78498,
+      "median_seconds": 0.13462933499977225,
+      "samples_seconds": [
+        0.14406903999952192,
+        0.13462933499977225,
+        0.13309348300026613
+      ]
+    },
+    "Atkin_simple": {
+      "count": 78498,
+      "median_seconds": 0.18946618900008616,
+      "samples_seconds": [
+        0.2141225570012466,
+        0.18946618900008616,
+        0.18887469900073484
+      ]
+    },
+    "Sundaram_sliced": {
+      "count": 78498,
+      "median_seconds": 0.001741812000545906,
+      "samples_seconds": [
+        0.0017529489996377379,
+        0.001733610999508528,
+        0.001741812000545906
+      ]
+    }
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "checks": 45,
+  "passed": 45,
+  "scope": "documentation arithmetic, not historical or observational certification",
+  "records": [
+    {
+      "case": "turn subdivisions",
+      "result": "21600",
+      "expected": "21600",
+      "status": "PASS"
+    },
+    {
+      "case": "time hierarchy",
+      "result": "21600",
+      "expected": "21600",
+      "status": "PASS"
+    },
+    {
+      "case": "AB numeral 16",
+      "result": "119",
+      "expected": "119",
+      "status": "PASS"
+    },
+    {
+      "case": "AB sum",
+      "result": "3438",
+      "expected": "3438",
+      "status": "PASS"
+    },
+    {
+      "case": "SS and AB nodes",
+      "result": "(0, 225, 449, 671, 890, 1105, 1315, 1520, 1719, 1910, 2093, 2267, 2431, 2585, 2728, 2859, 2978, 3084, 3177, 3256, 3321, 3372, 3409, 3431, 3438)",
+      "expected": "(0, 225, 449, 671, 890, 1105, 1315, 1520, 1719, 1910, 2093, 2267, 2431, 2585, 2728, 2859, 2978, 3084, 3177, 3256, 3321, 3372, 3409, 3431, 3438)",
+      "status": "PASS"
+    },
+    {
+      "case": "verse 2.24 numeric complement",
+      "result": "710",
+      "expected": "710",
+      "status": "PASS"
+    },
+    {
+      "case": "first sine difference",
+      "result": "224",
+      "expected": "224",
+      "status": "PASS"
+    },
+    {
+      "case": "forward 1440",
+      "result": "1397",
+      "expected": "1397",
+      "status": "PASS"
+    },
+    {
+      "case": "inverse 1397",
+      "result": "1440",
+      "expected": "1440",
+      "status": "PASS"
+    },
+    {
+      "case": "forward 1000",
+      "result": "8870/9",
+      "expected": "8870/9",
+      "status": "PASS"
+    },
+    {
+      "case": "versed 1000",
+      "result": "1313/9",
+      "expected": "1313/9",
+      "status": "PASS"
+    },
+    {
+      "case": "inverse 8870/9",
+      "result": "1000",
+      "expected": "1000",
+      "status": "PASS"
+    },
+    {
+      "case": "quadrant II",
+      "result": "(Fraction(2978, 1), Fraction(-1719, 1))",
+      "expected": "(2978, -1719)",
+      "status": "PASS"
+    },
+    {
+      "case": "rounded closure residual",
+      "result": "3601",
+      "expected": "3601",
+      "status": "PASS"
+    },
+    {
+      "case": "geometry 1719",
+      "result": "2977.3953382109000675736802610485945987746822313000",
+      "expected": "2977.395338",
+      "absolute_tolerance": 1e-06,
+      "status": "PASS"
+    },
+    {
+      "case": "radius proportional approximation",
+      "result": "4500000/1309",
+      "expected": "3437.738732",
+      "absolute_tolerance": 1e-06,
+      "status": "PASS"
+    },
+    {
+      "case": "recurrence last",
+      "result": "18894768842814913706121639343917244998347560831340532224/5597774487475881147025802420102991163730621337890625",
+      "expected": "3375.407295",
+      "absolute_tolerance": 1e-06,
+      "status": "PASS"
+    },
+    {
+      "case": "rotation duration",
+      "result": "1080",
+      "expected": "1080",
+      "status": "PASS"
+    },
+    {
+      "case": "time degrees",
+      "result": "12",
+      "expected": "12",
+      "status": "PASS"
+    },
+    {
+      "case": "terrestrial cycle days",
+      "result": "1577917828",
+      "expected": "1577917828",
+      "status": "PASS"
+    },
+    {
+      "case": "intercalary months",
+      "result": "1593336",
+      "expected": "1593336",
+      "status": "PASS"
+    },
+    {
+      "case": "tithi count difference",
+      "result": "25082252",
+      "expected": "25082252",
+      "status": "PASS"
+    },
+    {
+      "case": "declination at 1800",
+      "result": "102675/146",
+      "expected": "102675/146",
+      "status": "PASS"
+    },
+    {
+      "case": "declination maximum",
+      "result": "1440",
+      "expected": "1440",
+      "status": "PASS"
+    },
+    {
+      "case": "day circle",
+      "result": "2978",
+      "expected": "2978",
+      "status": "PASS"
+    },
+    {
+      "case": "day/night total",
+      "result": "21600",
+      "expected": "21600",
+      "status": "PASS"
+    },
+    {
+      "case": "day/night symmetry",
+      "result": "5127506069250/568811401",
+      "expected": "5127506069250/568811401",
+      "status": "PASS"
+    },
+    {
+      "case": "shadow hypotenuse",
+      "result": "15",
+      "expected": "15",
+      "status": "PASS"
+    },
+    {
+      "case": "latitude and components",
+      "result": "(Fraction(134985, 61), Fraction(10314, 5), Fraction(13752, 5))",
+      "expected": "(Fraction(134985, 61), Fraction(10314, 5), Fraction(13752, 5))",
+      "status": "PASS"
+    },
+    {
+      "case": "noon shadow and hypotenuse",
+      "result": "(Fraction(10314, 1489), Fraction(20628, 1489))",
+      "expected": "(Fraction(10314, 1489), Fraction(20628, 1489))",
+      "status": "PASS"
+    },
+    {
+      "case": "rising example",
+      "result": "(Fraction(1570, 1), Fraction(1715, 1), Fraction(1915, 1), Fraction(1955, 1), Fraction(1875, 1), Fraction(1770, 1), Fraction(1770, 1), Fraction(1875, 1), Fraction(1955, 1), Fraction(1915, 1), Fraction(1715, 1), Fraction(1570, 1))",
+      "expected": "(1570, 1715, 1915, 1955, 1875, 1770, 1770, 1875, 1955, 1915, 1715, 1570)",
+      "status": "PASS"
+    },
+    {
+      "case": "local durations total",
+      "result": "21600",
+      "expected": "21600",
+      "status": "PASS"
+    },
+    {
+      "case": "sign traversal",
+      "result": "1800",
+      "expected": "1800",
+      "status": "PASS"
+    },
+    {
+      "case": "lagna threshold boundary",
+      "result": "boundary",
+      "expected": "boundary",
+      "status": "PASS"
+    },
+    {
+      "case": "central contact halves",
+      "result": "(Fraction(10, 3), Fraction(5, 6))",
+      "expected": "(Fraction(10, 3), Fraction(5, 6))",
+      "status": "PASS"
+    },
+    {
+      "case": "offset contact inner",
+      "result": "2/3",
+      "expected": "2/3",
+      "status": "PASS"
+    },
+    {
+      "case": "linear partial grasp",
+      "result": "25",
+      "expected": "25",
+      "status": "PASS"
+    },
+    {
+      "case": "nati alternatives",
+      "result": "(Fraction(24, 1), Fraction(1719, 70), Fraction(49, 2))",
+      "expected": "(24, Fraction(1719, 70), Fraction(49, 2))",
+      "status": "PASS"
+    },
+    {
+      "case": "one day mean Sun",
+      "result": "23328000000/394479457",
+      "expected": "23328000000/394479457",
+      "status": "PASS"
+    },
+    {
+      "case": "mean node closure",
+      "result": "123",
+      "expected": "123",
+      "status": "PASS"
+    },
+    {
+      "case": "manda magnitude",
+      "result": "1337/8",
+      "expected": "1337/8",
+      "status": "PASS"
+    },
+    {
+      "case": "five sinkings",
+      "result": "5",
+      "expected": "5",
+      "status": "PASS"
+    },
+    {
+      "case": "three radii default",
+      "result": "(Fraction(49, 1), Fraction(40, 1), Fraction(15, 1))",
+      "expected": "(49, 40, 15)",
+      "status": "PASS"
+    },
+    {
+      "case": "three radii scale 2",
+      "result": "(Fraction(49, 1), Fraction(80, 1), Fraction(30, 1))",
+      "expected": "(49, 80, 30)",
+      "status": "PASS"
+    },
+    {
+      "case": "three points",
+      "result": "(Fraction(0, 1), Fraction(0, 1), Fraction(1, 1))",
+      "expected": "(0, 0, 1)",
+      "status": "PASS"
+    }
+  ]
+}

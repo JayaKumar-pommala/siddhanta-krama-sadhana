@@ -1,0 +1,137 @@
+id,parent,kind,description,source_locator,status,evidence,notes
+E-013-01,LIL-013,example_group,Addition and subtraction of listed quantities,Lil_13,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-031-01,LIL-031,example_group,Common denominators: addition and subtraction,Lil_31,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-033-01,LIL-033,example_group,Nested fractional gift,Lil_33,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-033; tests/test_lilavati_opening.py; result 1/1280 dramma = 1 varāṭaka,Arithmetic reproduction only; parent textual gates remain separate.
+E-035-01,LIL-035,example_group,Mixed unit with added or subtracted fraction,Lil_35,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-050-01,LIL-050,example_group,Reverse operation problem,Lil_50,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-057-01,LIL-057,example_group,Pair from sum 101 and difference 25,Lil_57,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-059-01,LIL-059,example_group,Pair from difference 8 and squared difference 400,Lil_59,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-067-01,LIL-067,example_group,"Swan group, root-decrease problem",Lil_67,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-068-01,LIL-068,example_group,Quantity plus nine roots equals 1240,Lil_68,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-069-01,LIL-069,example_group,Swan group with root and fractional remainder,Lil_69,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-070-01,LIL-070,example_group,Arrow-count arithmetic problem,Lil_70,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-071-01,LIL-071,example_group,Bee-group fractional/root problem,Lil_71,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-072-01,LIL-072,example_group,Quantity with root and fractional increase,Lil_72,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-074-01,LIL-074,example_group,Saffron proportional purchase,Lil_74,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-075-01,LIL-075,example_group,Camphor proportional purchase,Lil_75,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-081-01,LIL-081,example_group,Grain measure with altered vessel,Lil_81,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-089-01,LIL-089,example_group,Exchange of mangoes and pomegranates,Lil_89,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-091-01,LIL-091,example_group,Capital and interest from total,Lil_91,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-097-01,LIL-097,example_group,Four streams filling a reservoir,Lil_97,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-109-01,LIL-109,example_group,Gold alloy grade example,Lil_109,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-118-01,LIL-118,example_group,Successive sums 1 through 9,Lil_118,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-120-01,LIL-120,example_group,Sums of squares and cubes 1 through 9,Lil_120,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-122-01,LIL-122,example_group,Fifteen-day gifts with increasing amount,Lil_122,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-123-01,LIL-123,example_group,"Progression: initial 7, increment 5, count 8",Lil_123,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-125-01,LIL-125,example_group,Recover first term of progression,Lil_125,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-127-01,LIL-127,example_group,Recover common increment from journey,Lil_127,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-131-01,LIL-131,example_group,Geometric doubling gift,Lil_131,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-137-01,LIL-137,example_group,"Triangle sides 3, 4, 5; recover each unknown",Lil_137,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-139-01,LIL-139,example_group,Approximate root for equal legs 13/4,Lil_139,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-143-01,LIL-143,example_group,Multiple right triangles with base 12,Lil_143,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-148-01,LIL-148,example_group,Construct all three sides of a right triangle,Lil_148,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-167-01,LIL-167,example_group,"Triangle sides 13, 14, 15",Lil_167,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-168-01,LIL-168,example_group,Triangle with external perpendicular,Lil_168,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-170-01,LIL-170,example_group,Quadrilateral comparison of area methods,Lil_170,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-200-01,LIL-200,example_group,Diameter 7 and circumference 22; reverse calculation,Lil_200,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-205-01,LIL-205,example_group,Diameter 10 and chord 6; find sagitta and inverse quantities,Lil_205,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-209-01,LIL-209,example_group,Inscribed polygon sides with diameter 2000,Lil_209,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-211-01,LIL-211,example_group,Direct chord table using nine arcs,Lil_211,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-213-01,LIL-213,example_group,Inverse arc examples,Lil_213,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-215-01,LIL-215,example_group,Irregular excavation dimensions (continues at 216),Lil_215–216,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-218-01,LIL-218,example_group,"Excavation top 10×12, bottom 5×6, depth 7",Lil_218,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-219-01,LIL-219,example_group,Pointed square and circular excavation,Lil_219,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-222-01,LIL-222,example_group,Brick-count and courses example,Lil_222,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-224-01,LIL-224,example_group,Lengthwise sawing,Lil_224,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-226-01,LIL-226,example_group,Crosswise sawing,Lil_226,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-228-01,LIL-228,example_group,Material-dependent grain heaps,Lil_228,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-235-01,LIL-235,example_group,Lamp and gnomon shadow,Lil_235,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-237-01,LIL-237,example_group,Recover lamp height,Lil_237,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-240-01,LIL-240,example_group,Two-position shadow measurement,Lil_240,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-260-01,LIL-260,example_group,Combined remainder procedure,Lil_260,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-262-01,LIL-262,example_group,Distinct digits: three arrangements problems,Lil_262,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-263-01,LIL-263,example_group,Arrangements of attributes,Lil_263,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-265-01,LIL-265,example_group,Repeated digits: two problems,Lil_265,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-267-01,LIL-267,example_group,Six distinct nonzero digits,Lil_267,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-270-01,LIL-270,example_group,Five positive digits summing to 13,Lil_270,PENDING,,Inventory lead; split every requested quantity or distinct numerical case into child items before completion.
+E-031-01-01,E-031-01,example_subcase,"Addition of 3, 1/5, 1/3",Lil_31 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-031-01-02,E-031-01,example_subcase,Subtract 1/63 from 1/14,Lil_31 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-035-01-01,E-035-01,example_subcase,2 increased by 1/4,Lil_35 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-035-01-02,E-035-01,example_subcase,3 diminished by 1/4,Lil_35 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-137-01-01,E-137-01,example_subcase,Hypotenuse from two legs,Lil_137 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-137-01-02,E-137-01,example_subcase,Perpendicular from base and hypotenuse,Lil_137 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-137-01-03,E-137-01,example_subcase,Base from perpendicular and hypotenuse,Lil_137 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-200-01-01,E-200-01,example_subcase,Circumference from diameter,Lil_200 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-200-01-02,E-200-01,example_subcase,Diameter from circumference,Lil_200 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-205-01-01,E-205-01,example_subcase,Sagitta from diameter and chord,Lil_205 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-205-01-02,E-205-01,example_subcase,Chord from diameter and sagitta,Lil_205 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-205-01-03,E-205-01,example_subcase,Diameter from chord and sagitta,Lil_205 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-219-01-01,E-219-01,example_subcase,Square excavation,Lil_219 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-219-01-02,E-219-01,example_subcase,Circular excavation,Lil_219 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-228-01-01,E-228-01,example_subcase,Coarse grain,Lil_228 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-228-01-02,E-228-01,example_subcase,Fine grain,Lil_228 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-228-01-03,E-228-01,example_subcase,Bearded grain,Lil_228 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-262-01-01,E-262-01,example_subcase,Digits 2 and 8,Lil_262 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-262-01-02,E-262-01,example_subcase,"Digits 3, 9 and 8",Lil_262 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-262-01-03,E-262-01,example_subcase,Digits 2 through 9,Lil_262 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-263-01-01,E-263-01,example_subcase,Ten attributes,Lil_263 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-263-01-02,E-263-01,example_subcase,Four attributes,Lil_263 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-265-01-01,E-265-01,example_subcase,"Digits 2,2,1,1",Lil_265 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+E-265-01-02,E-265-01,example_subcase,"Digits 4,8,5,5,5",Lil_265 and associated solution,PENDING,,"Record source inputs, expected result, reproduced output and variant handling."
+P2-013-01,LIL-013,example_subcase,Sum of the seven quantities,Lil_13,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-013; tests/test_lilavati_opening.py; result 360,Numerical subcase verified; other source layers remain open.
+P2-013-02,LIL-013,example_subcase,Subtract total from 10000,Lil_13,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-013; tests/test_lilavati_opening.py; result 9640,Numerical subcase verified; other source layers remain open.
+P2-017-01,LIL-017,example_subcase,Product,Lil_17,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-017; tests/test_lilavati_opening.py; result 1620,Numerical subcase verified; other source layers remain open.
+P2-017-02,LIL-017,example_subcase,Additive split 4+8,Lil_17,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-017; tests/test_lilavati_opening.py; result 1620,Numerical subcase verified; other source layers remain open.
+P2-017-03,LIL-017,example_subcase,Factor split 4×3,Lil_17,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-017; tests/test_lilavati_opening.py; result 1620,Numerical subcase verified; other source layers remain open.
+P2-017-04,LIL-017,example_subcase,Place split 10+2,Lil_17,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-017; tests/test_lilavati_opening.py; result 1620,Numerical subcase verified; other source layers remain open.
+P2-017-05,LIL-017,example_subcase,Decreased multiplier 10+2,Lil_17,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-017; tests/test_lilavati_opening.py; result 1620,Numerical subcase verified; other source layers remain open.
+P2-017-06,LIL-017,example_subcase,Increased multiplier 20−8,Lil_17,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-017; tests/test_lilavati_opening.py; result 1620,Numerical subcase verified; other source layers remain open.
+P2-018-01,LIL-018,example_subcase,1620/12,Lil_18,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-018; tests/test_lilavati_opening.py; result 135,Numerical subcase verified; other source layers remain open.
+P2-018-02,LIL-018,example_subcase,540/4,Lil_18,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-018; tests/test_lilavati_opening.py; result 135,Numerical subcase verified; other source layers remain open.
+P2-018-03,LIL-018,example_subcase,405/3,Lil_18,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-018; tests/test_lilavati_opening.py; result 135,Numerical subcase verified; other source layers remain open.
+P2-021-01,LIL-021,example_subcase,Square of 9,Lil_21,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-021; tests/test_lilavati_opening.py; result 81,Numerical subcase verified; other source layers remain open.
+P2-021-02,LIL-021,example_subcase,Square of 14,Lil_21,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-021; tests/test_lilavati_opening.py; result 196,Numerical subcase verified; other source layers remain open.
+P2-021-03,LIL-021,example_subcase,Square of 297,Lil_21,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-021; tests/test_lilavati_opening.py; result 88209,Numerical subcase verified; other source layers remain open.
+P2-021-04,LIL-021,example_subcase,Square of 10005,Lil_21,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-021; tests/test_lilavati_opening.py; result 100100025,Numerical subcase verified; other source layers remain open.
+P2-023-01,LIL-023,example_subcase,Root of 4,Lil_23,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-023; tests/test_lilavati_opening.py; result 2,Numerical subcase verified; other source layers remain open.
+P2-023-02,LIL-023,example_subcase,Root of 9,Lil_23,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-023; tests/test_lilavati_opening.py; result 3,Numerical subcase verified; other source layers remain open.
+P2-023-03,LIL-023,example_subcase,Root of 81,Lil_23,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-023; tests/test_lilavati_opening.py; result 9,Numerical subcase verified; other source layers remain open.
+P2-023-04,LIL-023,example_subcase,Root of 196,Lil_23,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-023; tests/test_lilavati_opening.py; result 14,Numerical subcase verified; other source layers remain open.
+P2-023-05,LIL-023,example_subcase,Root of 88209,Lil_23,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-023; tests/test_lilavati_opening.py; result 297,Numerical subcase verified; other source layers remain open.
+P2-023-06,LIL-023,example_subcase,Root of 100100025,Lil_23,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-023; tests/test_lilavati_opening.py; result 10005,Numerical subcase verified; other source layers remain open.
+P2-027-01,LIL-027,example_subcase,Cube of 9,Lil_27,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-027; tests/test_lilavati_opening.py; result 729,Numerical subcase verified; other source layers remain open.
+P2-027-02,LIL-027,example_subcase,Cube of 27,Lil_27,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-027; tests/test_lilavati_opening.py; result 19683,Numerical subcase verified; other source layers remain open.
+P2-027-03,LIL-027,example_subcase,Cube of 125,Lil_27,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-027; tests/test_lilavati_opening.py; result 1953125,Numerical subcase verified; other source layers remain open.
+P2-029-01,LIL-029,example_subcase,Cube root of 729,Lil_29,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-029; tests/test_lilavati_opening.py; result 9,Numerical subcase verified; other source layers remain open.
+P2-029-02,LIL-029,example_subcase,Cube root of 19683,Lil_29,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-029; tests/test_lilavati_opening.py; result 27,Numerical subcase verified; other source layers remain open.
+P2-029-03,LIL-029,example_subcase,Cube root of 1953125,Lil_29,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-029; tests/test_lilavati_opening.py; result 125,Numerical subcase verified; other source layers remain open.
+P2-031-01,LIL-031,example_subcase,"Addition of 3, 1/5, 1/3",Lil_31,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-031; tests/test_lilavati_opening.py; result 53/15,Numerical subcase verified; other source layers remain open.
+P2-031-02,LIL-031,example_subcase,Subtract 1/63 from 1/14,Lil_31,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-031; tests/test_lilavati_opening.py; result 1/18,Numerical subcase verified; other source layers remain open.
+P2-035-01,LIL-035,example_subcase,2 increased by 1/4,Lil_35,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-035; tests/test_lilavati_opening.py; result 9/4,Numerical subcase verified; other source layers remain open.
+P2-035-02,LIL-035,example_subcase,3 diminished by 1/4,Lil_35,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-035; tests/test_lilavati_opening.py; result 11/4,Numerical subcase verified; other source layers remain open.
+P2-036-01,LIL-036,example_subcase,Quarter increased by third and half,Lil_36,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-036; tests/test_lilavati_opening.py; result 1/2,Numerical subcase verified; other source layers remain open.
+P2-036-02,LIL-036,example_subcase,Two thirds decreased by eighth and three sevenths,Lil_36,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-036; tests/test_lilavati_opening.py; result 1/3,Numerical subcase verified; other source layers remain open.
+P2-036-03,LIL-036,example_subcase,Half decreased by eighth and increased by nine sevenths,Lil_36,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-036; tests/test_lilavati_opening.py; result 1,Numerical subcase verified; other source layers remain open.
+P2-038-01,LIL-038,example_subcase,Combine the five shares,Lil_38,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-038; tests/test_lilavati_opening.py; result 29/20,Numerical subcase verified; other source layers remain open.
+P2-038-02,LIL-038,example_subcase,Subtract from three,Lil_38,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-038; tests/test_lilavati_opening.py; result 31/20,Numerical subcase verified; other source layers remain open.
+P2-040-01,LIL-040,example_subcase,Mixed fraction product,Lil_40,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-040; tests/test_lilavati_opening.py; result 5,Numerical subcase verified; other source layers remain open.
+P2-040-02,LIL-040,example_subcase,Half times third,Lil_40,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-040; tests/test_lilavati_opening.py; result 1/6,Numerical subcase verified; other source layers remain open.
+P2-042-01,LIL-042,example_subcase,Five divided by 7/3,Lil_42,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-042; tests/test_lilavati_opening.py; result 15/7,Numerical subcase verified; other source layers remain open.
+P2-042-02,LIL-042,example_subcase,Sixth divided by third,Lil_42,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-042; tests/test_lilavati_opening.py; result 1/2,Numerical subcase verified; other source layers remain open.
+P2-044-01,LIL-044,example_subcase,Square of 7/2,Lil_44,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-044; tests/test_lilavati_opening.py; result 49/4,Numerical subcase verified; other source layers remain open.
+P2-044-02,LIL-044,example_subcase,Square root,Lil_44,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-044; tests/test_lilavati_opening.py; result 7/2,Numerical subcase verified; other source layers remain open.
+P2-044-03,LIL-044,example_subcase,Cube of 7/2,Lil_44,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-044; tests/test_lilavati_opening.py; result 343/8,Numerical subcase verified; other source layers remain open.
+P2-044-04,LIL-044,example_subcase,Cube root,Lil_44,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-044; tests/test_lilavati_opening.py; result 7/2,Numerical subcase verified; other source layers remain open.
+P2-047-01,LIL-047,example_subcase,Zero plus five,Lil_47,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-047; tests/test_lilavati_opening.py; result 5,Numerical subcase verified; other source layers remain open.
+P2-047-02,LIL-047,example_subcase,Square of zero,Lil_47,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-047; tests/test_lilavati_opening.py; result 0,Numerical subcase verified; other source layers remain open.
+P2-047-03,LIL-047,example_subcase,Square root of zero,Lil_47,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-047; tests/test_lilavati_opening.py; result 0,Numerical subcase verified; other source layers remain open.
+P2-047-04,LIL-047,example_subcase,Cube of zero,Lil_47,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-047; tests/test_lilavati_opening.py; result 0,Numerical subcase verified; other source layers remain open.
+P2-047-05,LIL-047,example_subcase,Cube root of zero,Lil_47,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-047; tests/test_lilavati_opening.py; result 0,Numerical subcase verified; other source layers remain open.
+P2-047-06,LIL-047,example_subcase,Five times zero,Lil_47,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-047; tests/test_lilavati_opening.py; result 0,Numerical subcase verified; other source layers remain open.
+P2-050-01,LIL-050,example_subcase,Inverse problem,Lil_50,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-050; tests/test_lilavati_opening.py; result 28,Numerical subcase verified; other source layers remain open.
+P2-052-01,LIL-052,example_subcase,Trial scale,Lil_52,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-052; tests/test_lilavati_opening.py; result 48,Numerical subcase verified; other source layers remain open.
+P2-053-01,LIL-053,example_subcase,Lotus allocation,Lil_53,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-053; tests/test_lilavati_opening.py; result 120,Numerical subcase verified; other source layers remain open.
+P2-054-01,LIL-054,example_subcase,Pilgrimage remainder,Lil_54,COMPLETE,OPENING_LOCUS_AUDIT.md#lil-054; tests/test_lilavati_opening.py; result 540,Numerical subcase verified; other source layers remain open.
+Z47-1,LIL-047,example_subcase,"Ten divided by zero: source symbol 10/0, not ordinary arithmetic",Lil_47,PARTIAL,OPENING_LOCUS_AUDIT.md#lil-047,No general zero-division implementation adopted.
+Z47-2,LIL-047,example_subcase,Special zero-multiplier sequence: recorded result 14; full symbolic scope pending,Lil_47,PARTIAL,OPENING_LOCUS_AUDIT.md#lil-047,No general zero-division implementation adopted.
+F-175-MS229-24,LIL-175,manuscript_figure,Leaf 24 trapezium and three constituent figures,"Wellcome MS OR Indic beta 229, image L0031247",PARTIAL,SOURCE_ACQUISITION_AUDIT.md#direct-manuscript-leaf-24,Visual match; full transcription and independent second witness pending.

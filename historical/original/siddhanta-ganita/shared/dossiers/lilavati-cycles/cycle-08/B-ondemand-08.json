@@ -1,0 +1,142 @@
+{
+  "batch_id": "ONDEMAND-08-B",
+  "worker": "B",
+  "mode": "proposal_only",
+  "visible_baseline_ledger_sha256": "6930b0237aeb1523887b0ffdd9beb89dda1796c0166cfa4556758042ff91b0a8",
+  "candidate_gate_reviews": [
+    {
+      "locus_id": "LIL-216",
+      "gate_names": [
+        "root_transcription",
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-08.md#lil-216",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 216, and associated numerical prose where applicable",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    },
+    {
+      "locus_id": "LIL-217",
+      "gate_names": [
+        "root_transcription",
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "native_algorithm",
+        "proof_or_reasoning",
+        "documented_implementation",
+        "tests_and_independent_validation",
+        "diagram_if_applicable"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-08.md#lil-217",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 217, and associated numerical prose where applicable",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    },
+    {
+      "locus_id": "LIL-218",
+      "gate_names": [
+        "root_transcription",
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-08.md#lil-218",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 218, and associated numerical prose where applicable",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    },
+    {
+      "locus_id": "LIL-219",
+      "gate_names": [
+        "root_transcription",
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-08.md#lil-219",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 219, and associated numerical prose where applicable",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    },
+    {
+      "locus_id": "LIL-220",
+      "gate_names": [
+        "root_transcription",
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "native_algorithm",
+        "proof_or_reasoning",
+        "documented_implementation",
+        "tests_and_independent_validation",
+        "diagram_if_applicable"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-08.md#lil-220",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 220, and associated numerical prose where applicable",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    },
+    {
+      "locus_id": "LIL-221",
+      "gate_names": [
+        "root_transcription",
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-08.md#lil-221",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 221, and associated numerical prose where applicable",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    },
+    {
+      "locus_id": "LIL-222",
+      "gate_names": [
+        "root_transcription",
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation",
+        "diagram_if_applicable"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-08.md#lil-222",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 222, and associated numerical prose where applicable",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    }
+  ],
+  "validation": {
+    "cycle08_test_methods": 11,
+    "integrated_test_methods": 126,
+    "independent_documentation_checks": 45
+  },
+  "historical_gate_promotions": 0
+}

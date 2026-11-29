@@ -1,0 +1,10 @@
+# Coordinator — cycle 03
+
+Mode: on-demand only. Four retained roles performed in this conversation, not independent processes; no scheduled task resumed. The accessible persistent Library still contains the initial master ledger (version 0, 938845 bytes) and baseline.zip, plus manual cycles 01 and 02. It does not expose the reported COORD-012 integrated release. Do not overwrite or advance official gate counts on that basis.
+
+- A: LIL-051–063, 13 loci (including revisits). Three native square constructions added, earlier examples and APIs rechecked. Exact method checks: 1,735 valid combinations from 600 rational choices; 11 original construction examples checked.
+- B: LIL-248–257, 10 loci. Five named kuttaka operations added in a separate module. Independent enumeration checks: 24,400 triples, 134,400 variant comparisons/expected rejections. Original worked examples reproduced. Existing solver preserved.
+- Source: actual visual examination of printed commentary pp.48–50, 105–108 and apparatus pp.130–131; source crosswalk issues and new archive catalogue route recorded. No direct new manuscript transcript.
+- Integrated **accessible baseline + this patch**: 76 unit tests pass (70 pre-existing plus six new test methods). Not the reported 201-test COORD-012 release; cannot sum them. No full locus or L01–L12 closure claimed. Preserve all existing code/docs/images and reconcile proposals against latest actual ledger before adopting statuses. New source citations are hyperlinks to inspected material and exact page locators in the worker reports.
+
+To reproduce: overlay `src/` and `tests/` from this patch on a copy of the current repository, without replacing earlier modules; run `python -m unittest discover -s tests -v` at repository root. Compare and merge candidate JSON records by locus and individual gate, never blindly overwrite a completed gate. Put the reports together in the next release so the SVG link remains valid. Keep this batch's evidence even where the latest coordinator independently completed the same item; do not count duplicates. Independent linguistic proofreading and early commentary/manuscript requirements remain open. 

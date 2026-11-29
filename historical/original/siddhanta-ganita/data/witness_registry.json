@@ -1,0 +1,62 @@
+[
+  {
+    "id": "SS1",
+    "title": "सूर्यसिद्धान्तः — मध्यमाधिकारः",
+    "url": "https://surya-siddhanta.vidhyamitra.com/1/",
+    "scope": ", 1.10–13 and 1.28; Devanagari electronic text."
+  },
+  {
+    "id": "SS2",
+    "title": "सूर्यसिद्धान्तः — स्पष्टाधिकारः",
+    "url": "https://surya-siddhanta.vidhyamitra.com/2/",
+    "scope": ", 2.14–33; Devanagari electronic text. The online decoded annotations are not treated as authoritative."
+  },
+  {
+    "id": "SS2A",
+    "title": "Sanskrit witness with variant annotations",
+    "url": "https://www.siva.sh/surya-siddhanta/2/16-20",
+    "scope": ", 2.16–20; useful for the displayed numeral discrepancy ledger."
+  },
+  {
+    "id": "SS9",
+    "title": "सूर्यसिद्धान्तः — उदयास्ताधिकारः",
+    "url": "https://surya-siddhanta.vidhyamitra.com/9/",
+    "scope": ", 9.5; Devanagari electronic text."
+  },
+  {
+    "id": "AB1",
+    "title": "आर्यभटीयम् — गीतिकापादः",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%9F%E0%A5%80%E0%A4%AF%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A7",
+    "scope": ", 1.2, 1.6, 1.12; electronic Sanskrit text. Alphabetic numerals retained as printed."
+  },
+  {
+    "id": "AB2",
+    "title": "आर्यभटीयम् — गणितपादः",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%9F%E0%A5%80%E0%A4%AF%E0%A4%AE%E0%A5%8D/%E0%A4%AA%E0%A4%BE%E0%A4%A6%E0%A4%83_%E0%A5%A8",
+    "scope": ", 2.9–12, 2.17; electronic Sanskrit text, with lightly normalized spacing and sandhi."
+  },
+  {
+    "id": "AB2C",
+    "title": "आर्यभटीयम् with Bhāskara's commentary",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%9F%E0%A5%80%E0%A4%AF%E0%A4%AE%E0%A5%8D_%E0%A4%AD%E0%A4%BE%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A4%B0-%E0%A4%B5%E0%A4%BF%E0%A4%B0%E0%A4%9A%E0%A4%BF%E0%A4%A4-%E0%A4%AD%E0%A4%BE%E0%A4%B7%E0%A5%8D%E0%A4%AF%E0%A5%8B%E0%A4%AA%E0%A5%87%E0%A4%A4%E0%A4%AE%E0%A5%8D",
+    "scope": "supplementary commentary witness, not merged into the root text."
+  },
+  {
+    "id": "AB1P",
+    "title": "आर्यभटीयम् scan-backed page 72",
+    "url": "https://sa.wikisource.org/wiki/%E0%A4%AA%E0%A5%83%E0%A4%B7%E0%A5%8D%E0%A4%A0%E0%A4%AE%E0%A5%8D%3A%E0%A4%86%E0%A4%B0%E0%A5%8D%E0%A4%AF%E0%A4%AD%E0%A4%9F%E0%A5%80%E0%A4%AF%E0%A4%AE%E0%A5%8D.djvu/72",
+    "scope": "root verse 6 and पदच्छेद support भवांशे. Electronic page checked; scan image not independently inspected."
+  },
+  {
+    "id": "AB1ALT",
+    "title": "परमेश्वर-associated आर्यभटीयम्, page 36",
+    "url": "https://ambuda.org/proofing/aarybhttiiym/36/revision/3088",
+    "scope": "sine-difference verse labelled 10; provisional proofread transcription, not used to overwrite AB1."
+  },
+  {
+    "id": "AB2P",
+    "title": "आर्यभटीयम् — परमेश्वर टीका, गणितपाद",
+    "url": "https://bharatkosha.org/hi/granth/aryabhatiya-aryabhata-hindi/adhyay/२-गणित-पाद-ज्यामिति-त्रिकोणमिति-व-बीजगणित",
+    "scope": "Sanskrit root text of 2.12 used for corrected continuous reading. Hindi translation not used as evidence."
+  }
+]

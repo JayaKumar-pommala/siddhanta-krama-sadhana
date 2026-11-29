@@ -1,0 +1,8 @@
+Location,Online annotation,Canonical value,Reason
+SS 2.17 first,224,225,"तत्त्व = 25, अश्विन् = 2; SS 2.15 directly yields 225"
+SS 2.17 third,691,671,भूमिधर = 7
+SS 2.20 last,3179,3177,नग / अद्रि = 7
+SS 2.21 duplicate,3372 repeated,3372 once,SS2 displays five entries where the verse encodes four; the extra 3372 is an annotation duplication
+SS 2.21 last,3401,3409,रन्ध्र = 9
+SS 2.24 second,omitted (460 followed by 710),579,नव + अद्रि + अर्थ = 9 + 70 + 500; also 3438 − 2859
+SS 2.27 second,3293,3213,"पावक = 3, एक = 1, यम = 2, अग्नि = 3; 3438 − 225"

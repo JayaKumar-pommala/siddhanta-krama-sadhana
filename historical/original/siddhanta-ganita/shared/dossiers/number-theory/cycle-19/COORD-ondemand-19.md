@@ -1,0 +1,3 @@
+# Coordinator — Cycle 19
+
+[Full research dossier](../../../../research/PRIME_NATIVE_GMP_COMPARISON.md) · [C sources and build](../../../../native/README.md) · [Raw benchmark](../../../../data/prime_native_backend_benchmark.json). Cycle 18 comparative package preserved unchanged. The optional compiled derived and modern profiles are integrated without modifying prior Python source. 189 tests passed with compiled backend, including four new methods; 45 documentation arithmetic checks passed. Both new C functions matched every one of 999999 classifications in the full range 2..1,000,000. Prior Sanskrit ledger preserved. No historical gate promotions, no schedules re-enabled and no GitHub commit.

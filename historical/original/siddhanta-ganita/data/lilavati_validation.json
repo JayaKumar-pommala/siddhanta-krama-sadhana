@@ -1,0 +1,20 @@
+{
+  "previous_root_groups": 174,
+  "new_lil_groups": 20,
+  "total_root_groups": 194,
+  "new_functions": 18,
+  "unit_test_methods_passed": 59,
+  "documentation_examples_passed": 45,
+  "native_comparison_nodes": 25,
+  "max_native_node_difference": 5.327868852459017,
+  "max_difference_kala": 675,
+  "new_figures": 6,
+  "total_figures": 32,
+  "prior_source_modules_unchanged": 22,
+  "prior_quote_lines_preserved": 364,
+  "local_links_checked": 1575,
+  "local_link_errors": 0,
+  "direct_folios_added": 0,
+  "eligible_commentary_passages_added": 0,
+  "svg_xml_parse_passed": 6
+}

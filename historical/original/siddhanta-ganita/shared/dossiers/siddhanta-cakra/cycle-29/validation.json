@@ -1,0 +1,18 @@
+{
+  "sc_cycle": 29,
+  "unit_tests_passed": 319,
+  "documentation_checks_passed": 45,
+  "benchmark_occurrences": 2114737,
+  "prime_pass_occurrences": 100250,
+  "within_dataset_distinct_pass_checks": 99925,
+  "new_exact_order_occurrences": 2019,
+  "joint_exact_occurrences": 1167,
+  "power_exact_occurrences": 122,
+  "trace_exact_occurrences": 730,
+  "observed_errors": 0,
+  "crt_interval_comparisons": 7688,
+  "trace_composition_comparisons": 5000,
+  "previous_python_source_modules_preserved": 74,
+  "historical_gate_promotions": 0,
+  "scope": "uint64; exact through configured B\u00b2 and verified order exclusion, otherwise candidate; no recursive certificates or external classifier in SC determination; prior defaults retained"
+}

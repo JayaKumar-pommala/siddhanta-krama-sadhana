@@ -1,0 +1,11 @@
+id,domain,delivered_scope,source_loci,kernel_status,remaining_gate,full_domain_status,anthology_anchors
+M01,गोलगणित,day circle and fixed-cycle day/night,SS 2.60-63,implemented_and_tested,moving-body day and complete sphere geometry,partial,ss-2-59;ss-12-55;ss-12-56;ss-12-72
+M02,छायागणित,shadow triangle and noon shadow,SS 3.8; 3.20-22,implemented_and_tested,direction construction and off-noon/inverse time,partial,ss-3-8;ss-3-20;ss-3-21;ss-3-22
+M03,अक्षांश,equinoctial noon shadow latitude,SS 3.12-14,implemented_and_tested,non-equinox and geographic corrections,partial,ss-3-12;ss-3-13;ss-3-14
+M04,उदयास्त,local rising durations and lagna advance and visibility threshold,SS 3.44-48; 9.5-9,implemented_and_tested,complete drkkarma and dated events,partial,ss-3-43;ss-3-44;ss-3-48;ss-9-6;ss-9-9
+M05,ग्रहणगणित,fixed geometry and three nati alternatives,SS 4.10-13; 5.10-12,implemented_and_tested,diameters and lambana and iterative dated contacts,partial,ss-4-9;ss-4-13;ss-5-10;ss-5-12
+M06,ग्रहगणित,mean position and manda magnitude,SS 1.29-39; 1.53-54; 2.38-39,implemented_and_tested,epoch and sighra and sign sequence and motion corrections,partial,ss-1-29;ss-1-39;ss-1-53;ss-1-54;ss-2-38;ss-2-39
+M07,यन्त्र,water clock count and sphere construction source,SS 13.3-4; 13.23,implemented_and_tested,complete ring model and physical calibration,partial,ss-13-3;ss-13-15;ss-13-23
+M08,छेद्यक,three reference radii and three-point path,SS 6.1-3; 6.14-16,implemented_and_tested,directional valana and full contact diagram,partial,ss-6-1;ss-6-3;ss-6-14;ss-6-16
+H01,pre-1500 commentary,1957 edition public archive and OCR located,Paramesvara,source_locator_only,acquire images and compare all target readings,open,section-3
+H02,manuscript collation,prior registry retained,existing witness ledger,not_completed,acquire readable handwritten folios and transcribe,open,section-6

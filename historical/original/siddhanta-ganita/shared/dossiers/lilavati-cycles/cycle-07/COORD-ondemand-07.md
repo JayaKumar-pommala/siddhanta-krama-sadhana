@@ -1,0 +1,9 @@
+# Coordinator — on-demand cycle 07
+
+[A report](A-ondemand-07.md): 16 working locus reviews, LIL-111–126. [B report](B-ondemand-07.md): 15 reviews, LIL-201–215. [Source report](S-ondemand-07.md): visually inspected printed pp.70–74,94–98 of early Sanskrit commentary, reported variants and manuscript lead. No fresh handwritten transcription or independent proofreading.
+
+[New module](src/lilavati_series_and_circle.py): seven documented source-specific functions, including two independently represented arc/sagitta root expressions; reuses prior progression, forward chord and sphere routines. [Tests](tests/test_cycle07.py): nine new test methods. Accessible prior cycle-06 repository overlaid with cycle-07 module and tests gives **110/110 passing methods** (previously 101). Tests independently enumerate 8,191 choice patterns across sizes 0..12; check 301 sum inputs (four sums each), 1,900 integer progressions, 200 area profile comparisons, 1,325 chord/sagitta configurations, 700 polygon side results across 100 diameters, 3,836 exact arc round-trip inputs, nine rounded inverse intervals, 1,000 sampled volume configurations and invalid domains. Counts are overlapping test grids, not a count of independently finished ledger tasks. Three linked SVGs. No modification to existing modules or live GitHub.
+
+The Library still exposes the older version 0 master ledger, not the coordinator's reported integrated COORD-012. The baseline hash is recorded in the three patches for reconciliation; no gates promoted, no master overwritten. Last reported integrated count remains 1,000/5,440 (18.38%). This ZIP is a patch package, not a new integrated repository. No schedules re-enabled.
+
+Next: A LIL-127–136 (remaining progressions and metre counts); B LIL-216–222 (excavations and brick measurement, closing earlier review gaps); Source seek actual folios and independent proofreadings; Coordinator reconcile only when current master accessible.

@@ -1,0 +1,2142 @@
+{
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.13.5",
+  "budget": {
+    "rho_evaluations_global": 300000,
+    "trial_limit_per_node": 10000,
+    "child_depth": 16,
+    "dual_minus_initial_cap": 150000,
+    "remaining_budget_for_plus": true,
+    "max_residue_checks": 64,
+    "witness_limit": 64
+  },
+  "sample": [
+    {
+      "n": "3564709057769235019330224731840047492457",
+      "digits": 40,
+      "cycle20_proved": true,
+      "methods": {
+        "single_floyd": {
+          "proved": false,
+          "seconds": 0.14761635300055787,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_floyd": {
+          "proved": true,
+          "seconds": 0.09162607199959893,
+          "rho_evaluations": 173172,
+          "rho_gcd_calls": 57724,
+          "trial_checks": 3687,
+          "kind": "DualCertificate",
+          "certificate": {
+            "n": 3564709057769235019330224731840047492457,
+            "D": 3,
+            "minus": [
+              [
+                2,
+                3,
+                3,
+                null
+              ],
+              [
+                37,
+                1,
+                2,
+                null
+              ],
+              [
+                208591,
+                1,
+                2,
+                null
+              ]
+            ],
+            "plus": [
+              [
+                2,
+                1,
+                2,
+                1,
+                null
+              ],
+              [
+                3,
+                1,
+                3564709057769235019330224731840047492455,
+                3564709057769235019330224731840047492456,
+                null
+              ],
+              [
+                1423,
+                1,
+                3564709057769235019330224731840047492455,
+                3564709057769235019330224731840047492456,
+                null
+              ],
+              [
+                417511016370254745763671203073324841,
+                1,
+                3564709057769235019330224731840047492455,
+                3564709057769235019330224731840047492456,
+                {
+                  "n": 417511016370254745763671203073324841,
+                  "factors": [
+                    [
+                      2,
+                      3,
+                      11,
+                      null
+                    ],
+                    [
+                      3,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      5,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      17,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      228409094459069980961,
+                      1,
+                      2,
+                      null
+                    ]
+                  ]
+                }
+              ]
+            ],
+            "max_checks": 64
+          }
+        },
+        "single_brent": {
+          "proved": false,
+          "seconds": 0.10315936999995756,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2068,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_brent": {
+          "proved": true,
+          "seconds": 0.06181941899922094,
+          "rho_evaluations": 158700,
+          "rho_gcd_calls": 1118,
+          "trial_checks": 3687,
+          "kind": "DualCertificate",
+          "certificate": {
+            "n": 3564709057769235019330224731840047492457,
+            "D": 3,
+            "minus": [
+              [
+                2,
+                3,
+                3,
+                null
+              ],
+              [
+                37,
+                1,
+                2,
+                null
+              ],
+              [
+                208591,
+                1,
+                2,
+                null
+              ]
+            ],
+            "plus": [
+              [
+                2,
+                1,
+                2,
+                1,
+                null
+              ],
+              [
+                3,
+                1,
+                3564709057769235019330224731840047492455,
+                3564709057769235019330224731840047492456,
+                null
+              ],
+              [
+                1423,
+                1,
+                3564709057769235019330224731840047492455,
+                3564709057769235019330224731840047492456,
+                null
+              ],
+              [
+                417511016370254745763671203073324841,
+                1,
+                3564709057769235019330224731840047492455,
+                3564709057769235019330224731840047492456,
+                {
+                  "n": 417511016370254745763671203073324841,
+                  "factors": [
+                    [
+                      2,
+                      3,
+                      11,
+                      null
+                    ],
+                    [
+                      3,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      5,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      17,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      228409094459069980961,
+                      1,
+                      2,
+                      null
+                    ]
+                  ]
+                }
+              ]
+            ],
+            "max_checks": 64
+          }
+        }
+      }
+    },
+    {
+      "n": "6880676111852865129287564195815552608511",
+      "digits": 40,
+      "cycle20_proved": true,
+      "methods": {
+        "single_floyd": {
+          "proved": true,
+          "seconds": 0.0035487449995343923,
+          "rho_evaluations": 0,
+          "rho_gcd_calls": 0,
+          "trial_checks": 2030,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 6880676111852865129287564195815552608511,
+            "factors": [
+              [
+                2,
+                1,
+                3,
+                null
+              ],
+              [
+                3,
+                1,
+                3,
+                null
+              ],
+              [
+                5,
+                1,
+                2,
+                null
+              ],
+              [
+                19,
+                2,
+                2,
+                null
+              ],
+              [
+                109,
+                1,
+                3,
+                null
+              ],
+              [
+                223,
+                1,
+                2,
+                null
+              ],
+              [
+                26137936439669466339289136206771,
+                1,
+                2,
+                {
+                  "n": 26137936439669466339289136206771,
+                  "factors": [
+                    [
+                      2,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      3,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      5,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      13,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      19,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      43,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      47,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      101,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      6143,
+                      1,
+                      2,
+                      null
+                    ]
+                  ]
+                }
+              ]
+            ]
+          }
+        },
+        "dual_floyd": {
+          "proved": true,
+          "seconds": 0.0032161499993890175,
+          "rho_evaluations": 0,
+          "rho_gcd_calls": 0,
+          "trial_checks": 2030,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 6880676111852865129287564195815552608511,
+            "factors": [
+              [
+                2,
+                1,
+                3,
+                null
+              ],
+              [
+                3,
+                1,
+                3,
+                null
+              ],
+              [
+                5,
+                1,
+                2,
+                null
+              ],
+              [
+                19,
+                2,
+                2,
+                null
+              ],
+              [
+                109,
+                1,
+                3,
+                null
+              ],
+              [
+                223,
+                1,
+                2,
+                null
+              ],
+              [
+                26137936439669466339289136206771,
+                1,
+                2,
+                {
+                  "n": 26137936439669466339289136206771,
+                  "factors": [
+                    [
+                      2,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      3,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      5,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      13,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      19,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      43,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      47,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      101,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      6143,
+                      1,
+                      2,
+                      null
+                    ]
+                  ]
+                }
+              ]
+            ]
+          }
+        },
+        "single_brent": {
+          "proved": true,
+          "seconds": 0.003844330999527301,
+          "rho_evaluations": 0,
+          "rho_gcd_calls": 0,
+          "trial_checks": 2030,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 6880676111852865129287564195815552608511,
+            "factors": [
+              [
+                2,
+                1,
+                3,
+                null
+              ],
+              [
+                3,
+                1,
+                3,
+                null
+              ],
+              [
+                5,
+                1,
+                2,
+                null
+              ],
+              [
+                19,
+                2,
+                2,
+                null
+              ],
+              [
+                109,
+                1,
+                3,
+                null
+              ],
+              [
+                223,
+                1,
+                2,
+                null
+              ],
+              [
+                26137936439669466339289136206771,
+                1,
+                2,
+                {
+                  "n": 26137936439669466339289136206771,
+                  "factors": [
+                    [
+                      2,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      3,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      5,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      13,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      19,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      43,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      47,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      101,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      6143,
+                      1,
+                      2,
+                      null
+                    ]
+                  ]
+                }
+              ]
+            ]
+          }
+        },
+        "dual_brent": {
+          "proved": true,
+          "seconds": 0.0031949459998941165,
+          "rho_evaluations": 0,
+          "rho_gcd_calls": 0,
+          "trial_checks": 2030,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 6880676111852865129287564195815552608511,
+            "factors": [
+              [
+                2,
+                1,
+                3,
+                null
+              ],
+              [
+                3,
+                1,
+                3,
+                null
+              ],
+              [
+                5,
+                1,
+                2,
+                null
+              ],
+              [
+                19,
+                2,
+                2,
+                null
+              ],
+              [
+                109,
+                1,
+                3,
+                null
+              ],
+              [
+                223,
+                1,
+                2,
+                null
+              ],
+              [
+                26137936439669466339289136206771,
+                1,
+                2,
+                {
+                  "n": 26137936439669466339289136206771,
+                  "factors": [
+                    [
+                      2,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      3,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      5,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      13,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      19,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      43,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      47,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      101,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      6143,
+                      1,
+                      2,
+                      null
+                    ]
+                  ]
+                }
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "n": "8028198418660090884511933055941150127509",
+      "digits": 40,
+      "cycle20_proved": true,
+      "methods": {
+        "single_floyd": {
+          "proved": true,
+          "seconds": 0.0048361889994339435,
+          "rho_evaluations": 4200,
+          "rho_gcd_calls": 1400,
+          "trial_checks": 2458,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 8028198418660090884511933055941150127509,
+            "factors": [
+              [
+                2,
+                2,
+                2,
+                null
+              ],
+              [
+                3,
+                1,
+                2,
+                null
+              ],
+              [
+                11,
+                1,
+                2,
+                null
+              ],
+              [
+                182083416880523001151169071295489,
+                1,
+                2,
+                {
+                  "n": 182083416880523001151169071295489,
+                  "factors": [
+                    [
+                      2,
+                      10,
+                      3,
+                      null
+                    ],
+                    [
+                      13,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      7461093542630701769,
+                      1,
+                      2,
+                      null
+                    ]
+                  ]
+                }
+              ]
+            ]
+          }
+        },
+        "dual_floyd": {
+          "proved": true,
+          "seconds": 0.004839770999751636,
+          "rho_evaluations": 4200,
+          "rho_gcd_calls": 1400,
+          "trial_checks": 2458,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 8028198418660090884511933055941150127509,
+            "factors": [
+              [
+                2,
+                2,
+                2,
+                null
+              ],
+              [
+                3,
+                1,
+                2,
+                null
+              ],
+              [
+                11,
+                1,
+                2,
+                null
+              ],
+              [
+                182083416880523001151169071295489,
+                1,
+                2,
+                {
+                  "n": 182083416880523001151169071295489,
+                  "factors": [
+                    [
+                      2,
+                      10,
+                      3,
+                      null
+                    ],
+                    [
+                      13,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      7461093542630701769,
+                      1,
+                      2,
+                      null
+                    ]
+                  ]
+                }
+              ]
+            ]
+          }
+        },
+        "single_brent": {
+          "proved": true,
+          "seconds": 0.003859623000607826,
+          "rho_evaluations": 3066,
+          "rho_gcd_calls": 35,
+          "trial_checks": 2458,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 8028198418660090884511933055941150127509,
+            "factors": [
+              [
+                2,
+                2,
+                2,
+                null
+              ],
+              [
+                3,
+                1,
+                2,
+                null
+              ],
+              [
+                11,
+                1,
+                2,
+                null
+              ],
+              [
+                182083416880523001151169071295489,
+                1,
+                2,
+                {
+                  "n": 182083416880523001151169071295489,
+                  "factors": [
+                    [
+                      2,
+                      10,
+                      3,
+                      null
+                    ],
+                    [
+                      13,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      7461093542630701769,
+                      1,
+                      2,
+                      null
+                    ]
+                  ]
+                }
+              ]
+            ]
+          }
+        },
+        "dual_brent": {
+          "proved": true,
+          "seconds": 0.003660323999611137,
+          "rho_evaluations": 3066,
+          "rho_gcd_calls": 35,
+          "trial_checks": 2458,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 8028198418660090884511933055941150127509,
+            "factors": [
+              [
+                2,
+                2,
+                2,
+                null
+              ],
+              [
+                3,
+                1,
+                2,
+                null
+              ],
+              [
+                11,
+                1,
+                2,
+                null
+              ],
+              [
+                182083416880523001151169071295489,
+                1,
+                2,
+                {
+                  "n": 182083416880523001151169071295489,
+                  "factors": [
+                    [
+                      2,
+                      10,
+                      3,
+                      null
+                    ],
+                    [
+                      13,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      7461093542630701769,
+                      1,
+                      2,
+                      null
+                    ]
+                  ]
+                }
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "n": "6224148966764424790143392434431678536137",
+      "digits": 40,
+      "cycle20_proved": false,
+      "methods": {
+        "single_floyd": {
+          "proved": false,
+          "seconds": 0.14204638699993666,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_floyd": {
+          "proved": false,
+          "seconds": 0.13992447100008576,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 3687,
+          "kind": null,
+          "certificate": null
+        },
+        "single_brent": {
+          "proved": false,
+          "seconds": 0.10125810299996374,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2082,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_brent": {
+          "proved": false,
+          "seconds": 0.09659921500042401,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2128,
+          "trial_checks": 3687,
+          "kind": null,
+          "certificate": null
+        }
+      }
+    },
+    {
+      "n": "6345233191975241045523981022747591903267",
+      "digits": 40,
+      "cycle20_proved": true,
+      "methods": {
+        "single_floyd": {
+          "proved": true,
+          "seconds": 0.009429273000023386,
+          "rho_evaluations": 15051,
+          "rho_gcd_calls": 5017,
+          "trial_checks": 2458,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 6345233191975241045523981022747591903267,
+            "factors": [
+              [
+                2,
+                1,
+                2,
+                null
+              ],
+              [
+                3,
+                1,
+                7,
+                null
+              ],
+              [
+                2571879543983498845847724800255027,
+                1,
+                2,
+                {
+                  "n": 2571879543983498845847724800255027,
+                  "factors": [
+                    [
+                      2,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      13,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      73,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      722366794434196729,
+                      1,
+                      2,
+                      null
+                    ]
+                  ]
+                }
+              ]
+            ]
+          }
+        },
+        "dual_floyd": {
+          "proved": true,
+          "seconds": 0.008842750999974669,
+          "rho_evaluations": 15051,
+          "rho_gcd_calls": 5017,
+          "trial_checks": 2458,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 6345233191975241045523981022747591903267,
+            "factors": [
+              [
+                2,
+                1,
+                2,
+                null
+              ],
+              [
+                3,
+                1,
+                7,
+                null
+              ],
+              [
+                2571879543983498845847724800255027,
+                1,
+                2,
+                {
+                  "n": 2571879543983498845847724800255027,
+                  "factors": [
+                    [
+                      2,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      13,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      73,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      722366794434196729,
+                      1,
+                      2,
+                      null
+                    ]
+                  ]
+                }
+              ]
+            ]
+          }
+        },
+        "single_brent": {
+          "proved": true,
+          "seconds": 0.006288294999649224,
+          "rho_evaluations": 10106,
+          "rho_gcd_calls": 91,
+          "trial_checks": 2458,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 6345233191975241045523981022747591903267,
+            "factors": [
+              [
+                2,
+                1,
+                2,
+                null
+              ],
+              [
+                3,
+                1,
+                7,
+                null
+              ],
+              [
+                2571879543983498845847724800255027,
+                1,
+                2,
+                {
+                  "n": 2571879543983498845847724800255027,
+                  "factors": [
+                    [
+                      2,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      13,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      73,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      722366794434196729,
+                      1,
+                      2,
+                      null
+                    ]
+                  ]
+                }
+              ]
+            ]
+          }
+        },
+        "dual_brent": {
+          "proved": true,
+          "seconds": 0.005762953000157722,
+          "rho_evaluations": 10106,
+          "rho_gcd_calls": 91,
+          "trial_checks": 2458,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 6345233191975241045523981022747591903267,
+            "factors": [
+              [
+                2,
+                1,
+                2,
+                null
+              ],
+              [
+                3,
+                1,
+                7,
+                null
+              ],
+              [
+                2571879543983498845847724800255027,
+                1,
+                2,
+                {
+                  "n": 2571879543983498845847724800255027,
+                  "factors": [
+                    [
+                      2,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      13,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      73,
+                      1,
+                      2,
+                      null
+                    ],
+                    [
+                      722366794434196729,
+                      1,
+                      2,
+                      null
+                    ]
+                  ]
+                }
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "n": "8756744833950160193599367275003553320211",
+      "digits": 40,
+      "cycle20_proved": true,
+      "methods": {
+        "single_floyd": {
+          "proved": true,
+          "seconds": 0.03489708699999028,
+          "rho_evaluations": 77850,
+          "rho_gcd_calls": 25950,
+          "trial_checks": 1229,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 8756744833950160193599367275003553320211,
+            "factors": [
+              [
+                2,
+                1,
+                2,
+                null
+              ],
+              [
+                5,
+                1,
+                2,
+                null
+              ],
+              [
+                17,
+                1,
+                3,
+                null
+              ],
+              [
+                1621,
+                1,
+                2,
+                null
+              ],
+              [
+                84602462592214607,
+                1,
+                2,
+                null
+              ]
+            ]
+          }
+        },
+        "dual_floyd": {
+          "proved": true,
+          "seconds": 0.03598978700028965,
+          "rho_evaluations": 77850,
+          "rho_gcd_calls": 25950,
+          "trial_checks": 1229,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 8756744833950160193599367275003553320211,
+            "factors": [
+              [
+                2,
+                1,
+                2,
+                null
+              ],
+              [
+                5,
+                1,
+                2,
+                null
+              ],
+              [
+                17,
+                1,
+                3,
+                null
+              ],
+              [
+                1621,
+                1,
+                2,
+                null
+              ],
+              [
+                84602462592214607,
+                1,
+                2,
+                null
+              ]
+            ]
+          }
+        },
+        "single_brent": {
+          "proved": true,
+          "seconds": 0.021437950000290584,
+          "rho_evaluations": 66940,
+          "rho_gcd_calls": 416,
+          "trial_checks": 1229,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 8756744833950160193599367275003553320211,
+            "factors": [
+              [
+                2,
+                1,
+                2,
+                null
+              ],
+              [
+                5,
+                1,
+                2,
+                null
+              ],
+              [
+                17,
+                1,
+                3,
+                null
+              ],
+              [
+                1621,
+                1,
+                2,
+                null
+              ],
+              [
+                84602462592214607,
+                1,
+                2,
+                null
+              ]
+            ]
+          }
+        },
+        "dual_brent": {
+          "proved": true,
+          "seconds": 0.02114933899974858,
+          "rho_evaluations": 66940,
+          "rho_gcd_calls": 416,
+          "trial_checks": 1229,
+          "kind": "RecursiveCertificate",
+          "certificate": {
+            "n": 8756744833950160193599367275003553320211,
+            "factors": [
+              [
+                2,
+                1,
+                2,
+                null
+              ],
+              [
+                5,
+                1,
+                2,
+                null
+              ],
+              [
+                17,
+                1,
+                3,
+                null
+              ],
+              [
+                1621,
+                1,
+                2,
+                null
+              ],
+              [
+                84602462592214607,
+                1,
+                2,
+                null
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "n": "375920815963646766688545743317304966394859163370872237413319",
+      "digits": 60,
+      "cycle20_proved": false,
+      "methods": {
+        "single_floyd": {
+          "proved": false,
+          "seconds": 0.18823866299953806,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_floyd": {
+          "proved": false,
+          "seconds": 0.16640577700036374,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 6145,
+          "kind": null,
+          "certificate": null
+        },
+        "single_brent": {
+          "proved": false,
+          "seconds": 0.11174122600004921,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 1711,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_brent": {
+          "proved": false,
+          "seconds": 0.10995223499958229,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2000,
+          "trial_checks": 6145,
+          "kind": null,
+          "certificate": null
+        }
+      }
+    },
+    {
+      "n": "456593117208045589813293475767094246896386184435431819278591",
+      "digits": 60,
+      "cycle20_proved": true,
+      "methods": {
+        "single_floyd": {
+          "proved": false,
+          "seconds": 0.18221736600025906,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_floyd": {
+          "proved": true,
+          "seconds": 0.21914341400042758,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 3687,
+          "kind": "DualCertificate",
+          "certificate": {
+            "n": 456593117208045589813293475767094246896386184435431819278591,
+            "D": 3,
+            "minus": [
+              [
+                2,
+                1,
+                3,
+                null
+              ],
+              [
+                3,
+                1,
+                2,
+                null
+              ],
+              [
+                5,
+                1,
+                3,
+                null
+              ],
+              [
+                23,
+                1,
+                2,
+                null
+              ],
+              [
+                131,
+                1,
+                2,
+                null
+              ],
+              [
+                520787,
+                1,
+                2,
+                null
+              ],
+              [
+                3684953,
+                1,
+                2,
+                null
+              ]
+            ],
+            "plus": [
+              [
+                2,
+                8,
+                456593117208045589813293475767094246896386184435431819278589,
+                456593117208045589813293475767094246896386184435431819278590,
+                null
+              ],
+              [
+                6244010881,
+                1,
+                456593117208045589813293475767094246896386184435431819278589,
+                456593117208045589813293475767094246896386184435431819278590,
+                null
+              ]
+            ],
+            "max_checks": 64
+          }
+        },
+        "single_brent": {
+          "proved": false,
+          "seconds": 0.12473365599998942,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2100,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_brent": {
+          "proved": true,
+          "seconds": 0.14365104399985285,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2106,
+          "trial_checks": 3687,
+          "kind": "DualCertificate",
+          "certificate": {
+            "n": 456593117208045589813293475767094246896386184435431819278591,
+            "D": 3,
+            "minus": [
+              [
+                2,
+                1,
+                3,
+                null
+              ],
+              [
+                3,
+                1,
+                2,
+                null
+              ],
+              [
+                5,
+                1,
+                3,
+                null
+              ],
+              [
+                23,
+                1,
+                2,
+                null
+              ],
+              [
+                131,
+                1,
+                2,
+                null
+              ],
+              [
+                520787,
+                1,
+                2,
+                null
+              ],
+              [
+                3684953,
+                1,
+                2,
+                null
+              ]
+            ],
+            "plus": [
+              [
+                2,
+                8,
+                456593117208045589813293475767094246896386184435431819278589,
+                456593117208045589813293475767094246896386184435431819278590,
+                null
+              ],
+              [
+                6244010881,
+                1,
+                456593117208045589813293475767094246896386184435431819278589,
+                456593117208045589813293475767094246896386184435431819278590,
+                null
+              ]
+            ],
+            "max_checks": 64
+          }
+        }
+      }
+    },
+    {
+      "n": "883649194673250788118371350958344549582604055010407644189731",
+      "digits": 60,
+      "cycle20_proved": false,
+      "methods": {
+        "single_floyd": {
+          "proved": false,
+          "seconds": 0.2421900099998311,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_floyd": {
+          "proved": false,
+          "seconds": 0.24325190800027485,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        },
+        "single_brent": {
+          "proved": false,
+          "seconds": 0.16674706599951605,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2053,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_brent": {
+          "proved": false,
+          "seconds": 0.16010307600026863,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2072,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        }
+      }
+    },
+    {
+      "n": "198670936371383348493673398288881878955577551127266286873791",
+      "digits": 60,
+      "cycle20_proved": false,
+      "methods": {
+        "single_floyd": {
+          "proved": false,
+          "seconds": 0.22057328400023835,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_floyd": {
+          "proved": false,
+          "seconds": 0.2310983879997366,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 3687,
+          "kind": null,
+          "certificate": null
+        },
+        "single_brent": {
+          "proved": false,
+          "seconds": 0.15401555800053757,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2093,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_brent": {
+          "proved": false,
+          "seconds": 0.15631458500047302,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2098,
+          "trial_checks": 3687,
+          "kind": null,
+          "certificate": null
+        }
+      }
+    },
+    {
+      "n": "565600715072241986543677472874069210275897538068585910935167",
+      "digits": 60,
+      "cycle20_proved": false,
+      "methods": {
+        "single_floyd": {
+          "proved": false,
+          "seconds": 0.23909849699975894,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_floyd": {
+          "proved": false,
+          "seconds": 0.2502645569993547,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        },
+        "single_brent": {
+          "proved": false,
+          "seconds": 0.16372553400015022,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2053,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_brent": {
+          "proved": false,
+          "seconds": 0.16948964600032923,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2058,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        }
+      }
+    },
+    {
+      "n": "200616486903300357179859988679243007509545261005853005883579",
+      "digits": 60,
+      "cycle20_proved": false,
+      "methods": {
+        "single_floyd": {
+          "proved": false,
+          "seconds": 0.26597097600006236,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_floyd": {
+          "proved": false,
+          "seconds": 0.23938349599939102,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        },
+        "single_brent": {
+          "proved": false,
+          "seconds": 0.1761659600006169,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2053,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_brent": {
+          "proved": false,
+          "seconds": 0.1621655409999221,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2065,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        }
+      }
+    },
+    {
+      "n": "75855720611594487212182916235652713386436214745583852883877392008445094917504433",
+      "digits": 80,
+      "cycle20_proved": false,
+      "methods": {
+        "single_floyd": {
+          "proved": false,
+          "seconds": 0.3062145799995051,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_floyd": {
+          "proved": false,
+          "seconds": 0.3203663650001545,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        },
+        "single_brent": {
+          "proved": false,
+          "seconds": 0.1999064539995743,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2060,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_brent": {
+          "proved": false,
+          "seconds": 0.19782347300042602,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2109,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        }
+      }
+    },
+    {
+      "n": "72145170700451368352236825684942265072186494670324131709889001100800086956192797",
+      "digits": 80,
+      "cycle20_proved": false,
+      "methods": {
+        "single_floyd": {
+          "proved": false,
+          "seconds": 0.31619804500041937,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_floyd": {
+          "proved": false,
+          "seconds": 0.29855554699952336,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        },
+        "single_brent": {
+          "proved": false,
+          "seconds": 0.20345819600061077,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2053,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_brent": {
+          "proved": false,
+          "seconds": 0.18578041900036624,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 1978,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        }
+      }
+    },
+    {
+      "n": "93679393966696661702167924848449682597538299734676562051435465960025661761059399",
+      "digits": 80,
+      "cycle20_proved": false,
+      "methods": {
+        "single_floyd": {
+          "proved": false,
+          "seconds": 0.27309998600048857,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_floyd": {
+          "proved": false,
+          "seconds": 0.2664123639997342,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        },
+        "single_brent": {
+          "proved": false,
+          "seconds": 0.1740494920004494,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2080,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_brent": {
+          "proved": false,
+          "seconds": 0.19378787499954342,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2102,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        }
+      }
+    },
+    {
+      "n": "50072200132996433920702573675519021788609495817195267899396188305840453838054549",
+      "digits": 80,
+      "cycle20_proved": false,
+      "methods": {
+        "single_floyd": {
+          "proved": false,
+          "seconds": 0.2833857839996199,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_floyd": {
+          "proved": false,
+          "seconds": 0.2987287890000516,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        },
+        "single_brent": {
+          "proved": false,
+          "seconds": 0.172298662000685,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2060,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_brent": {
+          "proved": false,
+          "seconds": 0.1868165500000032,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2065,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        }
+      }
+    },
+    {
+      "n": "57482273439845450190371043277387062261539657480646050912995996374517805245399969",
+      "digits": 80,
+      "cycle20_proved": false,
+      "methods": {
+        "single_floyd": {
+          "proved": false,
+          "seconds": 0.3347072490005303,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_floyd": {
+          "proved": false,
+          "seconds": 0.3303126359996895,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        },
+        "single_brent": {
+          "proved": false,
+          "seconds": 0.24707576099990547,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2053,
+          "trial_checks": 1229,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_brent": {
+          "proved": false,
+          "seconds": 0.22808653699939896,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2066,
+          "trial_checks": 2458,
+          "kind": null,
+          "certificate": null
+        }
+      }
+    },
+    {
+      "n": "46498660092167394611868212379692178249582135847593519309684732810143210735397497",
+      "digits": 80,
+      "cycle20_proved": false,
+      "methods": {
+        "single_floyd": {
+          "proved": false,
+          "seconds": 0.24548558599963144,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 3687,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_floyd": {
+          "proved": false,
+          "seconds": 0.29119178600012674,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 100000,
+          "trial_checks": 4916,
+          "kind": null,
+          "certificate": null
+        },
+        "single_brent": {
+          "proved": false,
+          "seconds": 0.15933559000040987,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2095,
+          "trial_checks": 3687,
+          "kind": null,
+          "certificate": null
+        },
+        "dual_brent": {
+          "proved": false,
+          "seconds": 0.19749350000074628,
+          "rho_evaluations": 300000,
+          "rho_gcd_calls": 2109,
+          "trial_checks": 4916,
+          "kind": null,
+          "certificate": null
+        }
+      }
+    }
+  ],
+  "archived_verification": [
+    {
+      "n": "3564709057769235019330224731840047492457",
+      "digits": 40,
+      "pair_seconds": 0.0013326278999556962,
+      "trace_seconds": 0.0009395828000378969,
+      "gmp_seconds": 0.0006559379000464105
+    },
+    {
+      "n": "6880676111852865129287564195815552608511",
+      "digits": 40,
+      "pair_seconds": 0.0012526368999715488,
+      "trace_seconds": 0.0009604408999621227,
+      "gmp_seconds": 0.000843880899992655
+    },
+    {
+      "n": "8028198418660090884511933055941150127509",
+      "digits": 40,
+      "pair_seconds": 0.0027596627000093577,
+      "trace_seconds": 0.0016571389999626262,
+      "gmp_seconds": 0.0010727080999458848
+    },
+    {
+      "n": "6345233191975241045523981022747591903267",
+      "digits": 40,
+      "pair_seconds": 0.0013767035999990185,
+      "trace_seconds": 0.00097058620003736,
+      "gmp_seconds": 0.0007280709000042407
+    },
+    {
+      "n": "8756744833950160193599367275003553320211",
+      "digits": 40,
+      "pair_seconds": 0.002140738500020234,
+      "trace_seconds": 0.0012752706000355829,
+      "gmp_seconds": 0.0008872748000612774
+    },
+    {
+      "n": "456593117208045589813293475767094246896386184435431819278591",
+      "digits": 60,
+      "pair_seconds": 0.0017040165000253183,
+      "trace_seconds": 0.0012609039000381016,
+      "gmp_seconds": 0.0009960667999621363
+    }
+  ],
+  "trace_microbenchmark": [
+    {
+      "bits": 64,
+      "pair_seconds": 3.485124998405809e-05,
+      "trace_seconds": 2.0015099971715243e-05,
+      "gmp_seconds": 9.83694999376894e-06,
+      "gmp_pair_seconds": 1.3375949993132964e-05
+    },
+    {
+      "bits": 128,
+      "pair_seconds": 0.00010443180003676389,
+      "trace_seconds": 5.017170001337945e-05,
+      "gmp_seconds": 1.7047150004145804e-05,
+      "gmp_pair_seconds": 3.05371499962348e-05
+    },
+    {
+      "bits": 256,
+      "pair_seconds": 0.00042839645002459294,
+      "trace_seconds": 0.00021018755001023237,
+      "gmp_seconds": 5.201909998504561e-05,
+      "gmp_pair_seconds": 9.585305001564848e-05
+    },
+    {
+      "bits": 512,
+      "pair_seconds": 0.002408252150007684,
+      "trace_seconds": 0.0012155204500231775,
+      "gmp_seconds": 0.00020730510000248613,
+      "gmp_pair_seconds": 0.00038303910000649923
+    },
+    {
+      "bits": 1024,
+      "pair_seconds": 0.0132808624000063,
+      "trace_seconds": 0.007079644600025858,
+      "gmp_seconds": 0.0011056580000058601,
+      "gmp_pair_seconds": 0.002056166900001699
+    }
+  ],
+  "prior_unresolved_60_digit": {
+    "n": "999999999999999999999999999999999999999999999999999999999839",
+    "proved": false,
+    "seconds": 0.14277551000031963,
+    "rho_evaluations": 300000,
+    "rho_gcd_calls": 2099,
+    "trial_checks": 3687,
+    "certificate": null
+  },
+  "small_scan": {
+    "odd_inputs": 4999,
+    "proved": 1228,
+    "inconclusive_primes": 0,
+    "false_prime_certificates": 0,
+    "seconds": 0.11055948299963347
+  }
+}

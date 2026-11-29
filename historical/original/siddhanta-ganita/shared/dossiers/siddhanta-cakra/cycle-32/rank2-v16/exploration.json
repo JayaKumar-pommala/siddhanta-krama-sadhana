@@ -1,0 +1,1369 @@
+{
+  "seed": 32163181,
+  "protocol": "Seven rotated warm scalar rounds; all experimental profiles delegate small ranks <=100000 to V14 stable in this rank workload; stats and independent verification outside timing; sum of group medians.",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "results": {
+    "small": {
+      "indices": [
+        422,
+        115,
+        398,
+        656,
+        336,
+        563,
+        536,
+        165,
+        693,
+        311,
+        996,
+        266,
+        280,
+        756,
+        679,
+        142,
+        410,
+        993,
+        202,
+        92,
+        537,
+        462,
+        534,
+        949,
+        783,
+        590,
+        314,
+        301,
+        203,
+        50
+      ],
+      "primes": [
+        2917,
+        631,
+        2729,
+        4909,
+        2267,
+        4091,
+        3863,
+        977,
+        5209,
+        2063,
+        7879,
+        1699,
+        1811,
+        5743,
+        5081,
+        821,
+        2819,
+        7867,
+        1231,
+        479,
+        3877,
+        3271,
+        3851,
+        7489,
+        5987,
+        4297,
+        2083,
+        1993,
+        1237,
+        229
+      ],
+      "modes": {
+        "V14_stable": {
+          "median_ms": 0.03296513338379251,
+          "runs_ms": [
+            0.03296513338379251,
+            0.03173629993398208,
+            0.03315520007163286,
+            0.031344966676745876,
+            0.03492120000980018,
+            0.04308943340826469,
+            0.0317432333152586
+          ],
+          "totals": {
+            "calls": 30,
+            "updates": 299,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 30
+        },
+        "reverse_cached": {
+          "median_ms": 0.041899733332684264,
+          "runs_ms": [
+            0.04395043336747525,
+            0.03884253334642077,
+            0.04309516662033275,
+            0.03994326665027378,
+            0.05801339999986036,
+            0.04123973340028897,
+            0.041899733332684264
+          ],
+          "totals": {
+            "calls": 30,
+            "updates": 299,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 30
+        },
+        "bidirectional": {
+          "median_ms": 0.04095630004788594,
+          "runs_ms": [
+            0.03937390004769744,
+            0.03899399998772424,
+            0.04095630004788594,
+            0.041551199925985806,
+            0.04516466663820514,
+            0.04559393334299481,
+            0.04077306669690491
+          ],
+          "totals": {
+            "calls": 30,
+            "updates": 299,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 30
+        },
+        "bidirectional_envelope": {
+          "median_ms": 0.04137016658205539,
+          "runs_ms": [
+            0.042267933410281934,
+            0.045737633384608976,
+            0.039311333360577315,
+            0.037495400101761334,
+            0.04137016658205539,
+            0.037535699933262855,
+            0.04295156662313578
+          ],
+          "totals": {
+            "calls": 30,
+            "updates": 299,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 30
+        },
+        "bidirectional_grouped": {
+          "median_ms": 0.04162320001341868,
+          "runs_ms": [
+            0.038832966674817726,
+            0.038330333336489275,
+            0.04162320001341868,
+            0.047667599937994964,
+            0.041238099947804585,
+            0.05097009998280555,
+            0.048987533349039346
+          ],
+          "totals": {
+            "calls": 30,
+            "updates": 299,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 30
+        },
+        "bidirectional_uncached": {
+          "median_ms": 0.04051776668347884,
+          "runs_ms": [
+            0.03996699997514952,
+            0.04051776668347884,
+            0.038429366638107844,
+            0.03805656670010649,
+            0.04211416671751067,
+            0.0460060333959215,
+            0.04291910008760169
+          ],
+          "totals": {
+            "calls": 30,
+            "updates": 299,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 30
+        },
+        "bidirectional_split": {
+          "median_ms": 0.03983256671441874,
+          "runs_ms": [
+            0.04429960002501806,
+            0.03973206657974515,
+            0.03841679996791451,
+            0.039126600070934124,
+            0.045474133245685756,
+            0.03983256671441874,
+            0.04253919990636253
+          ],
+          "totals": {
+            "calls": 30,
+            "updates": 299,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 30
+        }
+      }
+    },
+    "medium": {
+      "indices": [
+        58703,
+        69956,
+        14409,
+        45864,
+        30263,
+        41801,
+        34103,
+        26786,
+        76157,
+        26391,
+        85153,
+        55790,
+        84251,
+        30304,
+        77096,
+        75726,
+        17806,
+        72805,
+        38930,
+        14908,
+        24636,
+        44600,
+        38498,
+        91748,
+        56850,
+        87307,
+        4962,
+        47143,
+        78354,
+        5542,
+        24068,
+        73358,
+        96802,
+        53139,
+        92697,
+        58626,
+        6749,
+        20365,
+        98640,
+        40384,
+        7951,
+        96278,
+        2234,
+        1294,
+        30617,
+        34570,
+        91582,
+        70245,
+        4544,
+        74041
+      ],
+      "primes": [
+        728891,
+        881707,
+        156679,
+        557153,
+        353653,
+        503599,
+        403327,
+        309779,
+        967363,
+        304807,
+        1092283,
+        689761,
+        1079783,
+        354139,
+        980449,
+        961459,
+        197807,
+        920971,
+        466181,
+        162727,
+        282407,
+        540373,
+        460561,
+        1183447,
+        704087,
+        1121867,
+        48193,
+        574157,
+        997933,
+        54469,
+        275389,
+        928457,
+        1254793,
+        654209,
+        1196633,
+        727807,
+        67759,
+        229213,
+        1280473,
+        485029,
+        81233,
+        1247459,
+        19739,
+        10607,
+        358219,
+        409483,
+        1181137,
+        885821,
+        43609,
+        937903
+      ],
+      "modes": {
+        "V14_stable": {
+          "median_ms": 0.194717499834951,
+          "runs_ms": [
+            0.24764669979049359,
+            0.16773649986134842,
+            0.17197230008605402,
+            0.2008981999097159,
+            0.194717499834951,
+            0.17517400010547135,
+            0.3226086999347899
+          ],
+          "totals": {
+            "calls": 50,
+            "updates": 49867,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 50
+        },
+        "reverse_cached": {
+          "median_ms": 0.20104940012970474,
+          "runs_ms": [
+            0.2018522998696426,
+            0.18685600007302128,
+            0.2086657998006558,
+            0.20104940012970474,
+            0.18398529973637778,
+            0.1838691001466941,
+            0.2648924000823172
+          ],
+          "totals": {
+            "calls": 50,
+            "updates": 49867,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 50
+        },
+        "bidirectional": {
+          "median_ms": 0.214735500048846,
+          "runs_ms": [
+            0.288500700116856,
+            0.21843709982931614,
+            0.17929580026248004,
+            0.19258120009908453,
+            0.214735500048846,
+            0.19510390011419076,
+            0.44510629995784257
+          ],
+          "totals": {
+            "calls": 50,
+            "updates": 49867,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 50
+        },
+        "bidirectional_envelope": {
+          "median_ms": 0.19561059998522978,
+          "runs_ms": [
+            0.21248779994493816,
+            0.19561059998522978,
+            0.17080580000765622,
+            0.20599019990186207,
+            0.18906499972217716,
+            0.17699710006127134,
+            0.30753370010643266
+          ],
+          "totals": {
+            "calls": 50,
+            "updates": 49867,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 50
+        },
+        "bidirectional_grouped": {
+          "median_ms": 0.19575329970393796,
+          "runs_ms": [
+            0.21939710022707004,
+            0.18461409999872558,
+            0.17481190006947145,
+            0.19995939983346034,
+            0.17899970007420052,
+            0.23400579993904103,
+            0.19575329970393796
+          ],
+          "totals": {
+            "calls": 50,
+            "updates": 49867,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 50
+        },
+        "bidirectional_uncached": {
+          "median_ms": 0.18423100009385962,
+          "runs_ms": [
+            0.18804329993145075,
+            0.18349460005993024,
+            0.17595860008441377,
+            0.21608440001728013,
+            0.17296229998464696,
+            0.21573329977400135,
+            0.18423100009385962
+          ],
+          "totals": {
+            "calls": 50,
+            "updates": 49867,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 50
+        },
+        "bidirectional_split": {
+          "median_ms": 0.18652289982128423,
+          "runs_ms": [
+            0.18652289982128423,
+            0.1737076003337279,
+            0.18523039980209433,
+            0.19100219979009125,
+            0.1722022996546002,
+            0.1885592002508929,
+            0.22048419996281154
+          ],
+          "totals": {
+            "calls": 50,
+            "updates": 49867,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 50
+        }
+      }
+    },
+    "large": {
+      "indices": [
+        3763837,
+        8234563,
+        8848212,
+        7437789,
+        5512810,
+        4227598,
+        8982892,
+        2586163,
+        6530695,
+        5816371,
+        8951700,
+        5057825,
+        4090589,
+        9389966,
+        8208916,
+        2244106
+      ],
+      "primes": [
+        63619753,
+        146052143,
+        157614397,
+        131113267,
+        95424047,
+        71980373,
+        160159177,
+        42675719,
+        114219607,
+        101012903,
+        159571099,
+        87084031,
+        69503717,
+        167859259,
+        145571359,
+        36693619
+      ],
+      "modes": {
+        "V14_stable": {
+          "median_ms": 2.233105999039253,
+          "runs_ms": [
+            2.8187300013087224,
+            2.233105999039253,
+            2.2368789977917913,
+            2.179086000978714,
+            3.144447000522632,
+            2.0934130006935447,
+            2.210880997154163
+          ],
+          "totals": {
+            "calls": 16,
+            "updates": 1014939,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 59100,
+            "symmetric_terms": 59703
+          },
+          "peak_bytes": 94360,
+          "one_chart": 16
+        },
+        "reverse_cached": {
+          "median_ms": 2.3780580013408326,
+          "runs_ms": [
+            2.3077959995134734,
+            2.253474998724414,
+            2.4836100019456353,
+            3.0491509969579056,
+            2.3780580013408326,
+            2.443892000883352,
+            2.1450880012707785
+          ],
+          "totals": {
+            "calls": 16,
+            "updates": 866980,
+            "roots": 19568,
+            "dependencies": 9621,
+            "omitted_seeds": 361,
+            "dependency_scans": 12874,
+            "basis_marks": 9713,
+            "early_rows": 307,
+            "seed_cells": 58739,
+            "symmetric_terms": 59703
+          },
+          "peak_bytes": 89768,
+          "one_chart": 16
+        },
+        "bidirectional": {
+          "median_ms": 2.2965860007388983,
+          "runs_ms": [
+            2.16050500239362,
+            2.3469510015274864,
+            2.2958940026001073,
+            2.4028040024859365,
+            2.2965860007388983,
+            2.545860999816796,
+            2.209240999945905
+          ],
+          "totals": {
+            "calls": 16,
+            "updates": 866980,
+            "roots": 19568,
+            "dependencies": 9621,
+            "omitted_seeds": 361,
+            "dependency_scans": 59100,
+            "basis_marks": 13235,
+            "early_rows": 307,
+            "seed_cells": 58739,
+            "symmetric_terms": 59703
+          },
+          "peak_bytes": 89960,
+          "one_chart": 16
+        },
+        "bidirectional_envelope": {
+          "median_ms": 2.199979000579333,
+          "runs_ms": [
+            2.199979000579333,
+            2.3186920006992295,
+            2.109351997205522,
+            2.680063000298105,
+            2.3410049980157055,
+            2.1156100010557566,
+            2.1068930000183173
+          ],
+          "totals": {
+            "calls": 16,
+            "updates": 869838,
+            "roots": 19568,
+            "dependencies": 9982,
+            "omitted_seeds": 0,
+            "dependency_scans": 59100,
+            "basis_marks": 12874,
+            "early_rows": 307,
+            "seed_cells": 59100,
+            "symmetric_terms": 59703
+          },
+          "peak_bytes": 89960,
+          "one_chart": 16
+        },
+        "bidirectional_grouped": {
+          "median_ms": 3.6833890007983427,
+          "runs_ms": [
+            3.3483080005680677,
+            3.6833890007983427,
+            4.001191999122966,
+            3.4359010023763403,
+            4.029941999760922,
+            3.43981300102314,
+            3.7435670019476674
+          ],
+          "totals": {
+            "calls": 16,
+            "updates": 866980,
+            "roots": 19568,
+            "dependencies": 9621,
+            "omitted_seeds": 361,
+            "dependency_scans": 59100,
+            "basis_marks": 13235,
+            "early_rows": 307,
+            "seed_cells": 58739,
+            "symmetric_terms": 59703
+          },
+          "peak_bytes": 89960,
+          "one_chart": 16
+        },
+        "bidirectional_uncached": {
+          "median_ms": 2.747366001131013,
+          "runs_ms": [
+            2.4285449981107377,
+            2.6334089998272248,
+            2.8804969988414086,
+            2.542919999541482,
+            2.9672830023628194,
+            2.763496002444299,
+            2.747366001131013
+          ],
+          "totals": {
+            "calls": 16,
+            "updates": 866980,
+            "roots": 19568,
+            "dependencies": 9621,
+            "omitted_seeds": 361,
+            "dependency_scans": 59100,
+            "basis_marks": 13235,
+            "early_rows": 307,
+            "seed_cells": 58739,
+            "symmetric_terms": 59703
+          },
+          "peak_bytes": 104000,
+          "one_chart": 16
+        },
+        "bidirectional_split": {
+          "median_ms": 2.0684110022557434,
+          "runs_ms": [
+            2.0684110022557434,
+            2.210352999099996,
+            2.7771039967774414,
+            2.0631500010495074,
+            2.673782000783831,
+            1.9550010001694318,
+            2.022110998950666
+          ],
+          "totals": {
+            "calls": 16,
+            "updates": 866980,
+            "roots": 19568,
+            "dependencies": 9621,
+            "omitted_seeds": 361,
+            "dependency_scans": 59100,
+            "basis_marks": 13235,
+            "early_rows": 307,
+            "seed_cells": 58739,
+            "symmetric_terms": 59703
+          },
+          "peak_bytes": 89960,
+          "one_chart": 16
+        }
+      }
+    },
+    "very_large": {
+      "indices": [
+        60416806,
+        89353890,
+        29990961,
+        67521537,
+        62158483,
+        26642295,
+        27283347,
+        52779556
+      ],
+      "primes": [
+        1199205727,
+        1810476719,
+        573077243,
+        1348156657,
+        1235653297,
+        505749877,
+        518611123,
+        1040069201
+      ],
+      "modes": {
+        "V14_stable": {
+          "median_ms": 4.664801999751944,
+          "runs_ms": [
+            4.480570998566691,
+            4.303175999666564,
+            4.34244200005196,
+            5.611224998574471,
+            7.4124210004811175,
+            4.664801999751944,
+            4.922113999782596
+          ],
+          "totals": {
+            "calls": 8,
+            "updates": 2471591,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 85714,
+            "symmetric_terms": 124862
+          },
+          "peak_bytes": 295332,
+          "one_chart": 8
+        },
+        "reverse_cached": {
+          "median_ms": 4.929586997604929,
+          "runs_ms": [
+            5.082498002593638,
+            4.929586997604929,
+            4.855839000811102,
+            5.638601000100607,
+            4.88758200299344,
+            5.911301999731222,
+            4.788647998793749
+          ],
+          "totals": {
+            "calls": 8,
+            "updates": 2071004,
+            "roots": 26656,
+            "dependencies": 15813,
+            "omitted_seeds": 388,
+            "dependency_scans": 20477,
+            "basis_marks": 16193,
+            "early_rows": 256,
+            "seed_cells": 85326,
+            "symmetric_terms": 124862
+          },
+          "peak_bytes": 290630,
+          "one_chart": 8
+        },
+        "bidirectional": {
+          "median_ms": 4.768262999277795,
+          "runs_ms": [
+            4.768262999277795,
+            4.712845999165438,
+            4.330928000854328,
+            6.342602999211522,
+            4.8979509992932435,
+            4.734992999146925,
+            5.0116919992433395
+          ],
+          "totals": {
+            "calls": 8,
+            "updates": 2071004,
+            "roots": 26656,
+            "dependencies": 15813,
+            "omitted_seeds": 388,
+            "dependency_scans": 85714,
+            "basis_marks": 20865,
+            "early_rows": 256,
+            "seed_cells": 85326,
+            "symmetric_terms": 124862
+          },
+          "peak_bytes": 290942,
+          "one_chart": 8
+        },
+        "bidirectional_envelope": {
+          "median_ms": 4.565183000522666,
+          "runs_ms": [
+            4.933084001095267,
+            4.3732459998864215,
+            4.539943998679519,
+            4.8136859986698255,
+            5.087361001642421,
+            4.565183000522666,
+            4.456497998035047
+          ],
+          "totals": {
+            "calls": 8,
+            "updates": 2075080,
+            "roots": 26656,
+            "dependencies": 16201,
+            "omitted_seeds": 0,
+            "dependency_scans": 85714,
+            "basis_marks": 20477,
+            "early_rows": 256,
+            "seed_cells": 85714,
+            "symmetric_terms": 124862
+          },
+          "peak_bytes": 290942,
+          "one_chart": 8
+        },
+        "bidirectional_grouped": {
+          "median_ms": 7.068382001307327,
+          "runs_ms": [
+            7.001638001383981,
+            6.918456001585582,
+            6.811188999563456,
+            8.10399699912523,
+            11.621230998571264,
+            7.138484001188772,
+            7.068382001307327
+          ],
+          "totals": {
+            "calls": 8,
+            "updates": 2071004,
+            "roots": 26656,
+            "dependencies": 15813,
+            "omitted_seeds": 388,
+            "dependency_scans": 85714,
+            "basis_marks": 20865,
+            "early_rows": 256,
+            "seed_cells": 85326,
+            "symmetric_terms": 124862
+          },
+          "peak_bytes": 290942,
+          "one_chart": 8
+        },
+        "bidirectional_uncached": {
+          "median_ms": 5.550634999963222,
+          "runs_ms": [
+            5.09365400284878,
+            5.550634999963222,
+            5.819575999339577,
+            6.418755998311099,
+            10.301524998794775,
+            5.188856997847324,
+            4.763515000377083
+          ],
+          "totals": {
+            "calls": 8,
+            "updates": 2071004,
+            "roots": 26656,
+            "dependencies": 15813,
+            "omitted_seeds": 388,
+            "dependency_scans": 85714,
+            "basis_marks": 20865,
+            "early_rows": 256,
+            "seed_cells": 85326,
+            "symmetric_terms": 124862
+          },
+          "peak_bytes": 334616,
+          "one_chart": 8
+        },
+        "bidirectional_split": {
+          "median_ms": 4.550040997855831,
+          "runs_ms": [
+            4.538626002613455,
+            4.187040998658631,
+            4.550040997855831,
+            4.6295980027935,
+            10.786549999465933,
+            4.22878500103252,
+            5.278983000607695
+          ],
+          "totals": {
+            "calls": 8,
+            "updates": 2071004,
+            "roots": 26656,
+            "dependencies": 15813,
+            "omitted_seeds": 388,
+            "dependency_scans": 85714,
+            "basis_marks": 20865,
+            "early_rows": 256,
+            "seed_cells": 85326,
+            "symmetric_terms": 124862
+          },
+          "peak_bytes": 290942,
+          "one_chart": 8
+        }
+      }
+    },
+    "extended": {
+      "indices": [
+        235701299,
+        208610480,
+        434864268,
+        212422723
+      ],
+      "primes": [
+        5016665359,
+        4413251509,
+        9535664023,
+        4497968131
+      ],
+      "modes": {
+        "V14_stable": {
+          "median_ms": 6.512931999168359,
+          "runs_ms": [
+            6.512931999168359,
+            6.406077001884114,
+            6.84022899804404,
+            6.413238999812165,
+            6.544727999425959,
+            6.143362999864621,
+            7.040100001177052
+          ],
+          "totals": {
+            "calls": 4,
+            "updates": 4530451,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 103312,
+            "symmetric_terms": 186552
+          },
+          "peak_bytes": 671212,
+          "one_chart": 4
+        },
+        "reverse_cached": {
+          "median_ms": 7.552316998044262,
+          "runs_ms": [
+            7.552316998044262,
+            7.674273998418357,
+            6.655055000010179,
+            7.341090000409167,
+            8.515427998645464,
+            6.922085998667171,
+            8.197260001907125
+          ],
+          "totals": {
+            "calls": 4,
+            "updates": 3672340,
+            "roots": 29481,
+            "dependencies": 21666,
+            "omitted_seeds": 509,
+            "dependency_scans": 28209,
+            "basis_marks": 23181,
+            "early_rows": 198,
+            "seed_cells": 102803,
+            "symmetric_terms": 186552
+          },
+          "peak_bytes": 666636,
+          "one_chart": 4
+        },
+        "bidirectional": {
+          "median_ms": 7.574627998110373,
+          "runs_ms": [
+            7.669312999496469,
+            7.469574000424473,
+            8.317092000652337,
+            7.402936000289628,
+            7.574627998110373,
+            6.841264003014658,
+            7.621737000590656
+          ],
+          "totals": {
+            "calls": 4,
+            "updates": 3672340,
+            "roots": 29481,
+            "dependencies": 21666,
+            "omitted_seeds": 509,
+            "dependency_scans": 103312,
+            "basis_marks": 28718,
+            "early_rows": 198,
+            "seed_cells": 102803,
+            "symmetric_terms": 186552
+          },
+          "peak_bytes": 667092,
+          "one_chart": 4
+        },
+        "bidirectional_envelope": {
+          "median_ms": 7.3309799990965985,
+          "runs_ms": [
+            10.658237999450648,
+            7.003003000136232,
+            7.463923000614159,
+            6.871535002574092,
+            7.53345100019942,
+            7.3309799990965985,
+            7.246810000651749
+          ],
+          "totals": {
+            "calls": 4,
+            "updates": 3677498,
+            "roots": 29481,
+            "dependencies": 22175,
+            "omitted_seeds": 0,
+            "dependency_scans": 103312,
+            "basis_marks": 28209,
+            "early_rows": 198,
+            "seed_cells": 103312,
+            "symmetric_terms": 186552
+          },
+          "peak_bytes": 667092,
+          "one_chart": 4
+        },
+        "bidirectional_grouped": {
+          "median_ms": 10.857299002964282,
+          "runs_ms": [
+            10.464658997079823,
+            10.790239000925794,
+            12.095070000214037,
+            10.2582559993607,
+            10.857299002964282,
+            10.9690409990435,
+            11.005448999640066
+          ],
+          "totals": {
+            "calls": 4,
+            "updates": 3672340,
+            "roots": 29481,
+            "dependencies": 21666,
+            "omitted_seeds": 509,
+            "dependency_scans": 103312,
+            "basis_marks": 28718,
+            "early_rows": 198,
+            "seed_cells": 102803,
+            "symmetric_terms": 186552
+          },
+          "peak_bytes": 667092,
+          "one_chart": 4
+        },
+        "bidirectional_uncached": {
+          "median_ms": 8.161374997143866,
+          "runs_ms": [
+            9.572901999490568,
+            8.003294002264738,
+            8.288877001177752,
+            8.161374997143866,
+            8.96627999827615,
+            8.145353000145406,
+            8.135607997246552
+          ],
+          "totals": {
+            "calls": 4,
+            "updates": 3672340,
+            "roots": 29481,
+            "dependencies": 21666,
+            "omitted_seeds": 509,
+            "dependency_scans": 103312,
+            "basis_marks": 28718,
+            "early_rows": 198,
+            "seed_cells": 102803,
+            "symmetric_terms": 186552
+          },
+          "peak_bytes": 767304,
+          "one_chart": 4
+        },
+        "bidirectional_split": {
+          "median_ms": 6.648045000474667,
+          "runs_ms": [
+            6.737147999956505,
+            6.463838002673583,
+            7.52157500028261,
+            6.113862000347581,
+            7.383067000773735,
+            6.220053997822106,
+            6.648045000474667
+          ],
+          "totals": {
+            "calls": 4,
+            "updates": 3672340,
+            "roots": 29481,
+            "dependencies": 21666,
+            "omitted_seeds": 509,
+            "dependency_scans": 103312,
+            "basis_marks": 28718,
+            "early_rows": 198,
+            "seed_cells": 102803,
+            "symmetric_terms": 186552
+          },
+          "peak_bytes": 667092,
+          "one_chart": 4
+        }
+      }
+    },
+    "upper": {
+      "indices": [
+        3478042805,
+        1587837992,
+        3943778766
+      ],
+      "primes": [
+        83844308003,
+        36974792809,
+        95589772177
+      ],
+      "modes": {
+        "V14_stable": {
+          "median_ms": 23.697374999755993,
+          "runs_ms": [
+            24.820395999995526,
+            22.788837002735818,
+            22.129843000584515,
+            24.953398999059573,
+            29.65535200200975,
+            23.10509300150443,
+            23.697374999755993
+          ],
+          "totals": {
+            "calls": 3,
+            "updates": 19780413,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 258786,
+            "symmetric_terms": 673499
+          },
+          "peak_bytes": 2045992,
+          "one_chart": 3
+        },
+        "reverse_cached": {
+          "median_ms": 27.922679000766948,
+          "runs_ms": [
+            28.907541000080528,
+            27.846543001942337,
+            27.390555002057226,
+            27.922679000766948,
+            28.47830599785084,
+            28.728531000524526,
+            27.60646699971403
+          ],
+          "totals": {
+            "calls": 3,
+            "updates": 15625671,
+            "roots": 68998,
+            "dependencies": 59301,
+            "omitted_seeds": 1094,
+            "dependency_scans": 77280,
+            "basis_marks": 66057,
+            "early_rows": 257,
+            "seed_cells": 257692,
+            "symmetric_terms": 673499
+          },
+          "peak_bytes": 2049994,
+          "one_chart": 3
+        },
+        "bidirectional": {
+          "median_ms": 27.570299000217346,
+          "runs_ms": [
+            27.570299000217346,
+            29.609852001158288,
+            28.53484699880937,
+            26.604706999933114,
+            26.992625997081632,
+            28.133325002272613,
+            26.753333000669954
+          ],
+          "totals": {
+            "calls": 3,
+            "updates": 15625671,
+            "roots": 68998,
+            "dependencies": 59301,
+            "omitted_seeds": 1094,
+            "dependency_scans": 258786,
+            "basis_marks": 78374,
+            "early_rows": 257,
+            "seed_cells": 257692,
+            "symmetric_terms": 673499
+          },
+          "peak_bytes": 2050738,
+          "one_chart": 3
+        },
+        "bidirectional_envelope": {
+          "median_ms": 27.987925997877028,
+          "runs_ms": [
+            29.333840000617784,
+            28.895980001834687,
+            29.22643700003391,
+            27.51866499966127,
+            26.868050001212396,
+            27.987925997877028,
+            26.18308999808505
+          ],
+          "totals": {
+            "calls": 3,
+            "updates": 15638518,
+            "roots": 68998,
+            "dependencies": 60395,
+            "omitted_seeds": 0,
+            "dependency_scans": 258786,
+            "basis_marks": 77280,
+            "early_rows": 257,
+            "seed_cells": 258786,
+            "symmetric_terms": 673499
+          },
+          "peak_bytes": 2050738,
+          "one_chart": 3
+        },
+        "bidirectional_grouped": {
+          "median_ms": 40.22419300235924,
+          "runs_ms": [
+            46.220670999900904,
+            39.02902499976335,
+            38.59146700051497,
+            40.573704998678295,
+            39.39606099811499,
+            41.20783299731556,
+            40.22419300235924
+          ],
+          "totals": {
+            "calls": 3,
+            "updates": 15625671,
+            "roots": 68998,
+            "dependencies": 59301,
+            "omitted_seeds": 1094,
+            "dependency_scans": 258786,
+            "basis_marks": 78374,
+            "early_rows": 257,
+            "seed_cells": 257692,
+            "symmetric_terms": 673499
+          },
+          "peak_bytes": 2050738,
+          "one_chart": 3
+        },
+        "bidirectional_uncached": {
+          "median_ms": 33.748105000995565,
+          "runs_ms": [
+            34.476720000384375,
+            33.748105000995565,
+            34.72177000003285,
+            31.569350998324808,
+            42.651717998523964,
+            30.93077599987737,
+            32.45575900291442
+          ],
+          "totals": {
+            "calls": 3,
+            "updates": 15625671,
+            "roots": 68998,
+            "dependencies": 59301,
+            "omitted_seeds": 1094,
+            "dependency_scans": 258786,
+            "basis_marks": 78374,
+            "early_rows": 257,
+            "seed_cells": 257692,
+            "symmetric_terms": 673499
+          },
+          "peak_bytes": 2354188,
+          "one_chart": 3
+        },
+        "bidirectional_split": {
+          "median_ms": 24.81580699895858,
+          "runs_ms": [
+            23.64494100038428,
+            23.289725999347866,
+            29.342453999561258,
+            24.81580699895858,
+            25.794737000978785,
+            23.241445000167005,
+            26.215786001557717
+          ],
+          "totals": {
+            "calls": 3,
+            "updates": 15625671,
+            "roots": 68998,
+            "dependencies": 59301,
+            "omitted_seeds": 1094,
+            "dependency_scans": 258786,
+            "basis_marks": 78374,
+            "early_rows": 257,
+            "seed_cells": 257692,
+            "symmetric_terms": 673499
+          },
+          "peak_bytes": 2050738,
+          "one_chart": 3
+        }
+      }
+    }
+  }
+}

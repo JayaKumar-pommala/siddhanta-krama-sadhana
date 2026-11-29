@@ -1,0 +1,685 @@
+make -C historical/original/siddhanta-ganita/native rank
+make[1]: Entering directory '/mnt/data/SC-Nth-prime/historical/original/siddhanta-ganita/native'
+cc -O3 -Wall -Wextra -std=gnu11 -shared -fPIC derived/sc32_rank.c -o libscrank.so -lm
+In file included from derived/sc32_rank.c:56:
+derived/sc32_rank2_v1.inc: In function 'countv1':
+derived/sc32_rank2_v1.inc:12:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   12 |  if(!allocv1(a,cells,r+1))return 0;a->r=r;a->cells=cells;a->w=w;s->calls++;
+      |  ^~
+derived/sc32_rank2_v1.inc:12:36: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   12 |  if(!allocv1(a,cells,r+1))return 0;a->r=r;a->cells=cells;a->w=w;s->calls++;
+      |                                    ^
+derived/sc32_rank2_v1.inc:13:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   13 |  if(2*cells>s->peak_cells)s->peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->peak_bytes)s->peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v1.inc:13:49: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   13 |  if(2*cells>s->peak_cells)s->peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->peak_bytes)s->peak_bytes=bytes;
+      |                                                 ^~~~~~~~
+derived/sc32_rank2_v1.inc:27:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   27 |     if(i==min)break;--i;
+      |     ^~
+derived/sc32_rank2_v1.inc:27:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   27 |     if(i==min)break;--i;
+      |                     ^~
+In file included from derived/sc32_rank.c:58:
+derived/sc32_rank2_v2.inc: In function 'countv2_full':
+derived/sc32_rank2_v2.inc:15:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   15 |  if(!allocv2(a,cells,r+1))return 0;a->r=r;a->cells=cells;a->w=w;s->calls++;
+      |  ^~
+derived/sc32_rank2_v2.inc:15:36: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   15 |  if(!allocv2(a,cells,r+1))return 0;a->r=r;a->cells=cells;a->w=w;s->calls++;
+      |                                    ^
+derived/sc32_rank2_v2.inc:16:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   16 |  if(2*cells>s->peak_cells)s->peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->peak_bytes)s->peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v2.inc:16:49: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   16 |  if(2*cells>s->peak_cells)s->peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->peak_bytes)s->peak_bytes=bytes;
+      |                                                 ^~~~~~~~
+derived/sc32_rank2_v2.inc:37:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   37 |     if(i==min)break;--i;
+      |     ^~
+derived/sc32_rank2_v2.inc:37:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   37 |     if(i==min)break;--i;
+      |                     ^~
+derived/sc32_rank2_v2.inc: In function 'countv2_compact':
+derived/sc32_rank2_v2.inc:45:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   45 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->calls++;
+      |  ^~
+derived/sc32_rank2_v2.inc:45:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   45 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->calls++;
+      |                                        ^
+derived/sc32_rank2_v2.inc:46:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   46 |  if(2*cells>s->peak_cells)s->peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->peak_bytes)s->peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v2.inc:46:49: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   46 |  if(2*cells>s->peak_cells)s->peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->peak_bytes)s->peak_bytes=bytes;
+      |                                                 ^~~~~~~~
+derived/sc32_rank2_v2.inc:67:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   67 |     if(i==min)break;--i;
+      |     ^~
+derived/sc32_rank2_v2.inc:67:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   67 |     if(i==min)break;--i;
+      |                     ^~
+In file included from derived/sc32_rank.c:60:
+derived/sc32_rank2_v3.inc: In function 'countv3':
+derived/sc32_rank2_v3.inc:7:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+    7 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;
+      |  ^~
+derived/sc32_rank2_v3.inc:7:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+    7 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;
+      |                                        ^
+derived/sc32_rank2_v3.inc:8:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+    8 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v3.inc:8:59: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+    8 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |                                                           ^~~~~~~~
+derived/sc32_rank2_v3.inc:42:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   42 |     if(i==min)break;--i;
+      |     ^~
+derived/sc32_rank2_v3.inc:42:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   42 |     if(i==min)break;--i;
+      |                     ^~
+In file included from derived/sc32_rank.c:62:
+derived/sc32_rank2_v4.inc: In function 'choosev4':
+derived/sc32_rank2_v4.inc:22:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   22 |  if(a->cells<2||c<10)return 0;uint64_t q,qc=anchorv4(x,a,1,&q);s->anchors_used++;s->predict_calls++;
+      |  ^~
+derived/sc32_rank2_v4.inc:22:31: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   22 |  if(a->cells<2||c<10)return 0;uint64_t q,qc=anchorv4(x,a,1,&q);s->anchors_used++;s->predict_calls++;
+      |                               ^~~~~~~~
+derived/sc32_rank2_v4.inc: In function 'sc32_rank2_v4_nth':
+derived/sc32_rank2_v4.inc:36:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   36 |   if(!countv3(start,&w,&a,&c,&s.base,&cache,9))goto end;s.anchor_probes++;
+      |   ^~
+derived/sc32_rank2_v4.inc:36:57: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   36 |   if(!countv3(start,&w,&a,&c,&s.base,&cache,9))goto end;s.anchor_probes++;
+      |                                                         ^
+derived/sc32_rank2_v4.inc:43:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   43 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |   ^~
+derived/sc32_rank2_v4.inc:43:33: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   43 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |                                 ^~
+In file included from derived/sc32_rank.c:64:
+derived/sc32_rank2_v5.inc: In function 'estimatev5':
+derived/sc32_rank2_v5.inc:10:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   10 |  if(t>1)t=1;double b=0,c=0;
+      |  ^~
+derived/sc32_rank2_v5.inc:10:13: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   10 |  if(t>1)t=1;double b=0,c=0;
+      |             ^~~~~~
+derived/sc32_rank2_v5.inc:13:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   13 |  if(!(x>=3))return 3;if(x>=LIMIT)return LIMIT;return (uint64_t)(x+.5);
+      |  ^~
+derived/sc32_rank2_v5.inc:13:22: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   13 |  if(!(x>=3))return 3;if(x>=LIMIT)return LIMIT;return (uint64_t)(x+.5);
+      |                      ^~
+derived/sc32_rank2_v5.inc: In function 'sc32_rank2_v5_nth':
+derived/sc32_rank2_v5.inc:24:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   24 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |   ^~
+derived/sc32_rank2_v5.inc:24:33: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   24 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |                                 ^~
+In file included from derived/sc32_rank.c:66:
+derived/sc32_rank2_v6.inc: In function 'countv6':
+derived/sc32_rank2_v6.inc:8:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+    8 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;
+      |  ^~
+derived/sc32_rank2_v6.inc:8:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+    8 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;
+      |                                        ^
+derived/sc32_rank2_v6.inc:9:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+    9 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v6.inc:9:59: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+    9 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |                                                           ^~~~~~~~
+derived/sc32_rank2_v6.inc:48:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   48 |     if(i==min)break;--i;
+      |     ^~
+derived/sc32_rank2_v6.inc:48:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   48 |     if(i==min)break;--i;
+      |                     ^~
+derived/sc32_rank2_v6.inc: In function 'countv6_fast':
+derived/sc32_rank2_v6.inc:61:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   61 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;
+      |  ^~
+derived/sc32_rank2_v6.inc:61:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   61 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;
+      |                                        ^
+derived/sc32_rank2_v6.inc:62:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   62 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v6.inc:62:59: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   62 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |                                                           ^~~~~~~~
+derived/sc32_rank2_v6.inc:103:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  103 |     if(i==min)break;--i;
+      |     ^~
+derived/sc32_rank2_v6.inc:103:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  103 |     if(i==min)break;--i;
+      |                     ^~
+derived/sc32_rank2_v6.inc: In function 'countv6_lpf':
+derived/sc32_rank2_v6.inc:121:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  121 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;
+      |  ^~
+derived/sc32_rank2_v6.inc:121:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  121 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;
+      |                                        ^
+derived/sc32_rank2_v6.inc:122:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  122 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v6.inc:122:59: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  122 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |                                                           ^~~~~~~~
+derived/sc32_rank2_v6.inc:162:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  162 |     if(i==min)break;--i;
+      |     ^~
+derived/sc32_rank2_v6.inc:162:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  162 |     if(i==min)break;--i;
+      |                     ^~
+derived/sc32_rank2_v6.inc:140:180: warning: unused variable 'i' [-Wunused-variable]
+  140 |   uint32_t before=lo[j-1];uint64_t p2=p*p,last=x/p2;if(last>r)last=r;uint64_t lastidx=lookupcompactv2(a,last),split=r/p,stop=split<last?split:last,stopidx=lookupcompactv2(a,stop),i=0;
+      |                                                                                                                                                                                    ^
+derived/sc32_rank2_v6.inc: In function 'sc32_rank2_v6_nth':
+derived/sc32_rank2_v6.inc:181:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  181 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |   ^~
+derived/sc32_rank2_v6.inc:181:33: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  181 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |                                 ^~
+In file included from derived/sc32_rank.c:68:
+derived/sc32_rank2_v7.inc: In function 'countv7':
+derived/sc32_rank2_v7.inc:28:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   28 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;
+      |  ^~
+derived/sc32_rank2_v7.inc:28:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   28 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;
+      |                                        ^
+derived/sc32_rank2_v7.inc:29:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   29 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v7.inc:29:59: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   29 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |                                                           ^~~~~~~~
+derived/sc32_rank2_v7.inc:71:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   71 |     if(i==min)break;--i;
+      |     ^~
+derived/sc32_rank2_v7.inc:71:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   71 |     if(i==min)break;--i;
+      |                     ^~
+derived/sc32_rank2_v7.inc: In function 'sc32_rank2_v7_nth':
+derived/sc32_rank2_v7.inc:112:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  112 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |   ^~
+derived/sc32_rank2_v7.inc:112:33: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  112 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |                                 ^~
+In file included from derived/sc32_rank.c:70:
+derived/sc32_rank2_v8.inc: In function 'countv8':
+derived/sc32_rank2_v8.inc:23:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   23 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->seed_cells+=2*cells;st->wheel_rows+=w->k;
+      |  ^~
+derived/sc32_rank2_v8.inc:23:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   23 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->seed_cells+=2*cells;st->wheel_rows+=w->k;
+      |                                        ^
+derived/sc32_rank2_v8.inc:24:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   24 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v8.inc:24:59: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   24 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |                                                           ^~~~~~~~
+derived/sc32_rank2_v8.inc:64:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   64 |     if(i==min)break;--i;
+      |     ^~
+derived/sc32_rank2_v8.inc:64:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   64 |     if(i==min)break;--i;
+      |                     ^~
+derived/sc32_rank2_v8.inc: In function 'sc32_rank2_v8_nth':
+derived/sc32_rank2_v8.inc:105:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  105 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |   ^~
+derived/sc32_rank2_v8.inc:105:33: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  105 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |                                 ^~
+In file included from derived/sc32_rank.c:72:
+derived/sc32_rank2_v9.inc: In function 'countv9':
+derived/sc32_rank2_v9.inc:13:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   13 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.seed_cells+=2*cells;st->base.wheel_rows+=w->k;
+      |  ^~
+derived/sc32_rank2_v9.inc:13:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   13 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.seed_cells+=2*cells;st->base.wheel_rows+=w->k;
+      |                                        ^
+derived/sc32_rank2_v9.inc:14:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   14 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v9.inc:14:59: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   14 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |                                                           ^~~~~~~~
+derived/sc32_rank2_v9.inc:61:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   61 |     if(i==min)break;--i;
+      |     ^~
+derived/sc32_rank2_v9.inc:61:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   61 |     if(i==min)break;--i;
+      |                     ^~
+derived/sc32_rank2_v9.inc: In function 'sc32_rank2_v9_nth':
+derived/sc32_rank2_v9.inc:102:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  102 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |   ^~
+derived/sc32_rank2_v9.inc:102:33: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  102 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |                                 ^~
+In file included from derived/sc32_rank.c:74:
+derived/sc32_rank2_v10.inc: In function 'pairrow10':
+derived/sc32_rank2_v10.inc:20:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   20 |   if(d<=nested)delta-=get10(x,d*p*q,a,hi)-bp;hi[i]-=delta;st->paired_cells++;st->paired_sources+=2+(d<=nested);}
+      |   ^~
+derived/sc32_rank2_v10.inc:20:46: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   20 |   if(d<=nested)delta-=get10(x,d*p*q,a,hi)-bp;hi[i]-=delta;st->paired_cells++;st->paired_sources+=2+(d<=nested);}
+      |                                              ^~
+derived/sc32_rank2_v10.inc: In function 'countv10':
+derived/sc32_rank2_v10.inc:34:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   34 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.base.seed_cells+=2*cells;st->base.base.wheel_rows+=w->k;
+      |  ^~
+derived/sc32_rank2_v10.inc:34:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   34 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.base.seed_cells+=2*cells;st->base.base.wheel_rows+=w->k;
+      |                                        ^
+derived/sc32_rank2_v10.inc:35:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   35 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v10.inc:35:59: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   35 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |                                                           ^~~~~~~~
+derived/sc32_rank2_v10.inc:83:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   83 |     if(i==min)break;--i;
+      |     ^~
+derived/sc32_rank2_v10.inc:83:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   83 |     if(i==min)break;--i;
+      |                     ^~
+derived/sc32_rank2_v10.inc: In function 'sc32_rank2_v10_nth':
+derived/sc32_rank2_v10.inc:134:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  134 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |   ^~
+derived/sc32_rank2_v10.inc:134:33: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  134 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |                                 ^~
+In file included from derived/sc32_rank.c:76:
+derived/sc32_rank2_v11.inc: In function 'prime_local11_30':
+derived/sc32_rank2_v11.inc:29:2: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   29 |  for(uint32_t p=(r+1)|1;p<=u/p;p+=2)if(u%p==0)return 0;return 1; \
+      |  ^~~
+derived/sc32_rank2_v11.inc:51:1: note: in expansion of macro 'DEFINE_SMALL11'
+   51 | DEFINE_SMALL11(30,3)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc:29:56: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   29 |  for(uint32_t p=(r+1)|1;p<=u/p;p+=2)if(u%p==0)return 0;return 1; \
+      |                                                        ^~~~~~
+derived/sc32_rank2_v11.inc:51:1: note: in expansion of macro 'DEFINE_SMALL11'
+   51 | DEFINE_SMALL11(30,3)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc: In function 'nthsmall11_30':
+derived/sc32_rank2_v11.inc:43:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   43 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r=0,c=0; \
+      |  ^~
+derived/sc32_rank2_v11.inc:51:1: note: in expansion of macro 'DEFINE_SMALL11'
+   51 | DEFINE_SMALL11(30,3)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc:43:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   43 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r=0,c=0; \
+      |                           ^~
+derived/sc32_rank2_v11.inc:51:1: note: in expansion of macro 'DEFINE_SMALL11'
+   51 | DEFINE_SMALL11(30,3)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc: In function 'prime_local11_210':
+derived/sc32_rank2_v11.inc:29:2: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   29 |  for(uint32_t p=(r+1)|1;p<=u/p;p+=2)if(u%p==0)return 0;return 1; \
+      |  ^~~
+derived/sc32_rank2_v11.inc:52:1: note: in expansion of macro 'DEFINE_SMALL11'
+   52 | DEFINE_SMALL11(210,4)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc:29:56: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   29 |  for(uint32_t p=(r+1)|1;p<=u/p;p+=2)if(u%p==0)return 0;return 1; \
+      |                                                        ^~~~~~
+derived/sc32_rank2_v11.inc:52:1: note: in expansion of macro 'DEFINE_SMALL11'
+   52 | DEFINE_SMALL11(210,4)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc: In function 'nthsmall11_210':
+derived/sc32_rank2_v11.inc:43:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   43 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r=0,c=0; \
+      |  ^~
+derived/sc32_rank2_v11.inc:52:1: note: in expansion of macro 'DEFINE_SMALL11'
+   52 | DEFINE_SMALL11(210,4)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc:43:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   43 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r=0,c=0; \
+      |                           ^~
+derived/sc32_rank2_v11.inc:52:1: note: in expansion of macro 'DEFINE_SMALL11'
+   52 | DEFINE_SMALL11(210,4)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc: In function 'prime_local11_2310':
+derived/sc32_rank2_v11.inc:29:2: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   29 |  for(uint32_t p=(r+1)|1;p<=u/p;p+=2)if(u%p==0)return 0;return 1; \
+      |  ^~~
+derived/sc32_rank2_v11.inc:53:1: note: in expansion of macro 'DEFINE_SMALL11'
+   53 | DEFINE_SMALL11(2310,5)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc:29:56: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   29 |  for(uint32_t p=(r+1)|1;p<=u/p;p+=2)if(u%p==0)return 0;return 1; \
+      |                                                        ^~~~~~
+derived/sc32_rank2_v11.inc:53:1: note: in expansion of macro 'DEFINE_SMALL11'
+   53 | DEFINE_SMALL11(2310,5)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc: In function 'nthsmall11_2310':
+derived/sc32_rank2_v11.inc:43:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   43 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r=0,c=0; \
+      |  ^~
+derived/sc32_rank2_v11.inc:53:1: note: in expansion of macro 'DEFINE_SMALL11'
+   53 | DEFINE_SMALL11(2310,5)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc:43:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   43 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r=0,c=0; \
+      |                           ^~
+derived/sc32_rank2_v11.inc:53:1: note: in expansion of macro 'DEFINE_SMALL11'
+   53 | DEFINE_SMALL11(2310,5)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc: In function 'prime_local11_30030':
+derived/sc32_rank2_v11.inc:29:2: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   29 |  for(uint32_t p=(r+1)|1;p<=u/p;p+=2)if(u%p==0)return 0;return 1; \
+      |  ^~~
+derived/sc32_rank2_v11.inc:54:1: note: in expansion of macro 'DEFINE_SMALL11'
+   54 | DEFINE_SMALL11(30030,6)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc:29:56: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   29 |  for(uint32_t p=(r+1)|1;p<=u/p;p+=2)if(u%p==0)return 0;return 1; \
+      |                                                        ^~~~~~
+derived/sc32_rank2_v11.inc:54:1: note: in expansion of macro 'DEFINE_SMALL11'
+   54 | DEFINE_SMALL11(30030,6)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc: In function 'nthsmall11_30030':
+derived/sc32_rank2_v11.inc:43:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   43 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r=0,c=0; \
+      |  ^~
+derived/sc32_rank2_v11.inc:54:1: note: in expansion of macro 'DEFINE_SMALL11'
+   54 | DEFINE_SMALL11(30030,6)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc:43:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   43 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r=0,c=0; \
+      |                           ^~
+derived/sc32_rank2_v11.inc:54:1: note: in expansion of macro 'DEFINE_SMALL11'
+   54 | DEFINE_SMALL11(30030,6)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc: In function 'source11':
+derived/sc32_rank2_v11.inc:63:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   63 |  if(lim<ps[start])return z;uint64_t end=dense[(lim-1)/2];if(end>pidx)end=pidx;
+      |  ^~
+derived/sc32_rank2_v11.inc:63:28: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   63 |  if(lim<ps[start])return z;uint64_t end=dense[(lim-1)/2];if(end>pidx)end=pidx;
+      |                            ^~~~~~~~
+derived/sc32_rank2_v11.inc: In function 'countstream11':
+derived/sc32_rank2_v11.inc:71:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   71 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.seed_cells+=2*cells;st->base.wheel_rows+=w->k;
+      |  ^~
+derived/sc32_rank2_v11.inc:71:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   71 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.seed_cells+=2*cells;st->base.wheel_rows+=w->k;
+      |                                        ^
+derived/sc32_rank2_v11.inc:72:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   72 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v11.inc:72:59: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   72 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |                                                           ^~~~~~~~
+derived/sc32_rank2_v11.inc:119:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  119 |     if(i==min)break;--i;
+      |     ^~
+derived/sc32_rank2_v11.inc:119:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  119 |     if(i==min)break;--i;
+      |                     ^~
+derived/sc32_rank2_v11.inc: In function 'sc32_rank2_v11_stream_nth':
+derived/sc32_rank2_v11.inc:164:3: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  164 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |   ^~
+derived/sc32_rank2_v11.inc:164:33: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  164 |   if(x<=lo||x>hi)x=lo+(hi-lo)/2;if(x<=lo)x=lo+1;
+      |                                 ^~
+In file included from derived/sc32_rank.c:78:
+derived/sc32_rank2_v12.inc: In function 'countv12':
+derived/sc32_rank2_v12.inc:5:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+    5 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.seed_cells+=2*cells;st->base.wheel_rows+=w->k;
+      |  ^~
+derived/sc32_rank2_v12.inc:5:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+    5 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.seed_cells+=2*cells;st->base.wheel_rows+=w->k;
+      |                                        ^
+derived/sc32_rank2_v12.inc:6:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+    6 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v12.inc:6:59: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+    6 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |                                                           ^~~~~~~~
+derived/sc32_rank2_v12.inc:54:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   54 |     if(i==min)break;--i;
+      |     ^~
+derived/sc32_rank2_v12.inc:54:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   54 |     if(i==min)break;--i;
+      |                     ^~
+In file included from derived/sc32_rank.c:80:
+derived/sc32_rank2_v13.inc: In function 'countv13':
+derived/sc32_rank2_v13.inc:5:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+    5 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.seed_cells+=2*cells;st->base.wheel_rows+=w->k;
+      |  ^~
+derived/sc32_rank2_v13.inc:5:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+    5 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.seed_cells+=2*cells;st->base.wheel_rows+=w->k;
+      |                                        ^
+derived/sc32_rank2_v13.inc:6:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+    6 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v13.inc:6:59: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+    6 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |                                                           ^~~~~~~~
+derived/sc32_rank2_v13.inc:54:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   54 |     if(i==min)break;--i;
+      |     ^~
+derived/sc32_rank2_v13.inc:54:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   54 |     if(i==min)break;--i;
+      |                     ^~
+In file included from derived/sc32_rank.c:82:
+derived/sc32_rank2_v14.inc: In function 'countv14':
+derived/sc32_rank2_v14.inc:5:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+    5 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.seed_cells+=2*cells;st->base.wheel_rows+=w->k;
+      |  ^~
+derived/sc32_rank2_v14.inc:5:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+    5 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.seed_cells+=2*cells;st->base.wheel_rows+=w->k;
+      |                                        ^
+derived/sc32_rank2_v14.inc:6:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+    6 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v14.inc:6:59: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+    6 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |                                                           ^~~~~~~~
+derived/sc32_rank2_v14.inc:43:4: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   43 |    if(counts)counts[3]+=na-nnext;na=nnext;s->base.updates+=updated;
+      |    ^~
+derived/sc32_rank2_v14.inc:43:34: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   43 |    if(counts)counts[3]+=na-nnext;na=nnext;s->base.updates+=updated;
+      |                                  ^~
+derived/sc32_rank2_v14.inc:69:5: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   69 |     for(uint64_t k=firstidx;k<=i;k++)lo[k]-=(uint32_t)delta;i=firstidx;
+      |     ^~~
+derived/sc32_rank2_v14.inc:69:61: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   69 |     for(uint64_t k=firstidx;k<=i;k++)lo[k]-=(uint32_t)delta;i=firstidx;
+      |                                                             ^
+derived/sc32_rank2_v14.inc:70:5: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   70 |     if(i==min)break;--i;
+      |     ^~
+derived/sc32_rank2_v14.inc:70:21: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   70 |     if(i==min)break;--i;
+      |                     ^~
+derived/sc32_rank2_v14.inc: In function 'nthsmall14_30':
+derived/sc32_rank2_v14.inc:157:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  157 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r,c;uint32_t x=n>=32?(uint32_t)estimatev5(n):(uint32_t)(n*(3*(64-__builtin_clzll(n))+2)/4);if(x<3)x=3;if(x>SMALL11_LIMIT-8192)return 0; \
+      |  ^~
+derived/sc32_rank2_v14.inc:160:1: note: in expansion of macro 'SMALL14'
+  160 | SMALL14(30,3)
+      | ^~~~~~~
+derived/sc32_rank2_v14.inc:157:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  157 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r,c;uint32_t x=n>=32?(uint32_t)estimatev5(n):(uint32_t)(n*(3*(64-__builtin_clzll(n))+2)/4);if(x<3)x=3;if(x>SMALL11_LIMIT-8192)return 0; \
+      |                           ^~
+derived/sc32_rank2_v14.inc:160:1: note: in expansion of macro 'SMALL14'
+  160 | SMALL14(30,3)
+      | ^~~~~~~
+derived/sc32_rank2_v14.inc: In function 'nthsmall14_210':
+derived/sc32_rank2_v14.inc:157:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  157 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r,c;uint32_t x=n>=32?(uint32_t)estimatev5(n):(uint32_t)(n*(3*(64-__builtin_clzll(n))+2)/4);if(x<3)x=3;if(x>SMALL11_LIMIT-8192)return 0; \
+      |  ^~
+derived/sc32_rank2_v14.inc:161:1: note: in expansion of macro 'SMALL14'
+  161 | SMALL14(210,4)
+      | ^~~~~~~
+derived/sc32_rank2_v14.inc:157:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  157 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r,c;uint32_t x=n>=32?(uint32_t)estimatev5(n):(uint32_t)(n*(3*(64-__builtin_clzll(n))+2)/4);if(x<3)x=3;if(x>SMALL11_LIMIT-8192)return 0; \
+      |                           ^~
+derived/sc32_rank2_v14.inc:161:1: note: in expansion of macro 'SMALL14'
+  161 | SMALL14(210,4)
+      | ^~~~~~~
+derived/sc32_rank2_v14.inc: In function 'nthsmall14_2310':
+derived/sc32_rank2_v14.inc:157:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  157 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r,c;uint32_t x=n>=32?(uint32_t)estimatev5(n):(uint32_t)(n*(3*(64-__builtin_clzll(n))+2)/4);if(x<3)x=3;if(x>SMALL11_LIMIT-8192)return 0; \
+      |  ^~
+derived/sc32_rank2_v14.inc:162:1: note: in expansion of macro 'SMALL14'
+  162 | SMALL14(2310,5)
+      | ^~~~~~~
+derived/sc32_rank2_v14.inc:157:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  157 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r,c;uint32_t x=n>=32?(uint32_t)estimatev5(n):(uint32_t)(n*(3*(64-__builtin_clzll(n))+2)/4);if(x<3)x=3;if(x>SMALL11_LIMIT-8192)return 0; \
+      |                           ^~
+derived/sc32_rank2_v14.inc:162:1: note: in expansion of macro 'SMALL14'
+  162 | SMALL14(2310,5)
+      | ^~~~~~~
+derived/sc32_rank2_v14.inc: In function 'nthsmall14_30030':
+derived/sc32_rank2_v14.inc:157:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+  157 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r,c;uint32_t x=n>=32?(uint32_t)estimatev5(n):(uint32_t)(n*(3*(64-__builtin_clzll(n))+2)/4);if(x<3)x=3;if(x>SMALL11_LIMIT-8192)return 0; \
+      |  ^~
+derived/sc32_rank2_v14.inc:163:1: note: in expansion of macro 'SMALL14'
+  163 | SMALL14(30030,6)
+      | ^~~~~~~
+derived/sc32_rank2_v14.inc:157:27: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+  157 |  if(!n||n>100000)return 0;if(n==1){s->small_route=1;return 2;}uint32_t lo[548],r,c;uint32_t x=n>=32?(uint32_t)estimatev5(n):(uint32_t)(n*(3*(64-__builtin_clzll(n))+2)/4);if(x<3)x=3;if(x>SMALL11_LIMIT-8192)return 0; \
+      |                           ^~
+derived/sc32_rank2_v14.inc:163:1: note: in expansion of macro 'SMALL14'
+  163 | SMALL14(30030,6)
+      | ^~~~~~~
+In file included from derived/sc32_rank.c:84:
+derived/sc32_rank2_v15.inc: In function 'countv15':
+derived/sc32_rank2_v15.inc:5:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+    5 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.seed_cells+=2*cells;st->base.wheel_rows+=w->k;
+      |  ^~
+derived/sc32_rank2_v15.inc:5:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+    5 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.seed_cells+=2*cells;st->base.wheel_rows+=w->k;
+      |                                        ^
+derived/sc32_rank2_v15.inc:6:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+    6 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v15.inc:6:59: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+    6 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |                                                           ^~~~~~~~
+derived/sc32_rank2_v15.inc:59:4: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   59 |    for(uint32_t t=firstidx;t<=i;t++)lo[t]-=delta;i=firstidx;if(i==min)break;--i;}
+      |    ^~~
+derived/sc32_rank2_v15.inc:59:50: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   59 |    for(uint32_t t=firstidx;t<=i;t++)lo[t]-=delta;i=firstidx;if(i==min)break;--i;}
+      |                                                  ^
+In file included from derived/sc32_rank.c:86:
+derived/sc32_rank2_v16.inc: In function 'countv16':
+derived/sc32_rank2_v16.inc:5:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+    5 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.seed_cells+=2*cells;st->base.wheel_rows+=w->k;
+      |  ^~
+derived/sc32_rank2_v16.inc:5:40: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+    5 |  if(!allocv2(a,cells,(r+1)/2))return 0;a->r=r;a->cells=cells;a->w=w;s->base.calls++;st->base.seed_cells+=2*cells;st->base.wheel_rows+=w->k;
+      |                                        ^
+derived/sc32_rank2_v16.inc:6:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+    6 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |  ^~
+derived/sc32_rank2_v16.inc:6:59: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+    6 |  if(2*cells>s->base.peak_cells)s->base.peak_cells=2*cells;uint64_t bytes=a->cap*16+a->mapcap*4;if(bytes>s->base.peak_bytes)s->base.peak_bytes=bytes;
+      |                                                           ^~~~~~~~
+derived/sc32_rank2_v16.inc:76:4: warning: this 'for' clause does not guard... [-Wmisleading-indentation]
+   76 |    for(uint32_t t=firstidx;t<=i;t++)lo[t]-=delta;i=firstidx;if(i==min)break;--i;}
+      |    ^~~
+derived/sc32_rank2_v16.inc:76:50: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'for'
+   76 |    for(uint32_t t=firstidx;t<=i;t++)lo[t]-=delta;i=firstidx;if(i==min)break;--i;}
+      |                                                  ^
+derived/sc32_rank2_v11.inc: In function 'countsmall11_30030.isra':
+derived/sc32_rank2_v11.inc:21:11: warning: 'hi' may be used uninitialized [-Wmaybe-uninitialized]
+   21 |  uint32_t c=hi[0];static const unsigned pp[]={2,3,5,7,11,13};for(unsigned j=0;j<K;j++)c+=x>=pp[j];*out=c;return 1; \
+      |           ^
+derived/sc32_rank2_v11.inc:54:1: note: in expansion of macro 'DEFINE_SMALL11'
+   54 | DEFINE_SMALL11(30030,6)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc:11:63: note: 'hi' declared here
+   11 |  const uint16_t *pref=prefix11_##W,*val=coords11_##W;uint32_t hi[548];const uint32_t *inv=inv11_##W; \
+      |                                                               ^~
+derived/sc32_rank2_v11.inc:54:1: note: in expansion of macro 'DEFINE_SMALL11'
+   54 | DEFINE_SMALL11(30030,6)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc: In function 'countsmall11_2310.isra':
+derived/sc32_rank2_v11.inc:21:11: warning: 'hi' may be used uninitialized [-Wmaybe-uninitialized]
+   21 |  uint32_t c=hi[0];static const unsigned pp[]={2,3,5,7,11,13};for(unsigned j=0;j<K;j++)c+=x>=pp[j];*out=c;return 1; \
+      |           ^
+derived/sc32_rank2_v11.inc:53:1: note: in expansion of macro 'DEFINE_SMALL11'
+   53 | DEFINE_SMALL11(2310,5)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc:11:63: note: 'hi' declared here
+   11 |  const uint16_t *pref=prefix11_##W,*val=coords11_##W;uint32_t hi[548];const uint32_t *inv=inv11_##W; \
+      |                                                               ^~
+derived/sc32_rank2_v11.inc:53:1: note: in expansion of macro 'DEFINE_SMALL11'
+   53 | DEFINE_SMALL11(2310,5)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc: In function 'countsmall11_210.isra':
+derived/sc32_rank2_v11.inc:21:11: warning: 'hi' may be used uninitialized [-Wmaybe-uninitialized]
+   21 |  uint32_t c=hi[0];static const unsigned pp[]={2,3,5,7,11,13};for(unsigned j=0;j<K;j++)c+=x>=pp[j];*out=c;return 1; \
+      |           ^
+derived/sc32_rank2_v11.inc:52:1: note: in expansion of macro 'DEFINE_SMALL11'
+   52 | DEFINE_SMALL11(210,4)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc:11:63: note: 'hi' declared here
+   11 |  const uint16_t *pref=prefix11_##W,*val=coords11_##W;uint32_t hi[548];const uint32_t *inv=inv11_##W; \
+      |                                                               ^~
+derived/sc32_rank2_v11.inc:52:1: note: in expansion of macro 'DEFINE_SMALL11'
+   52 | DEFINE_SMALL11(210,4)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc: In function 'countsmall11_30.isra':
+derived/sc32_rank2_v11.inc:21:11: warning: 'hi' may be used uninitialized [-Wmaybe-uninitialized]
+   21 |  uint32_t c=hi[0];static const unsigned pp[]={2,3,5,7,11,13};for(unsigned j=0;j<K;j++)c+=x>=pp[j];*out=c;return 1; \
+      |           ^
+derived/sc32_rank2_v11.inc:51:1: note: in expansion of macro 'DEFINE_SMALL11'
+   51 | DEFINE_SMALL11(30,3)
+      | ^~~~~~~~~~~~~~
+derived/sc32_rank2_v11.inc:11:63: note: 'hi' declared here
+   11 |  const uint16_t *pref=prefix11_##W,*val=coords11_##W;uint32_t hi[548];const uint32_t *inv=inv11_##W; \
+      |                                                               ^~
+derived/sc32_rank2_v11.inc:51:1: note: in expansion of macro 'DEFINE_SMALL11'
+   51 | DEFINE_SMALL11(30,3)
+      | ^~~~~~~~~~~~~~
+make[1]: Leaving directory '/mnt/data/SC-Nth-prime/historical/original/siddhanta-ganita/native'
+mkdir -p build
+cc -O3 -std=gnu11 -shared -fPIC core/native/level_bridge.c -o build/liblevels.so -lm
+make -C historical/original/siddhanta-ganita/native rank-reference rank-v12-reference
+make[1]: Entering directory '/mnt/data/SC-Nth-prime/historical/original/siddhanta-ganita/native'
+g++ -O3 -Wall -Wextra -std=c++17 -shared -fPIC modern/sc32_rank_reference.cpp -o libscrankref.so
+g++ -O3 -Wall -Wextra -std=c++17 -shared -fPIC modern/sc32_v12_reference.cpp -o libscrankv12ref.so
+modern/sc32_v12_reference.cpp: In function 'int sc32_v12_ref_segmented(Lehmer*, U, U*)':
+modern/sc32_v12_reference.cpp:25:2: warning: this 'if' clause does not guard... [-Wmisleading-indentation]
+   25 |  if(!h||!out||!n||n>1000000)return 0;const U B=32768;U seen=0;
+      |  ^~
+modern/sc32_v12_reference.cpp:25:38: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the 'if'
+   25 |  if(!h||!out||!n||n>1000000)return 0;const U B=32768;U seen=0;
+      |                                      ^~~~~
+make[1]: Leaving directory '/mnt/data/SC-Nth-prime/historical/original/siddhanta-ganita/native'
+python -m unittest discover -s tests -v
+test_contracts (test_integration.IntegrationTests.test_contracts) ... ok
+test_invalid (test_integration.IntegrationTests.test_invalid) ... ok
+test_wrong_rank (test_integration.IntegrationTests.test_wrong_rank) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.127s
+
+OK

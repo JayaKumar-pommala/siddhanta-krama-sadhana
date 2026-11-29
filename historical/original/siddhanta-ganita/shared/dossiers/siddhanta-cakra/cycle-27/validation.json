@@ -1,0 +1,18 @@
+{
+  "sc_cycle": 27,
+  "unit_tests_passed": 311,
+  "documentation_checks_passed": 45,
+  "benchmark_occurrences": 3034858,
+  "prime_pass_occurrences": 173577,
+  "within_dataset_distinct_pass_checks": 173577,
+  "observed_errors": 0,
+  "product_arithmetic_comparisons": 60010,
+  "trace_arithmetic_comparisons": 26460,
+  "power_predicate_comparisons": 29998,
+  "previous_python_source_modules_preserved": 72,
+  "prefix_sample_primes": 23188,
+  "prefix_sample_table_directions": 21751,
+  "prefix_sample_t4": 11623,
+  "prefix_sample_products_saved": 23246,
+  "scope": "uint64; exact through configured B\u00b2; candidate above; unchanged predicates; optional x86-64 direct remainder with portable fallback"
+}

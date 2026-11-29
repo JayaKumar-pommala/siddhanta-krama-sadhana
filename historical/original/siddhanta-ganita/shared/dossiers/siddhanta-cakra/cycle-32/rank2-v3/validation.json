@@ -1,0 +1,77 @@
+{
+  "version": "SC-32-R2-V3",
+  "new_test_methods_passed": 3,
+  "rank_regression_methods_passed": 16,
+  "full_regression_status": "attempted twice; execution timeout; no full pass claimed",
+  "documentation_arithmetic_checks_passed": 45,
+  "bounded_count_comparisons": 6504,
+  "bounded_rank_comparisons": 4872,
+  "benchmark_occurrences": 182,
+  "holdout_occurrences": 91,
+  "independent_endpoint_checks": 364,
+  "observed_rank_errors": 0,
+  "previous_src_python_modules_preserved": 84,
+  "max_x": 100000000000,
+  "max_rank": 4118054813,
+  "max_rank_verified_prime": 99999999977,
+  "holdout_ms": {
+    "R2": 567.9907527996875,
+    "V1": 242.96509850119037,
+    "V2_compact": 247.35818889976144,
+    "V3_grouped_late": 188.5282109002219,
+    "V3_combined_late": 186.75508009937403,
+    "Lehmer": 2902.5037954018444
+  },
+  "holdout_stats": {
+    "R2": {
+      "calls": 173,
+      "updates": 322150673,
+      "group_runs": 0,
+      "group_cells": 0,
+      "reused_cells": 0,
+      "snapshot_cells": 0,
+      "local_marks": 5502218,
+      "peak_bytes": 2364244
+    },
+    "V1": {
+      "calls": 175,
+      "updates": 135136925,
+      "group_runs": 0,
+      "group_cells": 0,
+      "reused_cells": 0,
+      "snapshot_cells": 0,
+      "local_marks": 5987540,
+      "peak_bytes": 2773140
+    },
+    "V2_compact": {
+      "calls": 175,
+      "updates": 135136925,
+      "group_runs": 0,
+      "group_cells": 0,
+      "reused_cells": 0,
+      "snapshot_cells": 0,
+      "local_marks": 5987540,
+      "peak_bytes": 1697836
+    },
+    "V3_grouped_late": {
+      "calls": 175,
+      "updates": 135136925,
+      "group_runs": 1041299,
+      "group_cells": 51456207,
+      "reused_cells": 0,
+      "snapshot_cells": 0,
+      "local_marks": 5987540,
+      "peak_bytes": 1697836
+    },
+    "V3_combined_late": {
+      "calls": 175,
+      "updates": 129012535,
+      "group_runs": 1041299,
+      "group_cells": 51456207,
+      "reused_cells": 6124390,
+      "snapshot_cells": 4241633,
+      "local_marks": 5987540,
+      "peak_bytes": 2680012
+    }
+  }
+}

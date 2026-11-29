@@ -1,0 +1,14 @@
+{
+  "sc_cycle": 28,
+  "unit_tests_passed": 316,
+  "documentation_checks_passed": 45,
+  "benchmark_occurrences": 2100801,
+  "prime_pass_occurrences": 97776,
+  "new_exact_order_occurrences": 2297,
+  "observed_full_profile_errors": 0,
+  "power_audit_false_positive_occurrences": 292,
+  "trace_audit_false_positive_occurrences": 3,
+  "previous_python_source_modules_preserved": 104,
+  "historical_gate_promotions": 0,
+  "scope": "uint64; exact through configured B\u00b2 and proved order-bound cases; otherwise candidates; audit-only modes intentionally weaker; no external classifier or certificates in SC determination"
+}

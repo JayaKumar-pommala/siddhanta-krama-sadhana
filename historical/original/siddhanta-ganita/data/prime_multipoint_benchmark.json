@@ -1,0 +1,583 @@
+{
+  "python": "3.13.5",
+  "notes": "Local timings, no external primality oracle in production. Exact wheel for standalone validation, sieve for batch validation. Raw timings retained. Polynomial multiplication uses carry-free Python big integers, explicitly derived implementation.",
+  "batch": {
+    "100000": {
+      "cycle12_cached": {
+        "seconds": 0.046579278000081104,
+        "primes": 9592,
+        "proper_factors": 90407,
+        "errors": 0,
+        "setup_seconds": 4.391599986774963e-05
+      },
+      "cycle13_stream": {
+        "seconds": 0.24319106900020415,
+        "primes": 9592,
+        "proper_factors": 90407,
+        "errors": 0,
+        "setup_seconds": 0
+      },
+      "cycle14_shared": {
+        "seconds": 0.8526843260001442,
+        "primes": 9592,
+        "proper_factors": 90407,
+        "errors": 0,
+        "setup_seconds": 0
+      },
+      "cycle14_adaptive": {
+        "seconds": 0.501481313000113,
+        "primes": 9592,
+        "proper_factors": 90407,
+        "errors": 0,
+        "setup_seconds": 0
+      }
+    },
+    "1000000": {
+      "cycle12_cached": {
+        "seconds": 0.5968300079998698,
+        "primes": 78498,
+        "proper_factors": 921501,
+        "errors": 0,
+        "setup_seconds": 6.37359999018372e-05
+      },
+      "cycle13_stream": {
+        "seconds": 3.1488502580000386,
+        "primes": 78498,
+        "proper_factors": 921501,
+        "errors": 0,
+        "setup_seconds": 0
+      },
+      "cycle14_shared": {
+        "seconds": 16.791040477000024,
+        "primes": 78498,
+        "proper_factors": 921501,
+        "errors": 0,
+        "setup_seconds": 0,
+        "segmented": true
+      },
+      "cycle14_adaptive": {
+        "seconds": 5.717672050999681,
+        "primes": 78498,
+        "proper_factors": 921501,
+        "errors": 0,
+        "setup_seconds": 0,
+        "segmented": true
+      }
+    }
+  },
+  "standalone": [
+    {
+      "n": 999983,
+      "reference_factor": null,
+      "bound": 999,
+      "blocks": 2,
+      "degree": 8,
+      "full_groups": 16,
+      "direct_paired_factors_at_balanced_width": 128,
+      "offsets_plus_centres": 24,
+      "tail_span": 40,
+      "methods": {
+        "cycle09_wheel": {
+          "median_seconds": 2.785200013022404e-05,
+          "seconds": [
+            2.8933999601576943e-05,
+            2.785200013022404e-05,
+            2.6499999876250513e-05
+          ],
+          "factor": null
+        },
+        "cycle13_stream": {
+          "median_seconds": 2.5748999632924097e-05,
+          "seconds": [
+            6.63700002405676e-05,
+            2.5748999632924097e-05,
+            2.3054999928717734e-05
+          ],
+          "factor": null
+        },
+        "cycle14_shared": {
+          "median_seconds": 0.0001000309998744342,
+          "seconds": [
+            0.00014479800029221224,
+            0.0001000309998744342,
+            9.116699993683142e-05
+          ],
+          "factor": null
+        },
+        "cycle14_adaptive": {
+          "median_seconds": 3.564299959180062e-05,
+          "seconds": [
+            4.492800007938058e-05,
+            3.564299959180062e-05,
+            3.239900024709641e-05
+          ],
+          "factor": null
+        }
+      }
+    },
+    {
+      "n": 9999999967,
+      "reference_factor": null,
+      "bound": 99999,
+      "blocks": 28,
+      "degree": 112,
+      "full_groups": 119,
+      "direct_paired_factors_at_balanced_width": 13328,
+      "offsets_plus_centres": 231,
+      "tail_span": 40,
+      "methods": {
+        "cycle09_wheel": {
+          "median_seconds": 0.002778304000003118,
+          "seconds": [
+            0.0027109430002383306,
+            0.0028001759997096087,
+            0.002778304000003118
+          ],
+          "factor": null
+        },
+        "cycle13_stream": {
+          "median_seconds": 0.0020765180001944827,
+          "seconds": [
+            0.0020765180001944827,
+            0.002152260999991995,
+            0.0020549539999592525
+          ],
+          "factor": null
+        },
+        "cycle14_shared": {
+          "median_seconds": 0.00297740399992108,
+          "seconds": [
+            0.00310551700022188,
+            0.002772576000097615,
+            0.00297740399992108
+          ],
+          "factor": null
+        },
+        "cycle14_adaptive": {
+          "median_seconds": 0.0021391820000644657,
+          "seconds": [
+            0.0021826270003657555,
+            0.002106711999658728,
+            0.0021391820000644657
+          ],
+          "factor": null
+        }
+      }
+    },
+    {
+      "n": 999999999989,
+      "reference_factor": null,
+      "bound": 999999,
+      "blocks": 91,
+      "degree": 364,
+      "full_groups": 366,
+      "direct_paired_factors_at_balanced_width": 133224,
+      "offsets_plus_centres": 730,
+      "tail_span": 820,
+      "methods": {
+        "cycle09_wheel": {
+          "median_seconds": 0.02709752800001297,
+          "seconds": [
+            0.027275746999748662,
+            0.02709752800001297,
+            0.026886239999839745
+          ],
+          "factor": null
+        },
+        "cycle13_stream": {
+          "median_seconds": 0.021353237999846897,
+          "seconds": [
+            0.021353237999846897,
+            0.021163611999782006,
+            0.021803366000312963
+          ],
+          "factor": null
+        },
+        "cycle14_shared": {
+          "median_seconds": 0.012505983999744785,
+          "seconds": [
+            0.012674928000251384,
+            0.011874031999923318,
+            0.012505983999744785
+          ],
+          "factor": null
+        },
+        "cycle14_adaptive": {
+          "median_seconds": 0.011928293999972084,
+          "seconds": [
+            0.011928293999972084,
+            0.011835073999918677,
+            0.01216066300003149
+          ],
+          "factor": null
+        }
+      }
+    },
+    {
+      "n": 99999999999973,
+      "reference_factor": null,
+      "bound": 9999999,
+      "blocks": 288,
+      "degree": 1152,
+      "full_groups": 1157,
+      "direct_paired_factors_at_balanced_width": 1332864,
+      "offsets_plus_centres": 2309,
+      "tail_span": 3520,
+      "methods": {
+        "cycle09_wheel": {
+          "median_seconds": 0.27374059700014186,
+          "seconds": [
+            0.2705314840000028,
+            0.27374059700014186,
+            0.2741929280000477
+          ],
+          "factor": null
+        },
+        "cycle13_stream": {
+          "median_seconds": 0.21769692599991686,
+          "seconds": [
+            0.21610926499988636,
+            0.21853640100016491,
+            0.21769692599991686
+          ],
+          "factor": null
+        },
+        "cycle14_shared": {
+          "median_seconds": 0.06505208699991272,
+          "seconds": [
+            0.06510618799984513,
+            0.0631288399999903,
+            0.06505208699991272
+          ],
+          "factor": null
+        },
+        "cycle14_adaptive": {
+          "median_seconds": 0.06202580899980603,
+          "seconds": [
+            0.06202580899980603,
+            0.06183629299994209,
+            0.10436849500001699
+          ],
+          "factor": null
+        }
+      }
+    },
+    {
+      "n": 1000036000099,
+      "reference_factor": 1000003,
+      "bound": 1000017,
+      "blocks": 91,
+      "degree": 364,
+      "full_groups": 366,
+      "direct_paired_factors_at_balanced_width": 133224,
+      "offsets_plus_centres": 730,
+      "tail_span": 838,
+      "methods": {
+        "cycle09_wheel": {
+          "median_seconds": 0.026968925000346644,
+          "seconds": [
+            0.0268819039997652,
+            0.026968925000346644,
+            0.028332436999789934
+          ],
+          "factor": 1000003
+        },
+        "cycle13_stream": {
+          "median_seconds": 0.02140053999983138,
+          "seconds": [
+            0.020595978000073956,
+            0.02140053999983138,
+            0.021400859000095807
+          ],
+          "factor": 1000003
+        },
+        "cycle14_shared": {
+          "median_seconds": 0.01217479499973706,
+          "seconds": [
+            0.012369337000109226,
+            0.01186245400003827,
+            0.01217479499973706
+          ],
+          "factor": 1000003
+        },
+        "cycle14_adaptive": {
+          "median_seconds": 3.6514999919745605e-05,
+          "seconds": [
+            4.3154999730177224e-05,
+            3.457200000411831e-05,
+            3.6514999919745605e-05
+          ],
+          "factor": 1000003
+        }
+      }
+    },
+    {
+      "n": 100000000000033,
+      "reference_factor": 7,
+      "bound": 10000000,
+      "blocks": 288,
+      "degree": 1152,
+      "full_groups": 1157,
+      "direct_paired_factors_at_balanced_width": 1332864,
+      "offsets_plus_centres": 2309,
+      "tail_span": 3521,
+      "methods": {
+        "cycle09_wheel": {
+          "median_seconds": 5.5990003602346405e-06,
+          "seconds": [
+            2.4440000743197743e-06,
+            6.449000011343742e-06,
+            5.5990003602346405e-06
+          ],
+          "factor": 7
+        },
+        "cycle13_stream": {
+          "median_seconds": 3.309999965495081e-05,
+          "seconds": [
+            3.250899999329704e-05,
+            3.309999965495081e-05,
+            3.4481999591662316e-05
+          ],
+          "factor": 7
+        },
+        "cycle14_shared": {
+          "median_seconds": 0.06149979700012409,
+          "seconds": [
+            0.061856764999902225,
+            0.061303231000238156,
+            0.06149979700012409
+          ],
+          "factor": 4151
+        },
+        "cycle14_adaptive": {
+          "median_seconds": 6.133199985924875e-05,
+          "seconds": [
+            6.245399981708033e-05,
+            6.133199985924875e-05,
+            6.127300002845004e-05
+          ],
+          "factor": 7
+        }
+      }
+    },
+    {
+      "n": 1000006000009,
+      "reference_factor": 1000003,
+      "bound": 1000003,
+      "blocks": 91,
+      "degree": 364,
+      "full_groups": 366,
+      "direct_paired_factors_at_balanced_width": 133224,
+      "offsets_plus_centres": 730,
+      "tail_span": 824,
+      "methods": {
+        "cycle09_wheel": {
+          "median_seconds": 0.02730907599971033,
+          "seconds": [
+            0.026917357000002085,
+            0.02730907599971033,
+            0.028813923000143404
+          ],
+          "factor": 1000003
+        },
+        "cycle13_stream": {
+          "median_seconds": 2.5569000172254164e-05,
+          "seconds": [
+            2.5569000172254164e-05,
+            1.2248000075487653e-05,
+            2.6229000013699988e-05
+          ],
+          "factor": 1000003
+        },
+        "cycle14_shared": {
+          "median_seconds": 1.425199980076286e-05,
+          "seconds": [
+            1.425199980076286e-05,
+            1.1937999715883052e-05,
+            2.383600030952948e-05
+          ],
+          "factor": 1000003
+        },
+        "cycle14_adaptive": {
+          "median_seconds": 1.9268999949417775e-05,
+          "seconds": [
+            2.4045999907684745e-05,
+            1.3018999652558705e-05,
+            1.9268999949417775e-05
+          ],
+          "factor": 1000003
+        }
+      }
+    },
+    {
+      "n": 100001880003211,
+      "reference_factor": 10000019,
+      "bound": 10000093,
+      "blocks": 288,
+      "degree": 1152,
+      "full_groups": 1157,
+      "direct_paired_factors_at_balanced_width": 1332864,
+      "offsets_plus_centres": 2309,
+      "tail_span": 3614,
+      "methods": {
+        "cycle09_wheel": {
+          "median_seconds": 0.27985982099971807,
+          "seconds": [
+            0.2744875509997655,
+            0.27985982099971807,
+            0.2806852850003452
+          ],
+          "factor": 10000019
+        },
+        "cycle13_stream": {
+          "median_seconds": 0.22504031400012536,
+          "seconds": [
+            0.22504031400012536,
+            0.22150731399960932,
+            0.24042331000009654
+          ],
+          "factor": 10000019
+        },
+        "cycle14_shared": {
+          "median_seconds": 0.06417630799978724,
+          "seconds": [
+            0.06827006299999994,
+            0.06417630799978724,
+            0.06406673299989052
+          ],
+          "factor": 10000019
+        },
+        "cycle14_adaptive": {
+          "median_seconds": 4.92439999106864e-05,
+          "seconds": [
+            4.969499968865421e-05,
+            4.7431999973923666e-05,
+            4.92439999106864e-05
+          ],
+          "factor": 10000019
+        }
+      }
+    },
+    {
+      "n": 9999999999999937,
+      "reference_factor": null,
+      "bound": 99999999,
+      "blocks": 912,
+      "degree": 3648,
+      "full_groups": 3654,
+      "direct_paired_factors_at_balanced_width": 13329792,
+      "offsets_plus_centres": 7302,
+      "tail_span": 26560,
+      "methods": {
+        "cycle09_wheel": {
+          "median_seconds": 2.7910883039999135,
+          "seconds": [
+            2.75048753100009,
+            2.7910883039999135,
+            2.820999502000177
+          ],
+          "factor": null
+        },
+        "cycle13_stream": {
+          "median_seconds": 2.3380869950001397,
+          "seconds": [
+            2.3380869950001397,
+            2.3266560619999836,
+            2.3431709690003117
+          ],
+          "factor": null
+        },
+        "cycle14_shared": {
+          "median_seconds": 0.2979607910001505,
+          "seconds": [
+            0.3534068619997015,
+            0.2979607910001505,
+            0.2967106769997372
+          ],
+          "factor": null
+        },
+        "cycle14_adaptive": {
+          "median_seconds": 0.2972138340001038,
+          "seconds": [
+            0.2936302589996558,
+            0.30694585099990945,
+            0.2972138340001038
+          ],
+          "factor": null
+        }
+      }
+    }
+  ],
+  "segments": {
+    "1000000": {
+      "cycle14_shared": [
+        {
+          "lo": 2,
+          "hi": 250000,
+          "seconds": 2.8552705130000504,
+          "primes": 22044,
+          "proper_factors": 227955,
+          "errors": 0
+        },
+        {
+          "lo": 250001,
+          "hi": 500000,
+          "seconds": 3.601375642000221,
+          "primes": 19494,
+          "proper_factors": 230506,
+          "errors": 0
+        },
+        {
+          "lo": 500001,
+          "hi": 750000,
+          "seconds": 4.51671704599994,
+          "primes": 18700,
+          "proper_factors": 231300,
+          "errors": 0
+        },
+        {
+          "lo": 750001,
+          "hi": 1000000,
+          "seconds": 5.817677275999813,
+          "primes": 18260,
+          "proper_factors": 231740,
+          "errors": 0
+        }
+      ],
+      "cycle14_adaptive": [
+        {
+          "lo": 2,
+          "hi": 250000,
+          "seconds": 1.2472560329997577,
+          "primes": 22044,
+          "proper_factors": 227955,
+          "errors": 0
+        },
+        {
+          "lo": 250001,
+          "hi": 500000,
+          "seconds": 1.4784237779999785,
+          "primes": 19494,
+          "proper_factors": 230506,
+          "errors": 0
+        },
+        {
+          "lo": 500001,
+          "hi": 750000,
+          "seconds": 1.4809272380002767,
+          "primes": 18700,
+          "proper_factors": 231300,
+          "errors": 0
+        },
+        {
+          "lo": 750001,
+          "hi": 1000000,
+          "seconds": 1.5110650019996683,
+          "primes": 18260,
+          "proper_factors": 231740,
+          "errors": 0
+        }
+      ]
+    }
+  }
+}

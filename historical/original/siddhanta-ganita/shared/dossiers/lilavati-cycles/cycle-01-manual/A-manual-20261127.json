@@ -1,0 +1,82 @@
+{
+  "batch_id": "MANUAL-20261127-A",
+  "worker": "A",
+  "mode": "proposal_only",
+  "baseline_sha256": "6930b0237aeb1523887b0ffdd9beb89dda1796c0166cfa4556758042ff91b0a8",
+  "evidence_file": "A-manual-20261127.md",
+  "candidate_gate_reviews": [
+    {
+      "locus_id": "LIL-037",
+      "gate_names": [
+        "formula_and_conditions",
+        "original_examples",
+        "proof_or_reasoning"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-manual-20261127.md",
+      "note": "Reconcile with current master; not an automatic promotion. Individual applicability must be checked."
+    },
+    {
+      "locus_id": "LIL-038",
+      "gate_names": [
+        "formula_and_conditions",
+        "original_examples",
+        "proof_or_reasoning"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-manual-20261127.md",
+      "note": "Reconcile with current master; not an automatic promotion. Individual applicability must be checked."
+    },
+    {
+      "locus_id": "LIL-039",
+      "gate_names": [
+        "formula_and_conditions",
+        "original_examples",
+        "proof_or_reasoning"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-manual-20261127.md",
+      "note": "Reconcile with current master; not an automatic promotion. Individual applicability must be checked."
+    },
+    {
+      "locus_id": "LIL-040",
+      "gate_names": [
+        "formula_and_conditions",
+        "original_examples",
+        "proof_or_reasoning"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-manual-20261127.md",
+      "note": "Reconcile with current master; not an automatic promotion. Individual applicability must be checked."
+    },
+    {
+      "locus_id": "LIL-041",
+      "gate_names": [
+        "formula_and_conditions",
+        "original_examples",
+        "proof_or_reasoning"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-manual-20261127.md",
+      "note": "Reconcile with current master; not an automatic promotion. Individual applicability must be checked."
+    },
+    {
+      "locus_id": "LIL-042",
+      "gate_names": [
+        "formula_and_conditions",
+        "original_examples",
+        "proof_or_reasoning"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-manual-20261127.md",
+      "note": "Reconcile with current master; not an automatic promotion. Individual applicability must be checked."
+    }
+  ],
+  "validation": {
+    "baseline_tests_passed": 70,
+    "rational_shadow_pair_cases_passed": 1225,
+    "original_problem_results_rechecked": 9
+  },
+  "new_inventory_entries": [],
+  "merge_blocker": "Current integrated release and worker files not visible; no automatic ledger update."
+}

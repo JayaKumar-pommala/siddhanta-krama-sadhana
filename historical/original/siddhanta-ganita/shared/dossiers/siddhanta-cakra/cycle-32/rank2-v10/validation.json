@@ -1,0 +1,100 @@
+{
+  "version": "SC-32-R2-V10",
+  "benchmark_rank_occurrences": 91,
+  "independent_benchmark_endpoint_checks": 182,
+  "observed_rank_errors": 0,
+  "single_chart_queries": 91,
+  "new_tests_passed": 3,
+  "rank_family_tests_passed": 41,
+  "documentation_checks_passed": 45,
+  "independent_bounded_count_comparisons": 3552,
+  "larger_count_comparisons": 144,
+  "max_count_comparisons": 48,
+  "bounded_and_large_rank_comparisons": 64,
+  "previous_python_source_modules_preserved": 92,
+  "full_integrated_suite": "not rerun",
+  "numerical_limit": 100000000000,
+  "physical_wheel_max": 9699690,
+  "warm_ms": {
+    "V9": 44.27440960171225,
+    "V10_auto": 43.65460579901992,
+    "V10_paired": 47.24598270004208,
+    "V10_shared_direct": 47.405460299887636,
+    "V10_combined_direct": 49.11047170044185,
+    "Lehmer": 3530.5053173999113
+  },
+  "cold_ms": {
+    "V9_cold": 54.13343800137227,
+    "V10_cold": 50.24677299843461
+  },
+  "stats": {
+    "V9": {
+      "calls": 91,
+      "updates": 31175558,
+      "one_chart": 91,
+      "shared_terms": 0,
+      "paired_rows": 0,
+      "paired_cells": 0,
+      "paired_sources": 0,
+      "local_marks": 332114
+    },
+    "V10_auto": {
+      "calls": 91,
+      "updates": 30254254,
+      "one_chart": 91,
+      "shared_terms": 34444,
+      "paired_rows": 518,
+      "paired_cells": 921045,
+      "paired_sources": 2019504,
+      "local_marks": 332114
+    },
+    "V10_paired": {
+      "calls": 91,
+      "updates": 23856636,
+      "one_chart": 91,
+      "shared_terms": 0,
+      "paired_rows": 962,
+      "paired_cells": 7318441,
+      "paired_sources": 15987142,
+      "local_marks": 332114
+    },
+    "V10_shared_direct": {
+      "calls": 91,
+      "updates": 31175558,
+      "one_chart": 91,
+      "shared_terms": 159745,
+      "paired_rows": 0,
+      "paired_cells": 0,
+      "paired_sources": 0,
+      "local_marks": 332114
+    },
+    "V10_combined_direct": {
+      "calls": 91,
+      "updates": 23856636,
+      "one_chart": 91,
+      "shared_terms": 159745,
+      "paired_rows": 962,
+      "paired_cells": 7318441,
+      "paired_sources": 15987142,
+      "local_marks": 332114
+    },
+    "Lehmer": {
+      "calls": 0,
+      "updates": 0,
+      "one_chart": 0,
+      "shared_terms": 0,
+      "paired_rows": 0,
+      "paired_cells": 0,
+      "paired_sources": 0,
+      "local_marks": 0
+    }
+  },
+  "peak_query_bytes": {
+    "V9": 1718652,
+    "V10_auto": 1718652,
+    "V10_paired": 1718652,
+    "V10_shared_direct": 1718652,
+    "V10_combined_direct": 1718652,
+    "Lehmer": 0
+  }
+}

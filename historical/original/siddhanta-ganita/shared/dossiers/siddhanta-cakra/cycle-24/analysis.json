@@ -1,0 +1,9 @@
+{
+  "primes": 22940,
+  "eligible_table_directions": 21516,
+  "power_triple": 5721,
+  "trace_triple": 10802,
+  "trace_fifth": 1058,
+  "trace_seventh": 713,
+  "seventh_ladder_products_saved_before_terminal": 3954
+}

@@ -1,0 +1,122 @@
+{
+  "cases": 18,
+  "order_sets": 756,
+  "eligible_curve_sets": 269,
+  "class_parameters": 29,
+  "signed_classes": 41,
+  "basis": 20,
+  "results": {
+    "sc14": {
+      "seconds": [
+        0.03657642500002112,
+        0.03741882599933888,
+        0.034285685998838744,
+        0.03350561200022639,
+        0.037054321999676176,
+        0.03655006799999683,
+        0.03664919400034705
+      ],
+      "metrics": {
+        "cm_root_requests": 702,
+        "cm_kernel_calls": 486,
+        "descent_original": 1608,
+        "descent_actual": 804,
+        "root_reuses": 216
+      },
+      "median": 0.03657642500002112
+    },
+    "sc15full": {
+      "seconds": [
+        0.0330906019989925,
+        0.036847876999672735,
+        0.030549061999408877,
+        0.03600968799946713,
+        0.031439198999578366,
+        0.0345630390002043,
+        0.0316504200000054
+      ],
+      "metrics": {
+        "cm_root_requests": 702,
+        "character_requests": 571,
+        "character_basis_calls": 360,
+        "character_root_exclusions": 244,
+        "cm_kernel_calls": 214,
+        "descent_original": 1608,
+        "descent_actual": 804,
+        "descent_unique": 774,
+        "root_reuses": 278,
+        "basis_compositions": 113,
+        "basis_terms": 254,
+        "basis_max_terms": 3,
+        "class_root_requests": 147,
+        "class_root_compositions": 85,
+        "class_root_successes": 147
+      },
+      "median": 0.0330906019989925
+    },
+    "sc16family": {
+      "seconds": [
+        0.03389429600065341,
+        0.03300554500128783,
+        0.02877206499942986,
+        0.03498828099873208,
+        0.028622643998460262,
+        0.0331083809996926,
+        0.030522259999997914
+      ],
+      "metrics": {
+        "cm_root_requests": 486,
+        "character_requests": 571,
+        "character_basis_calls": 360,
+        "character_root_exclusions": 244,
+        "cm_kernel_calls": 214,
+        "descent_original": 1144,
+        "descent_actual": 572,
+        "descent_unique": 572,
+        "family_builds": 108,
+        "family_propagations": 270,
+        "family_orders": 190,
+        "basis_compositions": 113,
+        "basis_terms": 254,
+        "basis_max_terms": 3,
+        "class_root_requests": 147,
+        "class_root_compositions": 85,
+        "class_root_successes": 147,
+        "root_reuses": 62
+      },
+      "median": 0.03300554500128783
+    },
+    "sc16class": {
+      "seconds": [
+        0.07226560299932316,
+        0.029655755000931094,
+        0.031242712999301148,
+        0.032202596001297934,
+        0.03623202100061462,
+        0.040470660000210046,
+        0.04272136699910334
+      ],
+      "metrics": {
+        "cm_root_requests": 486,
+        "character_requests": 571,
+        "character_basis_calls": 360,
+        "character_root_exclusions": 244,
+        "cm_kernel_calls": 242,
+        "descent_original": 1144,
+        "descent_actual": 572,
+        "descent_unique": 572,
+        "family_builds": 108,
+        "family_propagations": 270,
+        "family_orders": 190,
+        "class_root_requests": 147,
+        "basis_compositions": 85,
+        "basis_terms": 170,
+        "basis_max_terms": 2,
+        "class_root_compositions": 85,
+        "class_root_successes": 147,
+        "root_reuses": 62
+      },
+      "median": 0.03623202100061462
+    }
+  }
+}

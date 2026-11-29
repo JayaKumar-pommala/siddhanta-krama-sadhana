@@ -1,0 +1,38 @@
+{
+  "candidate": {
+    "setup_median_seconds": 0.00017177899997022905,
+    "tree_payload_bytes": 13070,
+    "padded_leaves": 1024,
+    "times": [
+      10.252156337999963
+    ],
+    "primes": 664579,
+    "proper_factors": 9335420,
+    "errors": 0,
+    "median_seconds": 10.252156337999963
+  },
+  "blocks": {
+    "setup_median_seconds": 6.136199999673408e-05,
+    "tree_payload_bytes": 8733,
+    "padded_leaves": 128,
+    "times": [
+      9.684323464000045
+    ],
+    "primes": 664579,
+    "proper_factors": 9335420,
+    "errors": 0,
+    "median_seconds": 9.684323464000045
+  },
+  "wheel": {
+    "setup_median_seconds": 0.0006771700000172132,
+    "tree_payload_bytes": 13070,
+    "padded_leaves": 1024,
+    "times": [
+      9.682030459000089
+    ],
+    "primes": 664579,
+    "proper_factors": 9335420,
+    "errors": 0,
+    "median_seconds": 9.682030459000089
+  }
+}

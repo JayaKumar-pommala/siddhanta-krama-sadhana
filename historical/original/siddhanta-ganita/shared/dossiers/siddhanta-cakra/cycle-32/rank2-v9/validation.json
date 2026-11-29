@@ -1,0 +1,41 @@
+{
+  "version": "SC-32-R2-V9",
+  "new_tests_passed": 4,
+  "rank_family_tests_passed": 38,
+  "documentation_checks_passed": 45,
+  "benchmark_rank_occurrences": 273,
+  "independent_benchmark_endpoint_checks": 546,
+  "observed_rank_errors": 0,
+  "virtual_wheel_rank_comparisons": 888,
+  "bounded_count_comparisons": 3360,
+  "bounded_rank_comparisons": 836,
+  "large_rank_endpoint_checks": 30,
+  "maximum_count_comparisons": 7,
+  "previous_python_source_modules_preserved": 90,
+  "full_integrated_suite": "not rerun",
+  "physical_wheel_max": 9699690,
+  "numerical_limit": 100000000000,
+  "confirmation": {
+    "V8": {
+      "ms": 55.23485880166845,
+      "updates": 38656852,
+      "single_chart": 90
+    },
+    "V9_window_auto": {
+      "ms": 52.74705700321647,
+      "updates": 36647892,
+      "single_chart": 90
+    },
+    "V9_guarded": {
+      "ms": 54.44473879888392,
+      "updates": 37087324,
+      "single_chart": 90
+    },
+    "Lehmer": {
+      "ms": 4350.013036001656,
+      "updates": 0,
+      "single_chart": 0
+    }
+  },
+  "scope": "Exact rank; independent reference validation; no rank table; no new modern algorithms; physical wheel retained."
+}

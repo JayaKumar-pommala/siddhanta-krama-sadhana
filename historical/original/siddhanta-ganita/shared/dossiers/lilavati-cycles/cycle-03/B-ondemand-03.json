@@ -1,0 +1,208 @@
+{
+  "batch_id": "ONDEMAND-03-B",
+  "worker": "B",
+  "mode": "proposal_only",
+  "visible_baseline_ledger_sha256": "6930b0237aeb1523887b0ffdd9beb89dda1796c0166cfa4556758042ff91b0a8",
+  "candidate_gate_reviews": [
+    {
+      "locus_id": "LIL-248",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm",
+        "documented_implementation",
+        "tests_and_independent_validation",
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-03.md#lil-248",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_248",
+      "note": "Candidate evidence; report headings begin with exact locus ID. Reconcile against current ledger; no automatic promotion or downgrade."
+    },
+    {
+      "locus_id": "LIL-249",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-03.md#lil-249",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_249",
+      "note": "Candidate evidence; report headings begin with exact locus ID. Reconcile against current ledger; no automatic promotion or downgrade."
+    },
+    {
+      "locus_id": "LIL-250",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm",
+        "documented_implementation",
+        "tests_and_independent_validation",
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-03.md#lil-250",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_250",
+      "note": "Candidate evidence; report headings begin with exact locus ID. Reconcile against current ledger; no automatic promotion or downgrade."
+    },
+    {
+      "locus_id": "LIL-251",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-03.md#lil-251",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_251",
+      "note": "Candidate evidence; report headings begin with exact locus ID. Reconcile against current ledger; no automatic promotion or downgrade."
+    },
+    {
+      "locus_id": "LIL-252",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm",
+        "documented_implementation",
+        "tests_and_independent_validation",
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-03.md#lil-252",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_252",
+      "note": "Candidate evidence; report headings begin with exact locus ID. Reconcile against current ledger; no automatic promotion or downgrade."
+    },
+    {
+      "locus_id": "LIL-253",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-03.md#lil-253",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_253",
+      "note": "Candidate evidence; report headings begin with exact locus ID. Reconcile against current ledger; no automatic promotion or downgrade."
+    },
+    {
+      "locus_id": "LIL-254",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm",
+        "documented_implementation",
+        "tests_and_independent_validation",
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-03.md#lil-254",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_254",
+      "note": "Candidate evidence; report headings begin with exact locus ID. Reconcile against current ledger; no automatic promotion or downgrade."
+    },
+    {
+      "locus_id": "LIL-255",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-03.md#lil-255",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_255",
+      "note": "Candidate evidence; report headings begin with exact locus ID. Reconcile against current ledger; no automatic promotion or downgrade."
+    },
+    {
+      "locus_id": "LIL-256",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm",
+        "documented_implementation",
+        "tests_and_independent_validation",
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-03.md#lil-256",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_256",
+      "note": "Candidate evidence; report headings begin with exact locus ID. Reconcile against current ledger; no automatic promotion or downgrade."
+    },
+    {
+      "locus_id": "LIL-257",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm",
+        "documented_implementation",
+        "tests_and_independent_validation",
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-03.md#lil-257",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_257",
+      "note": "Candidate evidence; report headings begin with exact locus ID. Reconcile against current ledger; no automatic promotion or downgrade."
+    }
+  ],
+  "validation": {
+    "accessible_baseline_plus_patch_tests": 76,
+    "square_method_cases": null,
+    "kuttaka_input_triples": 24400,
+    "kuttaka_variant_comparisons": 134400
+  },
+  "new_inventory_entries": [],
+  "note": "Check original example child IDs in current ledger before adding; no duplicate records or cumulative completion claims."
+}

@@ -1,0 +1,277 @@
+{
+  "batch_id": "ONDEMAND-04-S",
+  "worker": "Source",
+  "mode": "proposal_only",
+  "visible_baseline_ledger_sha256": "6930b0237aeb1523887b0ffdd9beb89dda1796c0166cfa4556758042ff91b0a8",
+  "candidate_gate_reviews": [
+    {
+      "locus_id": "LIL-065",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 55",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-066",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 56",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-067",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 57",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-071",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 57",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-073",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 58",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-074",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 58",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-076",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 59",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-077",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 59",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-078",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 59",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-258",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 108",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-259",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 108–109",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-261",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 109–110",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-262",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 110",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-263",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 110–111",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-264",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 111",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-265",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 111",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-266",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 112",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-267",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 112",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-268",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 112",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-269",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 113",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-270",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 113",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-271",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 113",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    },
+    {
+      "locus_id": "LIL-272",
+      "gate_names": [
+        "early_commentary"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-04.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p. 113–114",
+      "note": "Visually inspected printed edition, not manuscript; verify exact reading before promotion."
+    }
+  ],
+  "variant_candidates": [
+    {
+      "locus_id": "LIL-267",
+      "locator": "printed p.112",
+      "candidate": "60450",
+      "root_prose": "60480",
+      "status": "requires second visual reading"
+    },
+    {
+      "locus_id": "LIL-270",
+      "locator": "printed p.113",
+      "candidate": "435",
+      "root_prose": "495",
+      "status": "requires second visual reading"
+    }
+  ]
+}

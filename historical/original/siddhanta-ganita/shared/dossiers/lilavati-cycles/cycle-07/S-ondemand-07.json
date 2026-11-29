@@ -1,0 +1,190 @@
+{
+  "batch_id": "ONDEMAND-07-S",
+  "worker": "S",
+  "mode": "proposal_only",
+  "visible_baseline_ledger_sha256": "6930b0237aeb1523887b0ffdd9beb89dda1796c0166cfa4556758042ff91b0a8",
+  "candidate_gate_reviews": [
+    {
+      "locus_id": "LIL-112",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-07.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.70–74",
+      "note": "Printed commentary visually inspected; not a full locus-level collation or direct handwritten reading."
+    },
+    {
+      "locus_id": "LIL-115",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-07.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.70–74",
+      "note": "Printed commentary visually inspected; not a full locus-level collation or direct handwritten reading."
+    },
+    {
+      "locus_id": "LIL-117",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-07.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.70–74",
+      "note": "Printed commentary visually inspected; not a full locus-level collation or direct handwritten reading."
+    },
+    {
+      "locus_id": "LIL-119",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-07.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.70–74",
+      "note": "Printed commentary visually inspected; not a full locus-level collation or direct handwritten reading."
+    },
+    {
+      "locus_id": "LIL-121",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-07.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.70–74",
+      "note": "Printed commentary visually inspected; not a full locus-level collation or direct handwritten reading."
+    },
+    {
+      "locus_id": "LIL-124",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-07.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.70–74",
+      "note": "Printed commentary visually inspected; not a full locus-level collation or direct handwritten reading."
+    },
+    {
+      "locus_id": "LIL-126",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-07.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.70–74",
+      "note": "Printed commentary visually inspected; not a full locus-level collation or direct handwritten reading."
+    },
+    {
+      "locus_id": "LIL-201",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-07.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.94–98",
+      "note": "Printed commentary visually inspected; not a full locus-level collation or direct handwritten reading."
+    },
+    {
+      "locus_id": "LIL-203",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-07.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.94–98",
+      "note": "Printed commentary visually inspected; not a full locus-level collation or direct handwritten reading."
+    },
+    {
+      "locus_id": "LIL-204",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-07.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.94–98",
+      "note": "Printed commentary visually inspected; not a full locus-level collation or direct handwritten reading."
+    },
+    {
+      "locus_id": "LIL-208",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-07.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.94–98",
+      "note": "Printed commentary visually inspected; not a full locus-level collation or direct handwritten reading."
+    },
+    {
+      "locus_id": "LIL-210",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-07.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.94–98",
+      "note": "Printed commentary visually inspected; not a full locus-level collation or direct handwritten reading."
+    },
+    {
+      "locus_id": "LIL-212",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-07.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.94–98",
+      "note": "Printed commentary visually inspected; not a full locus-level collation or direct handwritten reading."
+    },
+    {
+      "locus_id": "LIL-214",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-07.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.94–98",
+      "note": "Printed commentary visually inspected; not a full locus-level collation or direct handwritten reading."
+    }
+  ],
+  "inventory_proposals": [
+    {
+      "id": "C07-LIL-211-precision",
+      "type": "numerical_comparison",
+      "status": "PARTIAL",
+      "note": "Preserve rounded-length and normalized profiles separately; 226 is transmitted, not declared erroneous."
+    },
+    {
+      "id": "C07-LIL-MS-1063",
+      "type": "manuscript_candidate",
+      "status": "PENDING",
+      "note": "Catalogue only, No.1063, ff.37–48. No image acquired."
+    }
+  ]
+}

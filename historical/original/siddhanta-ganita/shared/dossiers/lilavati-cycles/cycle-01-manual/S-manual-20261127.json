@@ -1,0 +1,12 @@
+{
+  "batch_id": "MANUAL-20261127-S",
+  "mode": "proposal_only",
+  "evidence_file": "S-manual-20261127.md",
+  "gate_updates": [],
+  "acquisition_leads": [
+    "GOML catalogue 13386/13484",
+    "Berlin Weber 831(b)"
+  ],
+  "status": "BLOCKED",
+  "reason": "No direct target manuscript images obtained; composition date of कर्मप्रदीपिका uncertain."
+}

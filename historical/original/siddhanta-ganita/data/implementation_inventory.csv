@@ -1,0 +1,1157 @@
+module,callable,signature,source_path,start_line,end_line,research_path,docstring,related_test_files,status
+__main__,main,main(),src/__main__.py,15,51,README.md,"Parse a single operation, select a textual profile, print value/units.",test_advanced_math.py;test_cycle04.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_native.py,present in integrated software snapshot; historical gates separate
+algebra,rule_of_three,"rule_of_three(pramana, phala, iccha)",src/algebra.py,12,14,research/ALGEBRA.md,AB 2.26: इच्छाफल = फल × इच्छा / प्रमाण; nonzero प्रमाण required.,test_general_math.py,present in integrated software snapshot; historical gates separate
+algebra,sum_difference,"sum_difference(total, difference)",src/algebra.py,17,23,research/ALGEBRA.md,"BSS 18.36 first clause: half the sum augmented/diminished by difference.
+
+Return ordered pair (x,y) satisfying x+y=total and x-y=difference.",test_general_math.py,present in integrated software snapshot; historical gates separate
+algebra,product_difference,"product_difference(product, difference)",src/algebra.py,26,38,research/ALGEBRA.md,"AB 2.24: root of four times product plus squared difference, then halves.
+
+Exact rational magnitude solution when product and difference are
+nonnegative and the radicand has a rational square root. Raises if
+an irrational root would be necessary; does not round secretly.",test_general_math.py,present in integrated software snapshot; historical gates separate
+algebra,linear_equal,"linear_equal(a, b, c, d)",src/algebra.py,41,49,research/ALGEBRA.md,"BSS 18.43 first clause: reverse constant difference / unknown difference.
+
+Solve a*x+b=c*x+d for a != c. Equal coefficients are classified as
+indeterminate or inconsistent by explicit exceptions, not divided by 0.",test_general_math.py,present in integrated software snapshot; historical gates separate
+arithmetic,place_value,place_value(digits),src/arithmetic.py,19,34,research/ARITHMETIC.md,"AB 2.2: fold a nonempty sequence of decimal digits, most significant first.
+
+Each new place multiplies the preceding value by ten. E.g. [3,0,7] -> 307.
+Reject noninteger digits, including bool, and values outside 0..9.",test_cycle03.py;test_cycle05.py;test_cycle07.py;test_general_math.py;test_lilavati_opening.py;test_native.py,present in integrated software snapshot; historical gates separate
+arithmetic,square,square(n),src/arithmetic.py,37,39,research/ARITHMETIC.md,"AB 2.3: सदृशद्वयस्य संवर्गः, product of two equal quantities.",test_cycle03.py;test_cycle05.py;test_cycle07.py;test_general_math.py;test_lilavati_opening.py;test_native.py,present in integrated software snapshot; historical gates separate
+arithmetic,cube,cube(n),src/arithmetic.py,42,44,research/ARITHMETIC.md,"AB 2.3: सदृशत्रयसंवर्गः, product of three equal quantities.",test_cycle03.py;test_cycle05.py;test_cycle07.py;test_general_math.py;test_lilavati_opening.py;test_native.py,present in integrated software snapshot; historical gates separate
+arithmetic,fraction_add,"fraction_add(left, right, subtract=False)",src/arithmetic.py,54,62,research/ARITHMETIC.md,"BSS 12.2: cross-multiply, then add or subtract numerators.
+
+Returns (ad ± bc, bd) for a/b and c/d, without cancelling factors.
+Example: (1,3) + (1,4) -> (7,12). Negative numerators extend the
+representation using the separate signed-number rules.",test_cycle03.py;test_cycle05.py;test_cycle07.py;test_general_math.py;test_lilavati_opening.py;test_native.py,present in integrated software snapshot; historical gates separate
+arithmetic,fraction_multiply,"fraction_multiply(left, right)",src/arithmetic.py,65,68,research/ARITHMETIC.md,BSS 12.3: multiply numerators and denominators separately.,test_cycle03.py;test_cycle05.py;test_cycle07.py;test_general_math.py;test_lilavati_opening.py;test_native.py,present in integrated software snapshot; historical gates separate
+arithmetic,fraction_divide,"fraction_divide(left, right)",src/arithmetic.py,71,80,research/ARITHMETIC.md,"BSS 12.4: invert divisor, then multiply; positive denominator invariant.
+
+Division by zero is outside this executable rational domain. Example:
+(2,3)/(4,5) -> (10,12), not automatically reduced to (5,6).",test_cycle03.py;test_cycle05.py;test_cycle07.py;test_general_math.py;test_lilavati_opening.py;test_native.py,present in integrated software snapshot; historical gates separate
+arithmetic,signed_operation,"signed_operation(a, b, op)",src/arithmetic.py,83,96,research/ARITHMETIC.md,"BSS 18.30–34: धन/ऋण/ख operations in the nonzero-divisor domain.
+
+Accept integers or Fraction. Addition/subtraction preserve sign; product
+sign follows the source rules. Division returns an exact Fraction and
+raises for divisor zero, a software-domain guard rather than emendation.",test_cycle03.py;test_cycle05.py;test_cycle07.py;test_general_math.py;test_lilavati_opening.py;test_native.py,present in integrated software snapshot; historical gates separate
+astronomy_math,shadow_triangle,"shadow_triangle(gnomon, shadow)",src/astronomy_math.py,32,42,research/ASTRONOMICAL_MATHEMATICS.md,"SS 3.8: कर्ण = square root of शङ्कु² + छाया².
+
+Both lengths must use the same arbitrary unit, conventionally अङ्गुल.
+Positive gnomon, nonnegative shadow. Returns exact/decimal length.
+Does not account for instrument tilt, terrain or observational error.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,equinox_latitude,"equinox_latitude(gnomon, signed_shadow)",src/astronomy_math.py,45,56,research/ASTRONOMICAL_MATHEMATICS.md,"SS 3.12–14: equinoctial noon shadow yields अक्षज्या and लम्बज्या.
+
+Positive signed shadow denotes northward shadow, hence northern अक्ष.
+Returns (latitude in कला, अक्षज्या, लम्बज्या), with exact or finite
+decimal-derived Fraction ordinates. Use equinoctial noon only.
+No geographical datum or external coordinate system is assumed.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,noon_shadow,"noon_shadow(latitude, declination, gnomon=12)",src/astronomy_math.py,59,73,research/ASTRONOMICAL_MATHEMATICS.md,"SS 3.20–22: noon नत = अक्ष−क्रान्ति with signed directions.
+
+Returns (signed shadow, positive hypotenuse) in gnomon units. Uses
+scaled ज्या and कोटिज्या: S=g J(z)/K(z), H=g R/K(z).
+Rejects a noon Sun on or below the horizon; no observation predicted.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,day_circle,day_circle(declination),src/astronomy_math.py,76,81,research/ASTRONOMICAL_MATHEMATICS.md,SS 2.60: day-circle radius = त्रिज्या−उत्क्रमज्या(क्रान्ति).,test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,day_night,"day_night(latitude, declination, ahoratra=21600)",src/astronomy_math.py,92,120,research/ASTRONOMICAL_MATHEMATICS.md,"SS 2.60–63: चर via क्षितिज्या and day-circle radius.
+
+Signed northern latitude/declination positive. With equinoctial shadow
+B=12 J(अक्ष)/K(अक्ष), X=J(क्रान्ति) B/12, char=J^-1(R X/K(क्रान्ति)).
+Add/subtract twice the चर arc (as प्राण) to the supplied half-day. The default 21600 is a fixed-cycle
+test, not a complete moving-body अहोरात्र calculation (SS 2.59).
+Polar saturation is a documented derived boundary convention; a point
+lying continuously on the horizon is rejected as indeterminate.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,rising_periods,rising_periods(char_quadrants),src/astronomy_math.py,123,140,research/ASTRONOMICAL_MATHEMATICS.md,"SS 3.43–45: local उदयासवः from three successive चरखण्ड.
+
+Inputs are three signed increments C(30), C(60)−C(30), C(90)−C(60)
+in प्राण, supplied by caller. Textual लङ्कोदय 1670,1795,1935. Return
+12 durations from मेष to मीन, summing to 21600. Reject nonpositive
+durations: this linear scheme is not valid in polar non-rising cases.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,rising_advance,"rising_advance(start, elapsed_prana, periods)",src/astronomy_math.py,143,162,research/ASTRONOMICAL_MATHEMATICS.md,"SS 3.46–48: consume remaining राशि rising times, interpolate final arc.
+
+start is a longitude in कला; elapsed is signed प्राण measured relative
+to that rising point. periods must contain 12 positive durations whose
+sum is 21600. Negative motion is handled by inverting a cumulative
+time-coordinate (derived engineering extension of the stated rule).
+Returns normalized longitude; no sunrise or civil-date calculation.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,eclipse_geometry,"eclipse_geometry(grahya, grahaka, viksepa, relative_daily_motion)",src/astronomy_math.py,174,201,research/ASTRONOMICAL_MATHEMATICS.md,"SS 4.10–13: ग्रहण eligibility, ग्रास and half-durations.
+
+Inputs: positive apparent diameters in कला, signed विक्षेप in कला,
+positive relative daily motion in कला/day. The outer and inner
+distances are sqrt(((D1±D2)/2)^2−b^2); time = distance*60/motion
+in नाडी. Fixed supplied geometry only: no iteration (4.14–15),
+conjunction search, size calculation, or local solar correction.
+Grasp is a linear extent clipped to the obscured body's diameter.
+Inner duration may be None for partial; containment is distinguished
+from totality when the obscuring disc is smaller.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,solar_nati,"solar_nati(drkksepa, mean_relative_daily_motion)",src/astronomy_math.py,204,215,research/ASTRONOMICAL_MATHEMATICS.md,"SS 5.10–11: magnitude of अवनति in कला, three stated alternatives.
+
+Signed direction is NOT inferred here (SS 5.12 requires middle-ज्या
+direction). Inputs: दृक्क्षेप scaled ordinate, mean daily difference in
+कला/day. Returns ordered tuple (primary, /70 approximation, *49/R).
+Alternatives are deliberately not averaged or silently reconciled.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,mean_position,"mean_position(body, elapsed_days, origin=0)",src/astronomy_math.py,227,234,research/ASTRONOMICAL_MATHEMATICS.md,"SS 1.53–54: स्वभगण × द्युगण / कुवासर, converted to कला.
+
+Elapsed days are counted from the caller's declared model origin; the
+origin in कला is explicit. No civil epoch or absolute historic date is
+provided. Return mean position modulo 21600. Not a corrected ग्रह.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,manda_magnitude,"manda_magnitude(anomaly, even_periphery, odd_periphery)",src/astronomy_math.py,237,250,research/ASTRONOMICAL_MATHEMATICS.md,"SS 2.38–39: periphery interpolation and मान्द correction magnitude.
+
+Peripheries are in भाग out of 360. Caller supplies witness-specific
+values; no silent profile selection. Use folded भुजज्या magnitude to
+interpolate from even endpoint to odd endpoint. The inverse ज्या
+yields the arc in कला. Sign, sequence and epoch are separate tasks.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,water_clock_nadi,water_clock_nadi(sink_count),src/astronomy_math.py,253,262,research/ASTRONOMICAL_MATHEMATICS.md,"SS 13.23: 60 sinkings per अहोरात्र; one sinking = one नाडी.
+
+Ideal calibrated instrument, count only; no hydraulic construction,
+vessel aperture size, or physical calibration asserted.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,projection_circles,"projection_circles(grahya, grahaka, scale=1)",src/astronomy_math.py,265,276,research/ASTRONOMICAL_MATHEMATICS.md,"SS 6.2–3: वलन, समास, ग्राह्य drawing circle radii.
+
+The fixed वलन drawing radius is 7² = 49 अङ्गुल. scale converts
+angular diameter units to drawing lengths, applied to the other two
+radii only. Returns (49, समास radius, ग्राह्य radius). This is the
+initial geometric construction, not a completed directional परिलेख.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,local_rising_periods,local_rising_periods(latitude),src/astronomy_math.py,279,293,research/ASTRONOMICAL_MATHEMATICS.md,"SS 2.60–63 + 3.43–45: derive three चर increments from the native
+declinations of 30, 60, 90 भाग, then compute local राशि durations.
+Uses the fixed 21600 cycle and rejects non-rising/polar boundaries.
+Composition of two textual procedures, not an extra quoted formula.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,visibility_threshold,"visibility_threshold(body, branch=None)",src/astronomy_math.py,296,310,research/ASTRONOMICAL_MATHEMATICS.md,"SS 9.6–8: textual कालांश thresholds, returned in कला.
+
+Venus: 8 for western setting/eastern rising (larger apparent body),
+10 for eastern setting/western rising (smaller). Mercury: 12 for
+retrograde, 14 for swift/direct. These are rule thresholds, NOT a
+physical naked-eye visibility forecast. Unknown branch is rejected.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,visibility_by_kalamsa,"visibility_by_kalamsa(body, interval_prana, branch=None)",src/astronomy_math.py,313,323,research/ASTRONOMICAL_MATHEMATICS.md,"SS 9.5–9: compare magnitude of supplied लग्नान्तरप्राण.
+
+The numerical correspondence gives कला equal to interval प्राण;
+source कालांश is that interval divided by 60. Equality is recorded
+as boundary instead of inventing a visible/not-visible decision.
+The upstream दृक्कर्म and sunrise/sunset lagna are NOT calculated.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+astronomy_math,three_point_circle,three_point_circle(points),src/astronomy_math.py,326,347,research/ASTRONOMICAL_MATHEMATICS.md,"SS 6.14–16: three marked विक्षेप points, intersect two मत्स्य lines.
+
+Algebraic realization of the perpendicular-bisector construction,
+not a verbatim coordinate formula. Inputs three planar drawing points
+(same length units); returns center x, y, and squared radius, exact
+Fractions. Collinear/coincident points have no unique finite circle.
+Does not decide contact orientation or physical eclipse conditions.",test_astronomy_math.py,present in integrated software snapshot; historical gates separate
+chakravala,bhavana,"bhavana(D: int, p: State, q: State) -> State",src/chakravala.py,31,35,research/CHAKRAVALA.md,"वज्राभ्यास composition: multiply the क्षेप values, preserving identity.",test_advanced_math.py,present in integrated software snapshot; historical gates separate
+chakravala,chakravala,"chakravala(D: int, max_steps: int=1000) -> CycleResult",src/chakravala.py,38,73,research/CHAKRAVALA.md,"Run the cyclic method; ties use the smaller nonnegative multiplier.
+
+The initial square is the first integer square above D; the closest
+allowed m below and above sqrt(D) exhaust the minimum candidates
+because m² is monotone for nonnegative m. No floating point is used.
+k=−1 is composed with itself. This is not a claim of global minimality
+or termination for all starting states.",test_advanced_math.py,present in integrated software snapshot; historical gates separate
+combinatorics,product_row,product_row(n),src/combinatorics.py,17,21,research/COMBINATORICS.md,Product of successive integers from one to n; empty product one.,test_advanced_math.py;test_cycle04.py,present in integrated software snapshot; historical gates separate
+combinatorics,arrangement_count,"arrangement_count(n, r)",src/combinatorics.py,23,29,research/COMBINATORICS.md,Descending product of r different objects drawn from n.,test_advanced_math.py;test_cycle04.py,present in integrated software snapshot; historical gates separate
+combinatorics,choice_count,"choice_count(n, r)",src/combinatorics.py,31,33,research/COMBINATORICS.md,Unordered selections: descending numerator / ascending denominator.,test_advanced_math.py;test_cycle04.py,present in integrated software snapshot; historical gates separate
+combinatorics,fixed_digit_count,fixed_digit_count(digits),src/combinatorics.py,35,42,research/COMBINATORICS.md,Distinct fixed-width digit arrangements; leading zero is not allowed here.,test_advanced_math.py;test_cycle04.py,present in integrated software snapshot; historical gates separate
+combinatorics,fixed_digit_sum,fixed_digit_sum(digits),src/combinatorics.py,44,50,research/COMBINATORICS.md,Sum over all distinct arrangements via equal occupancy of each place.,test_advanced_math.py;test_cycle04.py,present in integrated software snapshot; historical gates separate
+combinatorics,positive_digit_sum_count,"positive_digit_sum_count(total, places)",src/combinatorics.py,52,62,research/COMBINATORICS.md,"लीलावती 78–79 restricted positive decimal digits, total < places+9.
+
+Outside the stated bound no extrapolation is accepted. A total below
+places is impossible; total=places+9 is also outside this profile.",test_advanced_math.py;test_cycle04.py,present in integrated software snapshot; historical gates separate
+declination,declination_ss,declination_ss(equinoctial_longitude_kala: Number),src/declination.py,18,25,research/SPHERICAL_MATHEMATICS.md,"Return δ=J⁻¹(1397*J(λ)/3438) in signed कला, SS profile only.
+
+Uses exact fractions and the canonical SS interpolant, so λ=5400
+returns 1440 kala (24°) and λ=16200 returns −1440. At λ=1800,
+the intermediate ordinate is 1397/2, not a rounded integer.",,present in integrated software snapshot; historical gates separate
+geometry,jya_from_sagitta,"jya_from_sagitta(sagitta: Number, precision=50)",src/geometry.py,25,36,research/CIRCULAR_GEOMETRY.md,"Compute nonnegative J=sqrt(V*(2R−V)); accepts 0≤V≤2R.
+
+Minor and major arcs may share a half-chord; no angular branch inferred.
+Decimal precision controls evaluation, not historical table rounding.",test_native.py,present in integrated software snapshot; historical gates separate
+geometry,sagitta_from_jya,"sagitta_from_jya(ordinate: Number, *, major=False, precision=50)",src/geometry.py,39,51,research/CIRCULAR_GEOMETRY.md,"Return R−sqrt(R²−J²) (minor) or R+sqrt(...) (major), |J|≤R.
+
+The minor expression is rationalized to avoid cancellation near zero.
+`major=True` explicitly selects the other sagitta; signs of J are lost.",test_native.py,present in integrated software snapshot; historical gates separate
+geometry,half_angle_jya,"half_angle_jya(koti: Number, precision=50)",src/geometry.py,54,65,research/CIRCULAR_GEOMETRY.md,"Derived J(θ/2)=sqrt(R*(R−K(θ))/2), assuming θ in [0°,180°].
+
+Caller supplies the complementary ordinate K, not an angle. A rounded
+tabular input propagates its error; use geometric components instead.",test_native.py,present in integrated software snapshot; historical gates separate
+geometry,rotate_components,"rotate_components(j_a: Number, k_a: Number, j_b: Number, k_b: Number)",src/geometry.py,68,76,research/CIRCULAR_GEOMETRY.md,"Derived plane rotation: (Ja*Kb+Ka*Jb, Ka*Kb−Ja*Jb)/R.
+
+Return exact fractions for the given inputs. This is not quoted as a
+separate Sanskrit algorithm; if the inputs are rounded, exact rational
+arithmetic does not restore their original geometric accuracy.",test_native.py,present in integrated software snapshot; historical gates separate
+geometry,geometric_table,geometric_table(precision=50),src/geometry.py,79,104,research/CIRCULAR_GEOMETRY.md,"Generate 25 geometric nodes without modern trig (research only).
+
+Start at J(30°)=R/2 from the 60° full chord. Halve 30° three times
+using square roots to obtain the 3°45′ step. Iterate the rotation
+formulas through 90°. Extra working digits reduce cumulative error;
+return Decimal nodes rounded to requested precision, never integers
+fitted to the source table. Zero and radius are exact mathematical
+boundaries, not evidence of historical construction method.",test_native.py,present in integrated software snapshot; historical gates separate
+jya,quadrant_lookup,"quadrant_lookup(arc_kala: Number, profile: TableProfile=SS)",src/jya.py,27,33,research/TRIGONOMETRY.md,"SS 2.31–32: J[n] + r*(J[n+1]−J[n])/225, n=floor(A/225).
+
+Valid domain is 0≤A≤5400. The last node is handled separately to avoid
+reading past the table. Example: A=1440 gives 1315+90*205/225=1397.",test_native.py,present in integrated software snapshot; historical gates separate
+jya,jya,"jya(arc_kala: Number, profile: TableProfile=SS)",src/jya.py,36,51,research/TRIGONOMETRY.md,"Signed full-circle ज्या using quadrant folding; periodic in 21600 kala.
+
+[0,5400]: +J(A); (5400,10800]: +J(10800−A);
+(10800,16200]: −J(A−10800); (16200,21600): −J(21600−A).
+This engine sign convention must not replace source-specific signs of
+planetary corrections. Example: jya(-1800) == -1719.",test_native.py,present in integrated software snapshot; historical gates separate
+jya,koti_jya,"koti_jya(arc_kala: Number, profile: TableProfile=SS)",src/jya.py,54,56,research/TRIGONOMETRY.md,"Complementary signed sine K(A)=J(5400−A), SS 2.29–30.",test_native.py,present in integrated software snapshot; historical gates separate
+jya,utkrama_jya,"utkrama_jya(arc_kala: Number, profile: TableProfile=SS)",src/jya.py,59,65,research/TRIGONOMETRY.md,"Versed sine V(A)=R−K(A), range [0,6876]; SS 2.22–27, 2.32.
+
+The full-circle extension is an explicit engine convention. The
+original table covers only the quadrant. At 180° the value is 6876.",test_native.py,present in integrated software snapshot; historical gates separate
+jya,quadrant_versed_lookup,"quadrant_versed_lookup(arc_kala: Number, profile: TableProfile=SS)",src/jya.py,68,70,research/TRIGONOMETRY.md,Independently interpolate the complementary versed table (SS 2.32).,test_native.py,present in integrated software snapshot; historical gates separate
+jya,inverse_jya,"inverse_jya(value: Number, profile: TableProfile=SS)",src/jya.py,73,90,research/TRIGONOMETRY.md,"SS 2.33: recover principal arc in [-5400,5400] kala.
+
+Find n with J[n]≤|y|<J[n+1] by binary search, then compute
+A=225*n+225*(|y|−J[n])/(J[n+1]−J[n]). Apply sign of y.
+Reject out-of-range input rather than clipping; ±3438 are explicit
+endpoints. Other arcs with the same sine require quadrant context.",test_native.py,present in integrated software snapshot; historical gates separate
+karani,rational_root,rational_root(value: Fraction) -> Optional[Fraction],src/karani.py,16,22,research/KARANI.md,"Exact rational square root, or None when unavailable.",test_advanced_math.py;test_cycle03.py;test_cycle07.py,present in integrated software snapshot; historical gates separate
+karani,Karani.negated,Karani.negated(self),src/karani.py,37,39,research/KARANI.md,"Change the sign, leaving the root quantity intact.",test_advanced_math.py;test_cycle03.py;test_cycle07.py,present in integrated software snapshot; historical gates separate
+karani,Karani.multiply,"Karani.multiply(self, other)",src/karani.py,41,43,research/KARANI.md,Multiply radicands and combine signs.,test_advanced_math.py;test_cycle03.py;test_cycle07.py,present in integrated software snapshot; historical gates separate
+karani,Karani.divide,"Karani.divide(self, other)",src/karani.py,45,49,research/KARANI.md,Divide radicands; zero divisor excluded from executable domain.,test_advanced_math.py;test_cycle03.py;test_cycle07.py,present in integrated software snapshot; historical gates separate
+karani,add_roots,"add_roots(a: Karani, b: Karani) -> Tuple[Karani, ...]",src/karani.py,52,59,research/KARANI.md,"बीज 34: return one root if cross term rational, otherwise two terms.",test_advanced_math.py;test_cycle03.py;test_cycle07.py,present in integrated software snapshot; historical gates separate
+karani,square_pair,"square_pair(a: Karani, b: Karani) -> Tuple[Fraction, Karani]",src/karani.py,62,64,research/KARANI.md,Return rational part and signed root cross term of (a+b)^2.,test_advanced_math.py;test_cycle03.py;test_cycle07.py,present in integrated software snapshot; historical gates separate
+karani,root_of_binomial_square,"root_of_binomial_square(constant, cross: Karani) -> Tuple[Karani, Karani]",src/karani.py,67,78,research/KARANI.md,"बीज 41–42: inverse of square_pair in its rational-radicand domain.
+
+Solve u+v=constant, 4uv=cross.radicand. For the negative cross term,
+choose the smaller root negative to represent the nonnegative result.",test_advanced_math.py;test_cycle03.py;test_cycle07.py,present in integrated software snapshot; historical gates separate
+kuttaka,mutual_divisor,"mutual_divisor(a: int, b: int) -> int",src/kuttaka.py,25,31,research/KUTTAKA.md,Repeated mutual division until the final nonzero remainder.,test_advanced_math.py;test_cycle03.py,present in integrated software snapshot; historical gates separate
+kuttaka,kuttaka,"kuttaka(a: int, b: int, c: int) -> KuttakaResult",src/kuttaka.py,34,61,research/KUTTAKA.md,"Solve a*x+c=b*y by the quotient ladder, or reject दुष्ट उद्दिष्ट.
+
+Reduction of all three quantities preserves the equation. The stack
+ends before division by one. Starting with (क्षेप, ख), each reversed
+quotient updates (u,v) to (q*u+v,u). For an odd number of divisions
+reverse the signs (equivalent to subtraction from the reduced moduli).
+Normalize x and recompute y exactly; this handles signed c and b=1.
+The order of returned fields is गुण, लब्धि, not the visual stack order.",test_advanced_math.py;test_cycle03.py,present in integrated software snapshot; historical gates separate
+lilavati_arithmetic,multiply_by_places,"multiply_by_places(a, b)",src/lilavati_arithmetic.py,13,22,research/lilavati/OPENING_LOCUS_AUDIT.md,"LIL 14–15: multiply by each positional digit, adding shifted products.
+
+Returns (product, partial_products); the first partial is the units place.
+For 135×12, partial products are 270 and 1350.",test_lilavati_opening.py,present in integrated software snapshot; historical gates separate
+lilavati_arithmetic,multiply_by_parts,"multiply_by_parts(a, parts)",src/lilavati_arithmetic.py,25,31,research/lilavati/OPENING_LOCUS_AUDIT.md,"LIL 14–16: split the multiplier into additive, possibly signed parts.
+
+Returns the sum of individual products. Offset multiplication
+is represented by parts (chosen larger multiplier, negative offset).",test_lilavati_opening.py,present in integrated software snapshot; historical gates separate
+lilavati_arithmetic,multiply_by_factor_split,"multiply_by_factor_split(a, b, divisor)",src/lilavati_arithmetic.py,34,38,research/lilavati/OPENING_LOCUS_AUDIT.md,LIL 15: divide multiplier by an exact divisor and multiply in stages.,test_lilavati_opening.py,present in integrated software snapshot; historical gates separate
+lilavati_arithmetic,divide_by_places,"divide_by_places(n, d)",src/lilavati_arithmetic.py,41,55,research/lilavati/OPENING_LOCUS_AUDIT.md,"LIL 18: choose each quotient digit by repeated subtraction.
+
+Returns quotient, remainder, and per-place (available, digit, remainder)
+trace. Restricts divisor to positive integers and dividend to nonnegative
+integers. This is a derived layout, not a facsimile of a manuscript.",test_lilavati_opening.py,present in integrated software snapshot; historical gates separate
+lilavati_arithmetic,common_denominator,"common_denominator(a, b, c, d, cancel=1)",src/lilavati_arithmetic.py,58,66,research/lilavati/OPENING_LOCUS_AUDIT.md,"LIL 30: cross-multiply denominators, optionally remove common factor.
+
+cancel must divide both denominators; return numerator1, numerator2,
+common denominator. No automatic choice of reduction is implied.",test_lilavati_opening.py,present in integrated software snapshot; historical gates separate
+lilavati_arithmetic,fraction_chain,fraction_chain(parts),src/lilavati_arithmetic.py,69,76,research/lilavati/OPENING_LOCUS_AUDIT.md,"LIL 32: nested portions; multiply numerators and denominators separately.
+
+Return the exact product, without forcing intermediate rounding.",test_lilavati_opening.py,present in integrated software snapshot; historical gates separate
+lilavati_arithmetic,self_share_chain,"self_share_chain(initial, signed_shares)",src/lilavati_arithmetic.py,79,83,research/lilavati/OPENING_LOCUS_AUDIT.md,LIL 34–36: each signed share is taken of the current quantity.,test_lilavati_opening.py,present in integrated software snapshot; historical gates separate
+lilavati_arithmetic,rational_power_root,"rational_power_root(value, power)",src/lilavati_arithmetic.py,86,98,research/lilavati/OPENING_LOCUS_AUDIT.md,"LIL 43–44: extract roots of numerator and denominator separately.
+
+Only nonnegative perfect rational powers are supported; otherwise fail
+explicitly, not by approximating or assuming a root is rational.",test_lilavati_opening.py,present in integrated software snapshot; historical gates separate
+lilavati_arithmetic,initial_from_remainder,"initial_from_remainder(final, removed_shares)",src/lilavati_arithmetic.py,101,109,research/lilavati/OPENING_LOCUS_AUDIT.md,"LIL 54: successive shares removed from what remains, not initial total.
+
+A fraction of one destroys information and is excluded. Compute surviving
+proportion then divide the observed remainder by it; exact arithmetic.",test_lilavati_opening.py,present in integrated software snapshot; historical gates separate
+lilavati_kuttaka_variants,pair_cancel,"pair_cancel(a, b, c, method='both')",src/lilavati_kuttaka_variants.py,28,47,shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md,"LIL-248–249: after common cancellation, cancel dividend and offset,
+divisor and offset, or both; restore quotient and multiplier respectively.
+Select greatest available divisor as an explicit implementation choice;
+the text does not require the greatest. Works also for zero offset.
+Return normalized (multiplier, quotient).",test_cycle03.py,present in integrated software snapshot; historical gates separate
+lilavati_kuttaka_variants,complement_subtraction,"complement_subtraction(a, b, c)",src/lilavati_kuttaka_variants.py,50,59,shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md,"LIL-250: from positive offset c solve the negative offset -c by
+subtracting both quantities from respective periods, then normalize.
+c>=0. Keep signed quotient if necessary; use shift_family separately.",test_cycle03.py,present in integrated software snapshot; historical gates separate
+lilavati_kuttaka_variants,offset_reduction,"offset_reduction(a, b, c)",src/lilavati_kuttaka_variants.py,62,71,shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md,"LIL-252–255: divide magnitude of offset by divisor, solve smaller
+remainder, restore the quotient of offset division with its sign.
+No separate independent normalization of quotient and multiplier.",test_cycle03.py,present in integrated software snapshot; historical gates separate
+lilavati_kuttaka_variants,fixed_unit,"fixed_unit(a, b, c)",src/lilavati_kuttaka_variants.py,74,81,shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md,"LIL-257: solve unit addition/subtraction once on reduced coefficients;
+multiply both solutions by absolute reduced offset and subtract equal
+period counts. This is the स्थिरकुट्टक method, not a new base solver.",test_cycle03.py,present in integrated software snapshot; historical gates separate
+lilavati_kuttaka_variants,shift_family,"shift_family(a, b, x, y, t)",src/lilavati_kuttaka_variants.py,84,92,shared/dossiers/lilavati-cycles/cycle-03/B-ondemand-03.md,"LIL-256: add chosen integer multiple of each respective period.
+This shifts a given solution while preserving its offset. Input must
+already be a solution; no offset is supplied or inferred as authority.",test_cycle03.py,present in integrated software snapshot; historical gates separate
+lilavati_math,progression_first,"progression_first(total, n, increment)",src/lilavati_math.py,11,14,research/LILAVATI_ADDITIONAL_MATH.md,"Recover मुख from total, गच्छ and चय.",test_advanced_math.py;test_cycle07.py,present in integrated software snapshot; historical gates separate
+lilavati_math,progression_increment,"progression_increment(total, n, first)",src/lilavati_math.py,16,19,research/LILAVATI_ADDITIONAL_MATH.md,Recover चय; a single term does not identify an increment.,test_advanced_math.py;test_cycle07.py,present in integrated software snapshot; historical gates separate
+lilavati_math,geometric_power,"geometric_power(r, n)",src/lilavati_math.py,21,30,research/LILAVATI_ADDITIONAL_MATH.md,"Odd decrement records multiplication, even halving records square.",test_advanced_math.py;test_cycle07.py,present in integrated software snapshot; historical gates separate
+lilavati_math,geometric_sum,"geometric_sum(first, r, n)",src/lilavati_math.py,32,35,research/LILAVATI_ADDITIONAL_MATH.md,गुणोत्तर total; r=1 is the explicitly derived constant-row case.,test_advanced_math.py;test_cycle07.py,present in integrated software snapshot; historical gates separate
+lilavati_math,circle_measures,"circle_measures(diameter, profile='sukshma')",src/lilavati_math.py,37,43,research/LILAVATI_ADDITIONAL_MATH.md,"क्षेत्र 39–40: circumference, plane area, surface area, globe volume.",test_advanced_math.py;test_cycle07.py,present in integrated software snapshot; historical gates separate
+lilavati_math,full_chord,"full_chord(diameter, sagitta)",src/lilavati_math.py,45,49,research/LILAVATI_ADDITIONAL_MATH.md,क्षेत्र 43: twice the root of sagitta times remaining diameter.,test_advanced_math.py;test_cycle07.py,present in integrated software snapshot; historical gates separate
+lilavati_math,diameter_from_chord,"diameter_from_chord(chord, sagitta)",src/lilavati_math.py,51,55,research/LILAVATI_ADDITIONAL_MATH.md,"क्षेत्र 43: half-chord squared divided by sagitta, plus sagitta.",test_advanced_math.py;test_cycle07.py,present in integrated software snapshot; historical gates separate
+lilavati_math,brick_count,"brick_count(area, height, brick_volume)",src/lilavati_math.py,57,61,research/LILAVATI_ADDITIONAL_MATH.md,चिति: volume divided by volume of one brick; exact quotient retained.,test_advanced_math.py;test_cycle07.py,present in integrated software snapshot; historical gates separate
+lilavati_mixtures_and_constructions,proportional_shares,"proportional_shares(total, weights)",src/lilavati_mixtures_and_constructions.py,17,24,shared/dossiers/lilavati-cycles/cycle-06/COORD-ondemand-06.md,"LIL-94–95: प्रक्षेपक; multiply each contribution by combined value,
+then divide by the sum of contributions. Return exact shares in input order.
+Example: 300 distributed as 51:68:85 -> 75,100,125. Total >= 0.",test_cycle06.py,present in integrated software snapshot; historical gates separate
+lilavati_mixtures_and_constructions,commodity_bundle,"commodity_bundle(budget, items)",src/lilavati_mixtures_and_constructions.py,27,37,shared/dossiers/lilavati-cycles/cycle-06/COORD-ondemand-06.md,"LIL-98–100: पण्य, मूल्य and स्वभाग. Each item is (price, lot, share).
+Calculate the price of each share, sum the prices, divide budget by that
+sum and scale both quantities and costs. All prices use a common unit;
+quantities may be different commodities with explicitly fixed share units.
+Returns (quantities, costs). Positive lot, price, share; nonnegative budget.",test_cycle06.py,present in integrated software snapshot; historical gates separate
+lilavati_mixtures_and_constructions,equal_gem_values,"equal_gem_values(counts, gift=1, chosen=None)",src/lilavati_mixtures_and_constructions.py,40,57,shared/dossiers/lilavati-cycles/cycle-06/COORD-ondemand-06.md,"LIL-101–102: each merchant gives gift gems to every other merchant.
+Residual coefficient = original count minus number of merchants times gift.
+Common remaining value is a freely chosen इष्ट; when omitted use product
+of residual coefficients as the text's integral-value construction.
+Returns (unit values, equal final holdings value). Requires positive residuals;
+does not assert uniqueness of prices without fixing the chosen scale.",test_cycle06.py,present in integrated software snapshot; historical gates separate
+lilavati_mixtures_and_constructions,gold_grade,gold_grade(lots),src/lilavati_mixtures_and_constructions.py,60,68,shared/dossiers/lilavati-cycles/cycle-06/COORD-ondemand-06.md,"LIL-103: सुवर्णवर्ण; weighted grade from (weight, वर्ण) pairs.
+Grades are native grades, not converted to modern fineness; positive weights,
+nonnegative grades. Returns (total mass, grade, weight-grade product sum).",test_cycle06.py,present in integrated software snapshot; historical gates separate
+lilavati_mixtures_and_constructions,refined_gold,"refined_gold(lots, *, mass=None, grade=None)",src/lilavati_mixtures_and_constructions.py,71,79,shared/dossiers/lilavati-cycles/cycle-06/COORD-ondemand-06.md,"LIL-103–105: preserve the sum of weight-grade products under the
+prescribed idealized purification. Supply exactly one final mass or grade;
+return the other. No chemical or metallurgical claim beyond the model.",test_cycle06.py,present in integrated software snapshot; historical gates separate
+lilavati_mixtures_and_constructions,unknown_gold_grade,"unknown_gold_grade(known, unknown_mass, target_grade)",src/lilavati_mixtures_and_constructions.py,82,90,shared/dossiers/lilavati-cycles/cycle-06/COORD-ondemand-06.md,"LIL-106–107: subtract known weight-grade products from total desired
+product and divide by the unknown lot's known mass. Nonnegative solution.",test_cycle06.py,present in integrated software snapshot; historical gates separate
+lilavati_mixtures_and_constructions,unknown_gold_mass,"unknown_gold_mass(known, unknown_grade, target_grade)",src/lilavati_mixtures_and_constructions.py,93,102,shared/dossiers/lilavati-cycles/cycle-06/COORD-ondemand-06.md,"LIL-108–109: divide the difference of desired and actual known products
+by the difference of grades. Equal grades do not determine a unique mass.
+Returns a nonnegative mass or raises for inconsistent/nonunique data.",test_cycle06.py,present in integrated software snapshot; historical gates separate
+lilavati_mixtures_and_constructions,two_gold_weights,"two_gold_weights(low, high, target, chosen=1)",src/lilavati_mixtures_and_constructions.py,105,112,shared/dossiers/lilavati-cycles/cycle-06/COORD-ondemand-06.md,"LIL-110–111: weights are opposite grade differences times इष्ट.
+Return low-grade weight, high-grade weight. Strict interior target gives
+both weights positive; scale chosen freely. No unique total mass stated.",test_cycle06.py,present in integrated software snapshot; historical gates separate
+lilavati_mixtures_and_constructions,prescribed_diagonal_squares,prescribed_diagonal_squares(sides),src/lilavati_mixtures_and_constructions.py,121,127,shared/dossiers/lilavati-cycles/cycle-06/COORD-ondemand-06.md,"LIL-188: sides in cyclic order; return squared diagonal lengths for
+the particular constructed configuration, not arbitrary four-sided figures.
+Return (B*C/A,A*C/B), where A=ab+cd, B=ad+bc, C=ac+bd.",test_cycle06.py,present in integrated software snapshot; historical gates separate
+lilavati_mixtures_and_constructions,constructed_quad_from_right_triangles,"constructed_quad_from_right_triangles(first, second)",src/lilavati_mixtures_and_constructions.py,130,138,shared/dossiers/lilavati-cycles/cycle-06/COORD-ondemand-06.md,"LIL-189–190: scale each जात्य triangle's legs by other's hypotenuse.
+Inputs (भुजा, कोटि, कर्ण), both positive exact right triples. Output ordered
+sides, two bilinear diagonal lengths and common hypotenuse product for
+the permuted configuration. Side order chosen to match LIL-188 convention.",test_cycle06.py,present in integrated software snapshot; historical gates separate
+lilavati_mixtures_and_constructions,commentary_circumradius_squared,commentary_circumradius_squared(sides),src/lilavati_mixtures_and_constructions.py,141,151,shared/dossiers/lilavati-cycles/cycle-06/COORD-ondemand-06.md,"Paramēśvara commentary, supplementary verse p.56 (printed p.93–94),
+not a Līlāvatī root verse: product of three pairwise-product sums divided
+by the product of four differences (sum of other sides minus each side).
+Returns squared half-diameter for the configuration whose four corners
+lie on the circle; no assumption that a general quadrilateral is cyclic.
+The limiting triangle case is separately described by the commentator.",test_cycle06.py,present in integrated software snapshot; historical gates separate
+lilavati_mixtures_and_constructions,sandhi_segments,"sandhi_segments(base, heights, sides, diagonals, offsets)",src/lilavati_mixtures_and_constructions.py,154,168,shared/dossiers/lilavati-cycles/cycle-06/COORD-ondemand-06.md,"LIL-193–194: संधि and पीठ; offsets are the horizontal segment from
+the associated outer base endpoint, measured inwards. Heights and sides
+must satisfy the right-triangle relation. Each diagonal is the line
+from the opposite base endpoint to the given top point. Return पीठ,
+lower perpendicular segments and lower diagonal segments, in corresponding
+order (the lower diagonal uses the *other* diagonal length). Interior
+foot and noncrossed top sides required. No irrational root rounding.",test_cycle06.py,present in integrated software snapshot; historical gates separate
+lilavati_mixtures_and_constructions,diagonal_crossing,"diagonal_crossing(base, heights, offsets)",src/lilavati_mixtures_and_constructions.py,171,182,shared/dossiers/lilavati-cycles/cycle-06/COORD-ondemand-06.md,"LIL-195: extend diagonals to opposite verticals, making वंश values.
+The previous crossed-pole proportion gives intersection height and base
+segments. Return poles, crossing height, two segments from left/right.
+Input ordering as sandhi_segments; positive interior offsets.",test_cycle06.py,present in integrated software snapshot; historical gates separate
+lilavati_mixtures_and_constructions,suchi_extension,"suchi_extension(base, heights, offsets, sides)",src/lilavati_mixtures_and_constructions.py,185,195,shared/dossiers/lilavati-cycles/cycle-06/COORD-ondemand-06.md,"LIL-196–198: extend both sides to their common apex (सूची).
+Equalize the first संधि to the second height by proportion, sum with
+the second संधि, recover both base segments and full apex height, then
+scale the original sides. Exact Fraction results. Same inward-offset
+convention as sandhi_segments; positive interior feet required.",test_cycle06.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,square_shift,"square_shift(n, offset)",src/lilavati_procedures.py,13,19,research/LILAVATI_STUDY.md,"परिकर्म 9: square via (n-offset)(n+offset)+offset².
+
+Example: 297² = (297-3)(297+3)+9. Rational inputs allowed.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,fraction_adjust,"fraction_adjust(value, share)",src/lilavati_procedures.py,22,28,research/LILAVATI_STUDY.md,"भागानुबन्ध/अपवाह 17–18: add signed fraction of the value itself.
+
+share=1/3 adds a third; share=-1/3 removes a third. This is the
+self-share case, not an arbitrary nested fraction parser.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,reverse_operations,"reverse_operations(result, operations)",src/lilavati_procedures.py,31,58,research/LILAVATI_STUDY.md,"व्यस्तविधि 23–24: undo an ordered sequence, last operation first.
+
+Operations are (name, rational operand) pairs: add, subtract, multiply,
+divide, self_share, square, root. Square inversion uses the nonnegative
+rational root only; irrational or ambiguous signed branches are outside
+this API. Root denotes the forward nonnegative square root. A zero
+multiplier or zero self-share factor destroys invertibility.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,ishta_scale,"ishta_scale(trial, trial_result, observed)",src/lilavati_procedures.py,61,67,research/LILAVATI_STUDY.md,"इष्टकर्म 25: scale trial quantity by observed/trial-result.
+
+Only homogeneous proportional operations; additive constants or roots
+of the unknown do not generally preserve proportionality.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,square_difference_pair,"square_difference_pair(square_difference, difference)",src/lilavati_procedures.py,70,76,research/LILAVATI_STUDY.md,"वर्गसंक्रमण 26: recover ordered quantities from a²-b² and a-b.
+
+A zero difference leaves the pair underdetermined; reject it.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,root_quantity_solutions,"root_quantity_solutions(observed, coefficient)",src/lilavati_procedures.py,79,91,research/LILAVATI_STUDY.md,"मूलगुणक 31: x + c√x = observed, with signed rational c.
+
+Complete the square in the nonnegative root u. Keep all nonnegative
+rational u branches; return squared roots. Irrational discriminant
+raises rather than pretending the equation has no solution.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,inverse_proportion,"inverse_proportion(reference, result, desired)",src/lilavati_procedures.py,94,98,research/LILAVATI_STUDY.md,"व्यस्तत्रैराशिक 33–34: constant product, reference*result/desired.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,compound_proportion,"compound_proportion(base_result, direct=(), inverse=())",src/lilavati_procedures.py,101,113,research/LILAVATI_STUDY.md,"पञ्चराशिकादि 35: each pair is (reference, desired), with its role explicit.
+
+Multiply desired/reference for direct factors; reference/desired for
+inverse factors. Never infer a factor's role from its position alone.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,allocate_proportion,"allocate_proportion(total, weights)",src/lilavati_procedures.py,116,123,research/LILAVATI_STUDY.md,"मिश्रव्यवहार: प्रक्षेपक proportional allocation, unnumbered after 36.
+
+Preserve the total exactly. Weights are nonnegative and not all zero.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,filling_time,filling_time(times),src/lilavati_procedures.py,126,133,research/LILAVATI_STUDY.md,"वापीपरिपूर्ति 40: simultaneous constant positive filling rates.
+
+Each time is for one complete vessel. Leaks and changing flow excluded.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,alloy_ratio,"alloy_ratio(low, high, target)",src/lilavati_procedures.py,136,144,research/LILAVATI_STUDY.md,"सुवर्ण 46: weights in ratio high-target : target-low.
+
+Target must lie between two distinct grades. Returns unscaled weights;
+use allocate_proportion to obtain quantities for a supplied total.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,accumulated_sums,accumulated_sums(n),src/lilavati_procedures.py,147,150,research/LILAVATI_STUDY.md,श्रेढी 50: sum of successive sums from one through n.,test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,right_triangle,"right_triangle(p, q)",src/lilavati_procedures.py,153,161,research/LILAVATI_STUDY.md,"क्षेत्र 7 (UoH 147): sides 2pq, p²-q², p²+q², p>q>0.
+
+Generates a valid right triangle; does not claim primitive or unique
+enumeration, nor a prime-number generator.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,triangle_measure,"triangle_measure(base, left, right)",src/lilavati_procedures.py,164,174,research/LILAVATI_STUDY.md,"क्षेत्र 16–17: base segments, exact height and area as Karani.
+
+Signed projection from left base vertex may be outside the base. A
+strict triangle inequality is required. Area is returned as an exact
+root quantity, not rounded to a decimal.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,approximate_chord,"approximate_chord(diameter, circumference, arc)",src/lilavati_procedures.py,177,190,research/LILAVATI_STUDY.md,"क्षेत्र 47 / UoH 210: स्थूलजीवा, a full chord for a full-circle arc.
+
+P = arc*(C-arc); chord = 4*D*P/(5*C²/4-P). All inputs in consistent
+length units, 0<=arc<=C. C may be a supplied native circumference
+scale, D an independent diameter scale. Output is a rational
+approximation. Do not merge with canonical ज्या nodes. To obtain
+half-chord for a half-angle, supply the corresponding doubled arc
+and divide the resulting full chord by two.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,excavation_volume,"excavation_volume(top_width, top_length, bottom_width, bottom_length, depth)",src/lilavati_procedures.py,193,202,research/LILAVATI_STUDY.md,"खात 50–51: face areas plus area formed from sums of side dimensions.
+
+Rectangular parallel sections with corresponding widths and lengths
+varying linearly along the depth (derived domain condition).
+Does not apply to arbitrary excavations from endpoint dimensions alone.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,lamp_shadow,"lamp_shadow(gnomon, lamp_height, distance)",src/lilavati_procedures.py,205,209,research/LILAVATI_STUDY.md,"छाया unnumbered before 59: h*d/(H-h); level ground, H>h>0.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_procedures,lamp_height,"lamp_height(gnomon, distance, shadow)",src/lilavati_procedures.py,212,216,research/LILAVATI_STUDY.md,"छाया 59: inverse of lamp_shadow, H=h+h*d/s; nonzero d and s.",test_cycle03.py;test_cycle04.py;test_cycle05.py;test_cycle07.py;test_lilavati_opening.py;test_lilavati_procedures.py;test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_proportion_and_geometry,exchanged_quantity,"exchanged_quantity(quantity, source_price, source_lot, target_price, target_lot)",src/lilavati_proportion_and_geometry.py,12,22,shared/dossiers/lilavati-cycles/cycle-05/COORD-ondemand-05.md,"LIL-088–089, भाण्डप्रतिभाण्डक: equalize value, then recover quantity.
+
+Prices must share one monetary unit. Each price refers to its supplied
+lot size. Return exact target quantity; no assumption of market rates.
+Example: ten mangoes, 16 pana per 300 mangoes, 1 pana per 30 pomegranates
+gives 16 pomegranates. (The source's 30 is the number of pomegranates.)",test_cycle05.py,present in integrated software snapshot; historical gates separate
+lilavati_proportion_and_geometry,split_principal_interest,"split_principal_interest(total, reference_principal, reference_period, reference_interest, elapsed)",src/lilavati_proportion_and_geometry.py,25,35,shared/dossiers/lilavati-cycles/cycle-05/COORD-ondemand-05.md,"LIL-090–091, मिश्रक: split combined amount in the ratio P*T : I*t.
+
+Periods use the same unit. Constant simple proportional accrual only,
+not compounding. Returns (मूलधन, कलान्तर). For total 1000 and reference
+100, 1 month, 5, elapsed 12 months: (625,375).",test_cycle05.py,present in integrated software snapshot; historical gates separate
+lilavati_proportion_and_geometry,equal_interest_allocation,"equal_interest_allocation(total, terms)",src/lilavati_proportion_and_geometry.py,38,54,shared/dossiers/lilavati-cycles/cycle-05/COORD-ondemand-05.md,"LIL-092–093: portions giving equal फल under differing simple rates.
+
+Each term is (reference capital, reference period, reference interest,
+elapsed period). Form each समफल weight P*T/(I*t); distribute total
+in these weights. Returns portions, common interest; exact rational.
+All rates and periods must be positive. No compounding assumed.",test_cycle05.py,present in integrated software snapshot; historical gates separate
+lilavati_proportion_and_geometry,triangle_components,"triangle_components(base, left, right)",src/lilavati_proportion_and_geometry.py,57,67,shared/dossiers/lilavati-cycles/cycle-05/COORD-ondemand-05.md,"LIL-178/180: base projection and squared height, using difference of squares.
+
+left/right measure from the same respective endpoints in both triangles.
+Strict triangle inequalities; signed projection allowed for obtuse case.
+Return (आबाधा from left, squared लम्ब). Units are length and length².",test_cycle05.py,present in integrated software snapshot; historical gates separate
+lilavati_proportion_and_geometry,quadrilateral_diagonal_exact,"quadrilateral_diagonal_exact(base, upper_left, upper_right, lower_left, lower_right)",src/lilavati_proportion_and_geometry.py,70,84,shared/dossiers/lilavati-cycles/cycle-05/COORD-ondemand-05.md,"LIL-180–183: two triangles on opposite sides of a chosen diagonal.
+
+Returns projections, rational heights, second diagonal squared and area.
+Requires rational heights; use triangle_components for exact radicands
+when irrational. The opposite-side construction is an explicit input
+assumption; no claim that four sides determine a general quadrilateral.
+Area sums the two triangles; no cyclicity assumption. A second diagonal
+may fall outside the first for a concave construction.",test_cycle05.py,present in integrated software snapshot; historical gates separate
+lilavati_proportion_and_geometry,parallel_side_geometry,"parallel_side_geometry(bottom, top, left, right)",src/lilavati_proportion_and_geometry.py,87,97,shared/dossiers/lilavati-cycles/cycle-05/COORD-ondemand-05.md,"LIL-184–185: equal perpendiculars; triangle based on difference of parallel sides.
+
+bottom>top>0. Return left offset, squared common height, squared diagonals,
+squared area, preserving exact radicands. Equal bases are a separate case
+not resolved by this difference-base procedure. Left offset may be signed.",test_cycle05.py,present in integrated software snapshot; historical gates separate
+lilavati_root_and_remainder,scaled_root_quantity,"scaled_root_quantity(observed, root_coefficient, retained_share=1)",src/lilavati_root_and_remainder.py,14,29,shared/dossiers/lilavati-cycles/cycle-04/COORD-ondemand-04.md,"LIL-065–066: solve s*x+c*sqrt(x)=v for rational nonnegative x.
+
+s is the signed remaining coefficient of the original rāśi (e.g. 7/8
+when one eighth is removed). Divide both the observed quantity and
+the signed root coefficient by s before the half-coefficient square
+construction. Returns all admissible rational branches from the
+existing root solver; the all-branches policy is an explicit software
+extension of the text's displayed branch. s=0 is outside this profile.
+An irrational discriminant raises as in the existing rational profile.
+Example: scaled_root_quantity(6,-10,Fraction(7,8)) == (144,).",test_cycle04.py,present in integrated software snapshot; historical gates separate
+lilavati_root_and_remainder,source_unit_parts,"source_unit_parts(value, subdivision_radices)",src/lilavati_root_and_remainder.py,32,48,shared/dossiers/lilavati-cycles/cycle-04/COORD-ondemand-04.md,"Express a nonnegative exact quantity in successive native units.
+
+LIL-074–076 and definitions 2–8: e.g. niṣka -> dramma -> paṇa ->
+kākiṇī -> varāṭaka uses (16,16,4,20). Each radix is the number of next
+smaller units in the current one. Return integral components followed
+by the residual fractional part of the smallest supplied unit.
+This is an editorial arithmetic realization of the textual layouts;
+no modern conversion or inferred historical currency value is used.",test_cycle04.py,present in integrated software snapshot; historical gates separate
+lilavati_root_and_remainder,merged_remainder_candidates,"merged_remainder_candidates(a, b, modulus, r, s)",src/lilavati_root_and_remainder.py,51,67,shared/dossiers/lilavati-cycles/cycle-04/COORD-ondemand-04.md,"LIL-259–260: solve summed equation (a+b)*x-(r+s)=modulus*y.
+
+Return the candidate residue and period, followed by a tuple of all
+candidates in 0 <= x < modulus that independently satisfy BOTH initial
+remainder statements. Summation is the textual operation; enumeration
+and independent filtering are a derived safeguard. If summed equation
+is inconsistent, return (None, None, ()). Positive integer multipliers
+and modulus, canonical nonnegative remainders required. The output
+residue set describes all solutions modulo modulus, not only one.",test_cycle04.py,present in integrated software snapshot; historical gates separate
+lilavati_root_and_remainder,remainder_unfold,"remainder_unfold(remainder, denominator, multipliers)",src/lilavati_root_and_remainder.py,70,87,shared/dossiers/lilavati-cycles/cycle-04/COORD-ondemand-04.md,"Generic arithmetic reconstruction of the LIL-258 remainder ladder.
+
+At each level solve factor*x - remainder = denominator*q by the
+native kuttaka, record its least nonnegative x and associated quotient,
+then pass x to the next level as the remainder. Preserve periods in the
+returned states: without a selected range the inverse may not be unique.
+This generic function is a mathematical demonstration only; it is not
+a dated planetary algorithm or a claim that the least representative
+alone always recovers the original historical inputs.",test_cycle04.py,present in integrated software snapshot; historical gates separate
+lilavati_series_and_circle,selection_row,selection_row(n),src/lilavati_series_and_circle.py,16,30,shared/dossiers/lilavati-cycles/cycle-07/COORD-ondemand-07.md,"LIL-112–116: divide descending counts by ascending counts and
+successively multiply the quotients. Include one empty choice at index 0
+(the all-light pattern of 115). For nonempty selections sum row[1:].
+The same operation is used for guru counts, architectural alternatives
+and taste combinations; it does not count orderings or multiplicities.",test_cycle07.py,present in integrated software snapshot; historical gates separate
+lilavati_series_and_circle,accumulated_sums,accumulated_sums(n),src/lilavati_series_and_circle.py,33,41,shared/dossiers/lilavati-cycles/cycle-07/COORD-ondemand-07.md,"LIL-117: संकलित, then संकलितैक्य, for 1 through n.
+Return (sum of integers, sum of the successive cumulative sums).
+n=0 is an explicitly supported empty-sum software boundary.",test_cycle07.py,present in integrated software snapshot; historical gates separate
+lilavati_series_and_circle,alternate_area_and_volume,"alternate_area_and_volume(diameter, profile='sukshma')",src/lilavati_series_and_circle.py,44,58,shared/dossiers/lilavati-cycles/cycle-07/COORD-ondemand-07.md,"LIL-203: direct circle area and separate rough globe volume.
+Area coefficient 3927/5000 (सूक्ष्म) or 11/14 (स्थूल).
+Globe volume = half the cubed diameter increased by its 1/21.
+Volume is explicitly the rough rule regardless of selected area profile.
+Return (plane area, rough volume), not a unified constant profile.",test_cycle07.py,present in integrated software snapshot; historical gates separate
+lilavati_series_and_circle,minor_sagitta,"minor_sagitta(diameter, chord)",src/lilavati_series_and_circle.py,61,71,shared/dossiers/lilavati-cycles/cycle-07/COORD-ondemand-07.md,"LIL-204: return exact expression (D/2, Karani((D²-J²)/4))
+to be read as rational part MINUS root. J is the full chord.
+This selects the smaller of the two possible sagittas. The major sagitta
+D minus minor is a derived companion, not the stated source branch.
+Keeping the radicand permits nonrational outputs without floating roots.",test_cycle07.py,present in integrated software snapshot; historical gates separate
+lilavati_series_and_circle,polygon_side,"polygon_side(diameter, sides)",src/lilavati_series_and_circle.py,74,83,shared/dossiers/lilavati-cycles/cycle-07/COORD-ondemand-07.md,"LIL-206–209: source numerical profile for regular inscribed polygons
+with 3 through 9 sides. Multiply diameter by the recorded numerator,
+divide by 120000. Do not substitute modern trigonometric values or
+invent coefficients for additional polygons. Output is a full chord.",test_cycle07.py,present in integrated software snapshot; historical gates separate
+lilavati_series_and_circle,approximate_minor_arc,"approximate_minor_arc(diameter, circumference, chord)",src/lilavati_series_and_circle.py,86,99,shared/dossiers/lilavati-cycles/cycle-07/COORD-ondemand-07.md,"LIL-212: inverse of the LIL-210 स्थूलजीवा rule.
+Set P=(5*C*C/4)*J/(4*D+J); return (C/2, Karani(C²/4-P)),
+an exact representation of C/2 minus the root, the minor arc.
+The complementary arc is C minus that result. Inputs share length units;
+C may be scaled independently if arc output uses the same scale as C.
+Rounded chords need not recover exact original arcs; no hidden rounding.
+This inverts the native approximate model, not the exact physical circle.",test_cycle07.py,present in integrated software snapshot; historical gates separate
+lilavati_series_and_circle,sampled_excavation_volume,"sampled_excavation_volume(lengths, widths, depths)",src/lilavati_series_and_circle.py,102,114,shared/dossiers/lilavati-cycles/cycle-07/COORD-ondemand-07.md,"LIL-214: arithmetic means of measured lengths, widths and depths,
+multiplied together. Equal-interval sampling is supported by
+Paramēśvara p.97. Accept separate nonempty positive sample sets;
+return a native estimated volume, not exact volume of arbitrary terrain.
+The original question spans LIL-215–216.",test_cycle07.py,present in integrated software snapshot; historical gates separate
+lilavati_square_constructions,square_pair_first,square_pair_first(chosen),src/lilavati_square_constructions.py,14,24,shared/dossiers/lilavati-cycles/cycle-03/A-ondemand-03.md,"LIL-060: multiply the chosen square by eight, subtract one,
+halve, divide by the chosen quantity to obtain a. Square a,
+halve and increase by one to obtain b. Require a positive first
+quantity: t>0 and 8*t*t>1. Example t=1/2 -> (1, 3/2).",test_cycle03.py,present in integrated software snapshot; historical gates separate
+lilavati_square_constructions,square_pair_second,square_pair_second(chosen),src/lilavati_square_constructions.py,27,34,shared/dossiers/lilavati-cycles/cycle-03/A-ondemand-03.md,"LIL-061: add the reciprocal of twice t to t; the other is one.
+Positive rational chosen quantity. Example t=2 -> (1, 9/4).",test_cycle03.py,present in integrated software snapshot; historical gates separate
+lilavati_square_constructions,square_pair_third,square_pair_third(chosen),src/lilavati_square_constructions.py,37,45,shared/dossiers/lilavati-cycles/cycle-03/A-ondemand-03.md,"LIL-063: multiply fourth power and cube by eight; add one to
+the fourth-power quantity. Example t=1 -> (8, 9).
+The text gives rational as well as integral choices; require t>0.",test_cycle03.py,present in integrated software snapshot; historical gates separate
+lilavati_two_shadow,two_shadow_height,"two_shadow_height(gnomon, shadow1, shadow2, tip_separation)",src/lilavati_two_shadow.py,15,26,shared/dossiers/lilavati-cycles/cycle-02/B-ondemand-02.md,Perform the stated two proportions; reject inconsistent geometry.,test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+lilavati_two_shadow,shadow_pair,"shadow_pair(shadow_difference, hypotenuse_difference, gnomon=12)",src/lilavati_two_shadow.py,29,51,shared/dossiers/lilavati-cycles/cycle-02/B-ondemand-02.md,"LIL-232–233: recover two shadows from their differences and hypotenuses.
+
+The source fixes a 12-अङ्गुल gnomon, hence 576=4*12². Supplying another
+gnomon is an explicitly derived extension. Require d>e>0, h>0 and an
+exact rational root; reject negative shadows. Return (smaller shadow,
+larger shadow, smaller hypotenuse, larger hypotenuse). Use the native
+वर्गमूल implementation for the exact rational root, not the independent
+isqrt checker retained in the archived manual report.",test_manual_shadow_cycles.py,present in integrated software snapshot; historical gates separate
+numerals,decode_ab_word,decode_ab_word(word: str) -> int,src/numerals.py,15,42,research/SANSKRIT_TRIGONOMETRY.md,"Decode one supported letter-numeral; reject other vowels/characters.
+
+Example: मखि = 25 + 2×100 = 225; हस्झ = 100+90+9 = 199.
+A virāma links a consonant to the next member of the same cluster.
+The next ordinary consonant without such a link begins a new syllable.
+This implementation supports exactly the notation required by the
+selected witness, not every orthographic convention in Aryabhata.",test_native.py,present in integrated software snapshot; historical gates separate
+plane_geometry,diagonal_squared,"diagonal_squared(a, b)",src/plane_geometry.py,17,20,research/PLANE_GEOMETRY.md,Baudhayana online numbering 0.12: diagonal produces the two side areas.,test_general_math.py,present in integrated software snapshot; historical gates separate
+plane_geometry,double_square_side,double_square_side(side),src/plane_geometry.py,23,32,research/PLANE_GEOMETRY.md,"Baudhayana 1.12 / Apastamba 1.6: finite दीर्घकरणी approximation.
+
+Increase the side by one third, then one fourth of that third less
+one thirty-fourth of that fourth. Returns exact rational 577/408 times
+the side, not an exact diagonal. Source numbering is witness-specific.",test_general_math.py,present in integrated software snapshot; historical gates separate
+plane_geometry,joined_square_side_squared,"joined_square_side_squared(a, b)",src/plane_geometry.py,35,37,research/PLANE_GEOMETRY.md,Baudhayana 1.1: combine two square areas using a rectangle diagonal.,test_general_math.py,present in integrated software snapshot; historical gates separate
+plane_geometry,triangle_area_squared,"triangle_area_squared(a, b, c)",src/plane_geometry.py,40,49,research/PLANE_GEOMETRY.md,"BSS 12.21: three-sided case of the semiperimeter product.
+
+Returns s(s-a)(s-b)(s-c); rejects degenerate/impossible triangles.
+The fourth side is zero in the algebraic specialization, not a
+literal instruction to construct a degenerate quadrilateral.",test_general_math.py,present in integrated software snapshot; historical gates separate
+plane_geometry,cyclic_quadrilateral_area_squared,"cyclic_quadrilateral_area_squared(a, b, c, d, *, cyclic)",src/plane_geometry.py,52,63,research/PLANE_GEOMETRY.md,"BSS 12.21: four-factor product under explicit cyclic restriction.
+
+Four sides alone do not determine an arbitrary quadrilateral's area.
+Cyclicity is a domain guard of the mathematical realization, not a
+word silently added to the cited verse. Caller must assert cyclic=True.
+Returns the area squared; reject impossible or degenerate lengths.",test_general_math.py,present in integrated software snapshot; historical gates separate
+prana,sidereal_prana_to_rotation_kala,sidereal_prana_to_rotation_kala(prana: Number),src/prana.py,16,22,research/TIME_MATHEMATICS.md,"Uniform sidereal rotation: one prāṇa corresponds to one kala.
+
+Returns an unwrapped angular increment; does not describe Sun/Moon
+longitude motion or the nonuniform rising of ecliptic signs.",test_native.py,present in integrated software snapshot; historical gates separate
+prana,rotation_kala_to_sidereal_prana,rotation_kala_to_sidereal_prana(kala: Number),src/prana.py,25,27,research/TIME_MATHEMATICS.md,"Inverse of the uniform rotation mapping, preserving signed duration.",test_native.py,present in integrated software snapshot; historical gates separate
+prana,prana_to_time_degrees,prana_to_time_degrees(prana: Number),src/prana.py,30,32,research/TIME_MATHEMATICS.md,SS 9.5: P/60 yields rotational time-degrees (कालांश).,test_native.py,present in integrated software snapshot; historical gates separate
+prana,prana_to_seconds,"prana_to_seconds(prana: Number, day_seconds: Number)",src/prana.py,35,44,research/TIME_MATHEMATICS.md,"P * day_seconds / 21600; caller must specify a positive day model.
+
+86400 seconds is nominal civil scaling, not a sidereal day. The
+illustrative 86164.0905-second sidereal model is not epoch-specific.",test_native.py,present in integrated software snapshot; historical gates separate
+prana,seconds_to_prana,"seconds_to_prana(seconds: Number, day_seconds: Number)",src/prana.py,47,52,research/TIME_MATHEMATICS.md,Inverse duration conversion with the same explicit positive day model.,test_native.py,present in integrated software snapshot; historical gates separate
+profiles,accumulate_differences,accumulate_differences(differences),src/profiles.py,18,25,research/TRIGONOMETRY.md,Return J[0]=0 and successive cumulative sums of integer increments.,test_native.py,present in integrated software snapshot; historical gates separate
+profiles,TableProfile.versed,TableProfile.versed(self),src/profiles.py,53,55,research/TRIGONOMETRY.md,"SS 2.22: V[n]=R−J[24−n], including mathematical zero.",test_native.py,present in integrated software snapshot; historical gates separate
+prosody,pattern_count,pattern_count(n),src/prosody.py,13,18,research/PROSODY_MATHEMATICS.md,Double one once per place (including the empty-pattern extension).,test_advanced_math.py,present in integrated software snapshot; historical gates separate
+prosody,uddishta,uddishta(pattern),src/prosody.py,20,27,research/PROSODY_MATHEMATICS.md,One-based row number from L positions; first weight is one.,test_advanced_math.py,present in integrated software snapshot; historical gates separate
+prosody,nashta,"nashta(n, row)",src/prosody.py,29,37,research/PROSODY_MATHEMATICS.md,Recover pattern: even → L/halve; odd → G/add one then halve.,test_advanced_math.py,present in integrated software snapshot; historical gates separate
+prosody,prastara,prastara(n),src/prosody.py,39,46,research/PROSODY_MATHEMATICS.md,Enumerate rows: change first G to L and restore preceding places to G.,test_advanced_math.py,present in integrated software snapshot; historical gates separate
+prosody,lagakriya,lagakriya(n),src/prosody.py,48,53,research/PROSODY_MATHEMATICS.md,Counts for zero to n L places by adjoining G or L to shorter rows.,test_advanced_math.py,present in integrated software snapshot; historical gates separate
+prosody,adhvayoga,adhvayoga(n),src/prosody.py,55,57,research/PROSODY_MATHEMATICS.md,Numerical span from VR 6.9; physical spacing not modeled.,test_advanced_math.py,present in integrated software snapshot; historical gates separate
+recurrence,recurrence_exact,recurrence_exact(count: int=24),src/recurrence.py,13,26,research/TRIGONOMETRY.md,"Return count+1 exact cumulative nodes; count must be integer 1..24.
+
+Output is an experimental sequence rather than a TableProfile; the
+endpoint fails the canonical 3438 contract by design.",test_native.py,present in integrated software snapshot; historical gates separate
+roots,square_root,square_root(n),src/roots.py,52,58,research/ROOT_EXTRACTION.md,"AB 2.4: two-place groups, double the accumulated root, subtract square.
+
+Example square_root(15625).root == 125; invariant n = root² + remainder.
+The selected digit is maximal so remainder < 2*root+1.",test_general_math.py,present in integrated software snapshot; historical gates separate
+roots,cube_root,cube_root(n),src/roots.py,61,68,research/ROOT_EXTRACTION.md,"AB 2.5: three-place groups; subtract 3b²d, 3bd² and d³.
+
+Example cube_root(1953125).root == 125; n = root³ + remainder.
+The remainder is less than (root+1)³-root³. No negative input is
+accepted by this particular magnitude-extraction profile.",test_general_math.py,present in integrated software snapshot; historical gates separate
+series,progression_sum,"progression_sum(first, increment, n)",src/series.py,14,22,research/SERIES.md,"AB 2.19: middle value times count, or half count times endpoints.
+
+The empty-series value 0 is an explicit software extension. Example:
+progression_sum(3,4,5) == 55. Signed increments are representational
+extensions; the source describes accumulated amounts.",test_cycle07.py;test_general_math.py,present in integrated software snapshot; historical gates separate
+series,square_sum,square_sum(n),src/series.py,25,28,research/SERIES.md,AB 2.22: 1²+...+n² = n(n+1)(2n+1)/6.,test_cycle07.py;test_general_math.py,present in integrated software snapshot; historical gates separate
+series,cube_sum,cube_sum(n),src/series.py,31,34,research/SERIES.md,AB 2.22: sum of cubes is square of the sum of the first n integers.,test_cycle07.py;test_general_math.py,present in integrated software snapshot; historical gates separate
+series,pair_product_sum,pair_product_sum(values),src/series.py,37,44,research/SERIES.md,"AB 2.23: half the difference of squared sum and sum of squares.
+
+For values [2,3,4], return 26, the sum of products of distinct pairs.
+The empty/singleton input gives zero by the same identity.",test_cycle07.py;test_general_math.py,present in integrated software snapshot; historical gates separate
+units,rational,rational(value: Number) -> Fraction,src/units.py,28,42,research/SANSKRIT_TRIGONOMETRY.md,"Convert an exact input to Fraction; reject float, bool and nonfinite values.
+
+Raises TypeError for unsupported types and ValueError for invalid strings,
+nonfinite decimals or a zero denominator. Floats must be intentionally
+converted to decimal strings by the calling boundary, not by this library.",,present in integrated software snapshot; historical gates separate
+units,degrees_to_kala,degrees_to_kala(degrees: Number) -> Fraction,src/units.py,45,47,research/SANSKRIT_TRIGONOMETRY.md,SS 1.28: multiply degree-sized भाग by 60; do not wrap the result.,,present in integrated software snapshot; historical gates separate
+units,kala_to_degrees,kala_to_degrees(kala: Number) -> Fraction,src/units.py,50,52,research/SANSKRIT_TRIGONOMETRY.md,"SS 1.28: divide कला by 60, preserving sign and full revolutions.",,present in integrated software snapshot; historical gates separate
+units,normalize_kala,normalize_kala(kala: Number) -> Fraction,src/units.py,55,57,research/SANSKRIT_TRIGONOMETRY.md,"Return the unique cyclic representative in [0, 21600).",,present in integrated software snapshot; historical gates separate
+lilavati_progression_and_solids,progression_count,"progression_count(total, first, increment)",src/lilavati_progression_and_solids.py,15,37,research/lilavati/LILAVATI_CYCLE_08.md,"LIL-128: recover गच्छ from सर्वधन, मुख and positive चय.
+
+Multiply the total by twice the increment; add the square of the
+difference between half the increment and the first term. Extract its
+root, remove the first term, restore half the increment, divide by the
+increment. Return the exact positive integer count. The positive first
+term, increment and total restrictions and integer-result check are
+explicit software domain guards. Constant/decreasing progressions and
+irrational or fractional counts are not supported by this profile.
+Example: progression_count(360, 3, 2) == 18.",test_cycle08.py,present in integrated software snapshot; historical gates separate
+lilavati_progression_and_solids,metre_class_counts,metre_class_counts(positions),src/lilavati_progression_and_solids.py,40,55,research/lilavati/LILAVATI_CYCLE_08.md,"LIL-133–134: सम, अर्धसम and विषम counts in the four-pāda model.
+
+Obtain the गुण-वर्ग result with multiplier 2 for the stated number of
+syllabic positions, using the earlier odd/even operation procedure.
+Let m denote the resulting number of possible pāda patterns. Return
+(m, m*m-m, m**4-m*m). Four equal-length pādas and two alternatives
+per position are the textual model; lexical/metrical validity is not
+tested. Zero positions is excluded from this source profile.
+Example: metre_class_counts(8) == (256,65280,4294901760).",test_cycle08.py,present in integrated software snapshot; historical gates separate
+lilavati_progression_and_solids,right_side_root,"right_side_root(first, second, missing='karna')",src/lilavati_progression_and_solids.py,58,74,research/lilavati/LILAVATI_CYCLE_08.md,"LIL-135–136: भुजा, कोटि, कर्ण from two perpendicular quantities.
+
+With missing='karna', first and second are the two perpendicular legs.
+With missing='koti' or 'bhuja', first is the known leg and second is
+the hypotenuse. All lengths must be positive, with hypotenuse > leg.
+Return the exact positive Karani, even if no rational root exists.
+Does not apply to arbitrary nonperpendicular triangles.",test_cycle08.py,present in integrated software snapshot; historical gates separate
+lilavati_progression_and_solids,pointed_excavation,"pointed_excavation(base_area, depth)",src/lilavati_progression_and_solids.py,77,91,research/lilavati/LILAVATI_CYCLE_08.md,"LIL-217 and 219: सूचीखात = one third of the corresponding समखात.
+
+Input an already calculated mouth area in squared length units and
+depth in the same length unit. Return (uniform prism volume, pointed
+volume). The model assumes a pointed solid with similar parallel
+sections decreasing linearly toward its apex; arbitrary irregular
+excavations cannot be recovered from these two values alone.
+Example: pointed_excavation(144,9) == (1296,432).",test_cycle08.py,present in integrated software snapshot; historical gates separate
+lilavati_progression_and_solids,brick_course_measure,"brick_course_measure(length, width, height, brick_length, brick_width, brick_height, angula_per_hasta=24)",src/lilavati_progression_and_solids.py,94,113,research/lilavati/LILAVATI_CYCLE_08.md,"LIL-220–222: चिति volume, इष्टका volume, number and courses (स्तर).
+
+Construction dimensions are supplied in हस्त; brick dimensions in
+अङ्गुल. Convert each brick dimension before multiplying. Return
+(construction_volume, brick_volume, brick_count, courses), all exact
+fractions. The default 24 comes from LIL-5–8 measurement definitions.
+This is volume-based arithmetic, not an exact tiling or mortar model;
+fractional counts/courses are retained without rounding. Changing the
+conversion factor is an explicit caller-controlled profile extension.
+Example: (8,5,3,18,12,3) -> (120,3/64,2560,24).",test_cycle08.py,present in integrated software snapshot; historical gates separate
+prime_research,modular_power,"modular_power(base, exponent, modulus)",src/prime_research.py,49,57,research/PRIME_NUMBER_RESEARCH.md,"Adapt the LIL-130 operation stack by taking शेष after every operation.
+Requires nonnegative integer exponent, positive integer modulus and integer
+base. Negative bases are reduced to the canonical remainder. For modulus
+one return zero. No claim that modular powering appears in the source verse.",test_prime_research.py,derived research; tested; historical gates separate
+prime_research,residue_evidence,"residue_evidence(n, base=2)",src/prime_research.py,66,94,research/PRIME_NUMBER_RESEARCH.md,"Return a mathematically sufficient composite witness or INCONCLUSIVE.
+For odd n>=3, split n−1 by successive halving into 2^s*d with d odd.
+Form base^d mod n by the derived गुण-वर्ग stack and square residues.
+A nontrivial square root of unity exposes a proper common divisor of
+n and x−1 or x+1. Failure of the terminal power to be unity is another
+composite witness (proof in the dossier); it need not yield a factor.
+Early ±1 is inconclusive, not a prime proof. Modern strong probable-prime
+testing is equivalent as a comparator; not attributed to the source.",test_prime_research.py,derived research; tested; historical gates separate
+prime_research,exact_wheel,exact_wheel(n),src/prime_research.py,115,123,research/PRIME_NUMBER_RESEARCH.md,"Exact factor search using derived 2×3×5 candidate wheel and square bound.
+All primes are proven by exhausting possible divisors through sqrt(n),
+without a floating root. Composite outputs always include a factor.
+Integers less than two are outside the primality experiment domain.",test_prime_research.py,derived research; tested; historical gates separate
+prime_research,exact_hybrid,"exact_hybrid(n, *, recover_factor=False)",src/prime_research.py,126,141,research/PRIME_NUMBER_RESEARCH.md,"Exact hybrid. Small divisors first, then derived base-two residue test.
+If a composite witness gives no factor, optional recover_factor runs the
+exact wheel. Every inconclusive residue result must run the exact wheel;
+thus no bounded or unbounded prime claim depends on probable-prime status.
+Returns method, factor if obtained, trial divisions and modular products.
+Counts exclude gcd remainder steps and loop/control overhead.",test_prime_research.py,derived research; tested; historical gates separate
+prime_research,prime_product_index,prime_product_index(maximum),src/prime_research.py,144,159,research/PRIME_NUMBER_RESEARCH.md,"Construct prefix products of all primes up to floor sqrt(maximum).
+The index is prepared by exact_wheel, not an external prime oracle.
+Entry k contains the product of all primes <= k. This is the project's
+earlier derived exact common-product approach, not a Sanskrit quotation.
+Storage grows with the chosen bound; do not treat it as a scalable
+arbitrary-precision primality algorithm. Return immutable tuple.",test_prime_research.py,derived research; tested; historical gates separate
+prime_research,prime_product_factor_at_bound,"prime_product_factor_at_bound(n, index, bound)",src/prime_research.py,162,182,research/PRIME_NUMBER_RESEARCH.md,"Return None for prime or a proper factor using a complete trusted index.
+Caller supplies exact floor sqrt(n), checked against consecutive squares;
+this is efficient for a consecutive scan. Index must originate from
+prime_product_index and cover the bound. If common divisor equals n,
+find the first prefix whose common divisor exceeds one. Its transition
+introduces exactly one prime, hence gives a proper factor. Binary search
+of the monotone prefix predicate is an editorial algorithm, not a verse.
+A proper returned divisor may be composite; no full prime factorization.",test_prime_research.py,derived research; tested; historical gates separate
+prime_research,prime_product_factor,"prime_product_factor(n, index)",src/prime_research.py,185,192,research/PRIME_NUMBER_RESEARCH.md,"Standalone exact common-product query, using native वर्गमूल for bound.
+Requires an index built by prime_product_index with sufficient coverage.
+Returns None for prime; otherwise a proper divisor (not necessarily prime).",test_prime_research.py,derived research; tested; historical gates separate
+prime_factor_constructions,build_candidate_tree,build_candidate_tree(maximum),src/prime_factor_constructions.py,28,49,research/PRIME_FACTOR_CONSTRUCTIONS.md,"Build a 2/3/5-screened product tree, excluding 2,3,5 themselves.
+
+Small factors are handled separately on query. For any composite n<=maximum,
+its least prime factor is either 2,3,5 or one of these candidate leaves.
+Composite leaves are deliberately retained; no prime generation is used.
+A one-only tree represents an empty candidate row. Native digit-wise root
+supplies the bound. Storage is smaller than keeping every growing prefix,
+but still scales with the bound; not a scalable arbitrary-size prime oracle.",test_prime_factor_constructions.py,implemented; derived not historical
+prime_factor_constructions,tree_factor,"tree_factor(n, tree, *, least=False)",src/prime_factor_constructions.py,52,76,research/PRIME_FACTOR_CONSTRUCTIONS.md,"None for prime, otherwise a proper divisor, for 2<=n<=tree.maximum.
+
+When least=True always return the smallest prime factor. Default may
+return a composite proper divisor. Use fixed root product for all queries,
+independent of n's individual root. If gcd equals n, descend to the first
+nonunit leaf, which must be prime: its smaller prime factors would have
+already occurred otherwise. If that leaf equals n, n is prime. This also
+handles primes at or below the global bound without a false rejection.
+A trusted, complete tree built by build_candidate_tree is required.",test_prime_factor_constructions.py,implemented; derived not historical
+prime_factor_constructions,tree_factorization,"tree_factorization(n, tree)",src/prime_factor_constructions.py,79,93,research/PRIME_FACTOR_CONSTRUCTIONS.md,"Return the sorted complete prime factorization, preserving multiplicity.
+
+Recursively divide by exact factors; no probable-prime leaves. Use the
+same trusted tree to classify every smaller cofactor. Iterative stack
+avoids recursion limits. E.g. 341 -> (11,31).",test_prime_factor_constructions.py,implemented; derived not historical
+prime_factor_constructions,selection_failure,"selection_failure(n, tree)",src/prime_factor_constructions.py,96,106,research/PRIME_FACTOR_CONSTRUCTIONS.md,"Derived shortcut for first nondivisible selection count C(n,k).
+
+The first k<=floor sqrt(n) with n not dividing C(n,k) is the least prime
+factor p, and C(n,p) mod n = n/p. Return (p,n//p), or None for prime.
+This computes the consequence without constructing huge coefficients.
+It reuses exact least-factor search, so is NOT an independent faster
+primality algorithm. The derivation is documented in the dossier.",test_prime_factor_constructions.py,implemented; derived not historical
+prime_factor_constructions,near_square_factor,"near_square_factor(n, span=64)",src/prime_factor_constructions.py,111,135,research/PRIME_FACTOR_CONSTRUCTIONS.md,"AB 2.24-derived difference-of-squares search in a bounded interval.
+
+Search a from ceil sqrt(n) to ceil sqrt(n)+span-1, using only the parity
+compatible with odd n and three necessary square-residue filters.
+Returns (proper factor or None, candidate checks, exact root checks).
+Even n>2 returns 2. Failure is INCONCLUSIVE, not a primality proof.
+Trivial factor 1 is excluded. Filters are derived optimizations.",test_prime_factor_constructions.py,implemented; derived not historical
+prime_factor_constructions,cyclic_factor_evidence,"cyclic_factor_evidence(n, max_steps=100)",src/prime_factor_constructions.py,138,155,research/PRIME_FACTOR_CONSTRUCTIONS.md,"Compare completed वर्गप्रकृति unit solution with intermediate states.
+
+Return (final factor, any state factor, state count, final x bit length,
+composed_negative_one). For each exact state x²−ny²=k, common divisors
+of x or |k| with n can yield proper factors. The final unit solution
+gives common divisors of x−1 and x+1. All factors are independently
+checked. Existing solver runs fully first; this is postprocessing, not
+an early-stop speed claim. Solver errors propagate; missing factors
+are inconclusive. Squares and invalid inputs are rejected by solver.",test_prime_factor_constructions.py,implemented; derived not historical
+prime_square_screen,square_table,square_table(limit),src/prime_square_screen.py,13,19,research/PRIME_SQUARE_BLOCKS.md,Ascending squares and inverse map via (k+1)^2-k^2=2k+1.,test_prime_square_screen.py,derived mathematical research; no historical gate promotion
+prime_square_screen,build_square_screen,"build_square_screen(maximum, span=4)",src/prime_square_screen.py,33,41,research/PRIME_SQUARE_BLOCKS.md,"Prepare trusted candidate tree and odd-increment square table.
+Table covers n<=maximum and all a²-n for span positions from ceil sqrt(n).
+span is a nonnegative count of consecutive positions, not a time budget.",test_prime_square_screen.py,derived mathematical research; no historical gate promotion
+prime_square_screen,screened_factor,"screened_factor(n, prepared, mode='square')",src/prime_square_screen.py,43,70,research/PRIME_SQUARE_BLOCKS.md,"Exact proper divisor or None for prime, within prepared range.
+Modes: wheel (2/3/5 lookup only), square (table), residue_square
+(mod120 gate), difference (bounded square difference then tree).
+A failed square/difference screen NEVER establishes primality.",test_prime_square_screen.py,derived mathematical research; no historical gate promotion
+prime_square_screen,square_residue_classes,square_residue_classes(modulus),src/prime_square_screen.py,72,75,research/PRIME_SQUARE_BLOCKS.md,"Square residues of numbers coprime to 30, for multiples of 30.",test_prime_square_screen.py,derived mathematical research; no historical gate promotion
+prime_square_screen,build_square_block_tree,build_square_block_tree(maximum),src/prime_square_screen.py,87,109,research/PRIME_SQUARE_BLOCKS.md,"Full block via four square differences, not eight candidate leaves.
+(x²−196)(x²−64)(x²−16)(x²−4), x=30k+15.
+Only the partial last block enumerates its <=8 residues. One is neutral.
+No prime list, no overshoot beyond native floor sqrt(maximum).",test_prime_square_screen.py,derived mathematical research; no historical gate promotion
+prime_square_screen,square_block_factor,"square_block_factor(n, tree, *, least=False)",src/prime_square_screen.py,111,131,research/PRIME_SQUARE_BLOCKS.md,"Exact classification and proper factor recovery; optional least prime factor.
+First shared block and first shared candidate within it give the least
+prime factor. Fixed products may include n itself if n is a small prime.",test_prime_square_screen.py,derived mathematical research; no historical gate promotion
+prime_group_products,group_offset_squares,group_offset_squares(blocks),src/prime_group_products.py,11,18,research/PRIME_GROUP_PRODUCTS.md,"Pair the 8*blocks candidates about the centre of 30*blocks integers.
+Return squares of positive distances from that centre; 4*blocks terms.
+Block count is a positive integer. Offsets are reusable across all groups.",test_prime_group_products.py,present in integrated software snapshot; historical gates separate
+prime_group_products,group_polynomial,group_polynomial(blocks),src/prime_group_products.py,21,31,research/PRIME_GROUP_PRODUCTS.md,"Coefficients (constant first) of product(q-offset²), by successive
+multiplication of linear factors. Derived exact polynomial, degree 4m.
+No prime table or intermediate 30-block products needed.",test_prime_group_products.py,present in integrated software snapshot; historical gates separate
+prime_group_products,group_product,"group_product(start_block, blocks, method='paired')",src/prime_group_products.py,34,50,research/PRIME_GROUP_PRODUCTS.md,"Product of all coprime-to-30 candidates in m complete consecutive
+blocks starting at block k, including neutral 1. k>=0, m>=1.
+Paired: product of 4m square differences. Horner: reusable polynomial
+evaluated at the centre square. Both are derived representations.",test_prime_group_products.py,present in integrated software snapshot; historical gates separate
+prime_group_products,group_product_row,"group_product_row(blocks, count, method='paired')",src/prime_group_products.py,53,87,research/PRIME_GROUP_PRODUCTS.md,"Return count complete consecutive grouped products from block zero.
+Each group contains m 30-blocks. The paired and Horner methods reuse
+offsets/coefficients and update the centre square by an arithmetic
+difference. 'differences' uses a degree-8m finite-difference row:
+initial 8m+1 polynomial samples, then additions only per new group.
+For short rows, only required samples are computed. No asymptotic
+sublinear product construction is asserted; exact output grows rapidly.",test_prime_group_products.py,present in integrated software snapshot; historical gates separate
+prime_group_products,build_group_product_tree,"build_group_product_tree(maximum, blocks=4, method='paired')",src/prime_group_products.py,99,123,research/PRIME_GROUP_PRODUCTS.md,"Construct exact grouped tree covering candidates <= floor sqrt(maximum).
+Full groups are computed directly, without individual 30-block products.
+A final partial group is built from complete 30-blocks and clipped residues;
+neutral padding never introduces a divisor. No known prime list required.",test_prime_group_products.py,present in integrated software snapshot; historical gates separate
+prime_group_products,grouped_factor,"grouped_factor(n, tree, *, least=False)",src/prime_group_products.py,126,150,research/PRIME_GROUP_PRODUCTS.md,"None for prime or an exact proper divisor. For a trusted complete
+grouped tree, first nonunit group then first dividing candidate returns
+least prime factor. Direct division at leaf is an editorial optimization:
+the smallest prime dividing n occurs before every composite multiple of it.
+A fixed tree may contain n itself; only return None on that leaf if no
+smaller divisor is found. No residue-only prime claim is made.",test_prime_group_products.py,present in integrated software snapshot; historical gates separate
+prime_modular_products,modular_group_product,"modular_group_product(start_block, blocks, modulus)",src/prime_modular_products.py,39,52,research/PRIME_MODULAR_PRODUCTS.md,"Return G_m(k) mod N from 4m paired factors; never form G_m(k).
+
+All inputs integers: k>=0, m>=1, N>=2. Reduce centre and offset
+differences before accumulation; every product of residues is <N².
+Cached offset squares depend on the group width, not on N or its primes.
+A zero residue is a valid exact result, not an error or a prime result.
+Example: modular_group_product(0, 1, 77) == 0.",test_prime_modular_products.py,derived mathematical research; historical gates unchanged
+prime_modular_products,modular_group_row,"modular_group_row(start_block, blocks, count, modulus)",src/prime_modular_products.py,55,70,research/PRIME_MODULAR_PRODUCTS.md,"Yield residues of consecutive nonoverlapping complete groups.
+
+Update centre square by श्रेढी: q' = q+2hx+h² (mod N), x'=x+h
+(mod N), h=30m. Each emitted value equals the Cycle 12 exact group
+product reduced modulo N. No full product row is stored.",test_prime_modular_products.py,derived mathematical research; historical gates unchanged
+prime_modular_products,modular_group_row_differences,"modular_group_row_differences(start_block, blocks, count, modulus)",src/prime_modular_products.py,73,91,research/PRIME_MODULAR_PRODUCTS.md,"Yield the same group residues using Cycle 12 finite differences.
+
+Initialize at most 8m+1 samples modulo N, then update by additions
+and remainders. Works over composite N as well: uses no modular
+division. State contains O(m) residues, not unreduced group values.
+When count is short, the initialization alone suffices.",test_prime_modular_products.py,derived mathematical research; historical gates unchanged
+prime_modular_products,modular_interval_product,"modular_interval_product(bound, modulus, blocks=8)",src/prime_modular_products.py,94,115,research/PRIME_MODULAR_PRODUCTS.md,"Product modulo N of all coprime-to-30 candidates <= bound.
+
+Complete groups use paired products and the final incomplete group
+is clipped explicitly. The integer 1 is neutral. No 2,3,5 factors
+included. The accumulator may be zero; no need to multiply further.
+This is a linear coverage procedure, not a sublinear factorial formula.",test_prime_modular_products.py,derived mathematical research; historical gates unchanged
+prime_modular_products,streaming_factor,"streaming_factor(n, blocks=8, batch_groups=1, *, least=False)",src/prime_modular_products.py,127,165,research/PRIME_MODULAR_PRODUCTS.md,"Exact prime classification (None) or a proper divisor, no prepared tree.
+
+Check 2,3,5; use native floor sqrt(n), and return root of a square
+immediately unless least=True. Visit only complete groups contained in
+[1, floor sqrt(n)], and clip the final group. Accumulate up to
+batch_groups group residues before a common-divisor check. If nonunit,
+return a proper gcd (unless least=True); if gcd=n or least requested,
+replay the implicated interval with direct division. Ascending traversal
+guarantees the first dividing candidate is the least prime factor.
+No full integer group or interval product, nor prime table is constructed.
+Example: streaming_factor(77) == 7 (or another proper divisor by contract).
+Worst-case visits O(sqrt(n)) candidates; not a new historical algorithm.",test_prime_modular_products.py,derived mathematical research; historical gates unchanged
+prime_multipoint_products,polynomial_values,"polynomial_values(coefficients, points, modulus)",src/prime_multipoint_products.py,94,108,research/PRIME_MULTIPOINT_PRODUCTS.md,"Evaluate a polynomial (constant coefficient first) at many points.
+
+Build a tree of monic products (X-point), pass remainders down the tree.
+Valid for integer modulus >=2 even when points repeat or differences are
+nonunits. Empty point set returns empty tuple. Uses exact convolution;
+no floating transforms, field-only interpolation, or modular division.",test_prime_multipoint_products.py,derived computational research; no historical gate changes
+prime_multipoint_products,balanced_group_blocks,balanced_group_blocks(bound),src/prime_multipoint_products.py,111,118,research/PRIME_MULTIPOINT_PRODUCTS.md,"Choose m near sqrt((B+1)/120), balancing 4m degree and B/(30m) points.
+
+A planning heuristic derived from Cycle 12 dimensions, not a guarantee
+of fastest wall-clock time. Uses the existing exact integer root.",test_prime_multipoint_products.py,derived computational research; no historical gate changes
+prime_multipoint_products,shared_group_residues,"shared_group_residues(start_block, blocks, count, modulus)",src/prime_multipoint_products.py,121,138,research/PRIME_MULTIPOINT_PRODUCTS.md,"Evaluate G_m(k+j*m) mod N for j=0..count-1 using ONE polynomial.
+
+Construct degree-4m polynomial ∏(Q-d²); evaluate at each centre square
+using the monic remainder tree. No direct 4m-factor scan per point.
+Returns the complete group residues in ascending interval order.",test_prime_multipoint_products.py,derived computational research; no historical gate changes
+prime_multipoint_products,shared_interval_product,"shared_interval_product(bound, modulus, blocks=None)",src/prime_multipoint_products.py,151,163,research/PRIME_MULTIPOINT_PRODUCTS.md,"Product of all coprime-to-30 candidates <= bound, reduced modulo N.
+
+Full groups evaluated together; a final clipped tail is scanned directly.
+Default width balances degree and point count. Correct for any N>=2,
+any bound>=0 and any positive group width; no prime table required.",test_prime_multipoint_products.py,derived computational research; no historical gate changes
+prime_multipoint_products,shared_factor,"shared_factor(n, blocks=None, *, least=False)",src/prime_multipoint_products.py,166,190,research/PRIME_MULTIPOINT_PRODUCTS.md,"Exact standalone proper factor (None for prime), no prime list.
+
+Screen 2,3,5, then perfect squares (unless least=True). Evaluate all
+complete groups via one shared polynomial; inspect gcds in ascending
+order. Replay a nonunit group if gcd=n or least requested. Clip tail
+exactly at floor sqrt(n). The default balanced group size reduces the
+number of separately generated offsets and centre points to O(n^1/4),
+but polynomial arithmetic has its own nonconstant cost. No claim of
+constant-time primality or universal performance superiority.",test_prime_multipoint_products.py,derived computational research; no historical gate changes
+prime_multipoint_products,adaptive_shared_factor,"adaptive_shared_factor(n, *, least=False, cutoff_bound=100000)",src/prime_multipoint_products.py,193,222,research/PRIME_MULTIPOINT_PRODUCTS.md,"Combine early native screens, streaming for small bounds and shared evaluation.
+
+For non-least requests, test four consecutive square-difference positions
+starting at ceil sqrt(n). Check one initial 30-block group of eight blocks
+before shared evaluation. With least=True, skip square/difference exits
+and preserve the first dividing candidate. Threshold is an empirical
+policy, not a source rule or universally optimal crossover. The shared
+evaluator repeats the first group if the inexpensive precheck is clean.",test_prime_multipoint_products.py,derived computational research; no historical gate changes
+prime_combined_resultant,polynomial_resultant,"polynomial_resultant(a, b, modulus)",src/prime_combined_resultant.py,31,78,research/PRIME_COMBINED_RESULTANT.md,"Compute Res(A,B) mod N, or return a proper factor of N.
+
+Constant-first coefficient lists. For nonzero A,B of degrees a,b,
+R=A rem B (degree r), Res(A,B)=(-1)^(ab)lc(B)^(a-r)Res(B,R).
+Use kuttaka to invert lc(B) only after mutual division proves it a unit.
+If gcd(lc(B),N)>1, it is a proper factor (lc(B) is reduced and nonzero).
+If the remainder is zero for nonconstant B, the resultant is zero.
+The residue is exact even for composite N if all required inversions
+exist. Returns an explicit factor instead of a residue otherwise.
+This is a derived Euclidean resultant, not a historical Sanskrit rule.",test_prime_combined_resultant.py,derived experimental software; historical gates separate
+prime_combined_resultant,combined_group_product,"combined_group_product(start_block, blocks, count, modulus)",src/prime_combined_resultant.py,81,98,research/PRIME_COMBINED_RESULTANT.md,"Return the complete-group product via Res(H,F), or a proper factor.
+
+H=product(Q-Q_j) monic; F=product(Q-d²). Both are monic even modulo
+composite N, so their degrees cannot change at construction. The
+resultant equals product(F(Q_j)), including repeated roots. No separate
+F(Q_j) list is produced. A nonunit in the Euclidean recurrence is already
+a valid compositeness witness. Empty group collection has product 1.",test_prime_combined_resultant.py,derived experimental software; historical gates separate
+prime_combined_resultant,aggregate_shared_factor,"aggregate_shared_factor(n, blocks=None, *, least=False)",src/prime_combined_resultant.py,101,123,research/PRIME_COMBINED_RESULTANT.md,"Cycle 14 evaluation with ONE aggregate gcd before group localization.
+
+Residues are still produced separately; combine them and the exact tail
+modulo n. If gcd=1, prime; if proper gcd and least=False, return it.
+Otherwise localize first nonunit group; gcd=n is never returned as a factor.
+No prime table and no candidates past floor sqrt(n). This control tests
+whether aggregation alone is useful, distinct from the resultant method.",test_prime_combined_resultant.py,derived experimental software; historical gates separate
+prime_combined_resultant,resultant_factor,"resultant_factor(n, blocks=None, *, least=False)",src/prime_combined_resultant.py,126,146,research/PRIME_COMBINED_RESULTANT.md,"Exact factor/None via combined resultant, with safe localization.
+
+Screen 2/3/5, squares; full group resultant and clipped tail. If a
+proper factor is revealed by a nonunit or the final gcd, return it.
+When gcd=n or least requested, use the existing exact shared evaluator
+to locate the first divisor. For primes no per-group residues produced.",test_prime_combined_resultant.py,derived experimental software; historical gates separate
+prime_classification,is_prime_bounded,is_prime_bounded(n),src/prime_classification.py,35,56,research/PRIME_CLASSIFICATION.md,"Exact Boolean classification for integers n < EXACT_LIMIT.
+
+Reject unsupported larger inputs. For small n, exploit smaller established
+bounds; use seven published bases below 2**64, then 12 or 13 prime bases.
+This is the modern profile, not a historical Sanskrit algorithm.",test_prime_classification.py,modern profile; separate from historical Sanskrit rules
+prime_classification,odd_prime_flags,odd_prime_flags(limit),src/prime_classification.py,59,73,research/PRIME_CLASSIFICATION.md,"Exact odd-only sieve. Index i represents 2*i+1; 2 handled separately.
+
+Returns bytearray of (limit+1)//2 entries; 1 is marked nonprime.
+O(limit) storage in bytes with exact slice marking; modern batch profile.",test_prime_classification.py,modern profile; separate from historical Sanskrit rules
+prime_classification,primes_through,primes_through(limit),src/prime_classification.py,76,81,research/PRIME_CLASSIFICATION.md,"Return iterator over primes <= limit; exact sieve, no prior prime list.",test_prime_classification.py,modern profile; separate from historical Sanskrit rules
+prime_classification,verify_pocklington,verify_pocklington(cert),src/prime_classification.py,93,112,research/PRIME_CLASSIFICATION.md,"Verify F | n-1, F²>n, exact q primes and the Pocklington congruences.
+
+No trust in the generator is needed. Factor primes are proven by the
+published bounded profile, not merely probable-prime tests.",test_prime_classification.py,modern profile; separate from historical Sanskrit rules
+prime_classification,pocklington_certificate,"pocklington_certificate(n, trial_limit=100000, witness_limit=64)",src/prime_classification.py,115,142,research/PRIME_CLASSIFICATION.md,"Attempt proof using small factors of n-1 and an exact bounded cofactor.
+
+Factoring n-1 is optional proof preparation, not factoring the input n.
+Return certificate or None (inconclusive). No claim of universal success.",test_prime_classification.py,modern profile; separate from historical Sanskrit rules
+prime_classification,mersenne_is_prime,mersenne_is_prime(exponent),src/prime_classification.py,145,156,research/PRIME_CLASSIFICATION.md,"Exact Lucas–Lehmer test for 2**p-1 with a proven prime exponent.
+
+For composite p the Mersenne number is composite. Exponents must lie
+within the bounded profile and be computationally feasible for caller.",test_prime_classification.py,modern profile; separate from historical Sanskrit rules
+prime_classification,classify_prime,"classify_prime(n, *, trial_limit=100000, exact_fallback=False)",src/prime_classification.py,166,183,research/PRIME_CLASSIFICATION.md,"Primality-only dispatcher. Beyond finite MR bounds use proof or unknown.
+
+Passing 13 fixed bases beyond their bound is not a proof or a quantified
+random-error test. Explicit exact_fallback invokes Cycle 14, potentially
+extremely expensive; default never does this silently.",test_prime_classification.py,modern profile; separate from historical Sanskrit rules
+prime_classification,shared_is_prime,shared_is_prime(n),src/prime_classification.py,186,199,research/PRIME_CLASSIFICATION.md,"Cycle 14 criterion, classification only: no composite-factor localization.
+
+Retains the exact divisor boundary and shared product construction. The
+use of stdlib gcd is an explicit software accelerator in this new profile.",test_prime_classification.py,modern profile; separate from historical Sanskrit rules
+prime_proofs,segmented_prime_flags,"segmented_prime_flags(start, stop, *, segment_odds=32768)",src/prime_proofs.py,13,39,research/PRIME_PROOFS.md,"Yield (first odd, bytearray flags) for odd numbers in inclusive range.
+
+Each segment marks multiples of base primes through sqrt(stop). The prime
+2 is not represented; use segmented_primes for enumeration. Memory is
+O(sqrt(stop) + segment_odds) including the base sieve and prime table.
+Negative/zero positions are not emitted. No fixed upper bound beyond
+available memory and time; a huge stop may be impractical.",test_prime_proofs.py,modern profile; separate from historical Sanskrit rules
+prime_proofs,segmented_primes,"segmented_primes(start, stop, *, segment_odds=32768)",src/prime_proofs.py,42,49,research/PRIME_PROOFS.md,"Yield all primes in the inclusive range, without a full-range bitmap.",test_prime_proofs.py,modern profile; separate from historical Sanskrit rules
+prime_proofs,segmented_prime_count,"segmented_prime_count(start, stop, *, segment_odds=32768)",src/prime_proofs.py,52,54,research/PRIME_PROOFS.md,Count primes in inclusive range using bounded odd-segment buffers.,test_prime_proofs.py,modern profile; separate from historical Sanskrit rules
+prime_proofs,verify_recursive_certificate,verify_recursive_certificate(cert),src/prime_proofs.py,81,99,research/PRIME_PROOFS.md,"Verify all recursive proof nodes; reject malformed factors/witnesses.
+
+Accept the cubic bound only if the corresponding quadratic cannot have
+positive integral roots. This is a BLS-style refinement derived in the
+dossier. No assumption about the primality of an unverified cofactor.",test_prime_proofs.py,modern profile; separate from historical Sanskrit rules
+prime_proofs,recursive_prime_certificate,"recursive_prime_certificate(n, *, trial_limit=10000, rho_steps=100000, witness_limit=64, max_depth=16)",src/prime_proofs.py,117,171,research/PRIME_PROOFS.md,"Attempt a recursive n-1 proof, with cubic-bound refinement.
+
+Factor preparation strips small primes then uses a bounded rho search
+if necessary. An above-bound probable prime factor is accepted only
+after its own verified certificate. Return None on any exhausted route;
+not a compositeness conclusion. Global rho step budget; trial and
+witness limits apply per node. Known small prime factors are reused.",test_prime_proofs.py,modern profile; separate from historical Sanskrit rules
+prime_proofs,classify_prime_extended,"classify_prime_extended(n, **proof_options)",src/prime_proofs.py,174,188,research/PRIME_PROOFS.md,"Return (status, method, certificate), exact or explicitly inconclusive.
+
+Published bounded classifier and special Mersenne route are unchanged.
+A failed strong witness proves compositeness. Passing the screen alone
+above the bound never proves prime. Proof attempts are resource-bounded.",test_prime_proofs.py,modern profile; separate from historical Sanskrit rules
+prime_proofs,extend_certified_prime,"extend_certified_prime(parent, digits, *, max_candidates=10000, witness_limit=64)",src/prime_proofs.py,191,216,research/PRIME_PROOFS.md,"Construct a certified prime of a requested decimal length from a proof.
+
+Search n=2*k*q+1, q=parent.n, starting at the requested lower bound.
+This is a structured prime generator, NOT a proof for arbitrary input
+primes or a uniform random/cryptographic prime generator. Require q^2
+larger than the full decimal interval for the square-bound certificate.
+Return None if the finite search budget is exhausted. The parent proof
+is verified before use and every returned certificate is reverified.",test_prime_proofs.py,modern profile; separate from historical Sanskrit rules
+prime_native_backend,NativePrimeBackend.derived_is_prime,"derived_is_prime(self, n)",src/prime_native_backend.py,38,40,research/PRIME_NATIVE_GMP_COMPARISON.md,"Cycle 14 with GMP packed polynomial multiplication, n < 2**64.",test_prime_native_backend.py,optional compiled backend; build explicitly
+prime_native_backend,NativePrimeBackend.modern_is_prime,"modern_is_prime(self, n)",src/prime_native_backend.py,42,44,research/PRIME_NATIVE_GMP_COMPARISON.md,"Deterministic bounded MR, n < MR_LIMIT (exclusive).",test_prime_native_backend.py,optional compiled backend; build explicitly
+prime_dual_certificates,quadratic_power,"quadratic_power(pair, exponent, D, n)",src/prime_dual_certificates.py,14,22,research/PRIME_DUAL_CERTIFICATES.md,"Power of x+y sqrt(D) in Z/nZ[T]/(T²-D), by pair composition.",test_prime_dual_certificates.py,optional modern/derived proof profile
+prime_dual_certificates,jacobi,"jacobi(a, n)",src/prime_dual_certificates.py,25,36,research/PRIME_DUAL_CERTIFICATES.md,"Jacobi symbol, used for witness selection only, not a proof.",test_prime_dual_certificates.py,optional modern/derived proof profile
+prime_dual_certificates,residue_classes,"residue_classes(fminus, fplus)",src/prime_dual_certificates.py,39,48,research/PRIME_DUAL_CERTIFICATES.md,"Return modulus and residues compatible with p=1 mod F-, p=±1 mod F+.",test_prime_dual_certificates.py,optional modern/derived proof profile
+prime_dual_certificates,excluded_divisor_classes,"excluded_divisor_classes(n, fminus, fplus, max_checks=64)",src/prime_dual_certificates.py,51,66,research/PRIME_DUAL_CERTIFICATES.md,"Exact exclusion, or False if a possible divisor or budget remains.
+
+No assumption that a tested residue representative is prime. The
+order witnesses must establish the classes before using this result.",test_prime_dual_certificates.py,optional modern/derived proof profile
+prime_dual_certificates,verify_dual_certificate,verify_dual_certificate(cert),src/prime_dual_certificates.py,83,111,research/PRIME_DUAL_CERTIFICATES.md,Independent exact verifier; reject incomplete witness/coverage data.,test_prime_dual_certificates.py,optional modern/derived proof profile
+prime_dual_certificates,dual_prime_certificate,"dual_prime_certificate(n, *, trial_limit=10000, rho_steps=100000, child_steps=20000, max_checks=64, witness_limit=64)",src/prime_dual_certificates.py,134,166,research/PRIME_DUAL_CERTIFICATES.md,"Attempt both-sided proof, bounded factor preparation of n±1.
+
+Same D for every plus witness; separate witnesses for each q permitted.
+None means inconclusive. Not a general arbitrary-size proof engine.",test_prime_dual_certificates.py,optional modern/derived proof profile
+prime_trace_certificates,quadratic_trace,"quadratic_trace(t, exponent, n)",src/prime_trace_certificates.py,17,29,research/PRIME_TRACE_CERTIFICATES.md,"V_0=2, V_1=t, V_(k+1)=t V_k−V_(k−1), via binary doubling.
+
+Works over any integer modulus >=2, including composites. No inversions.
+Two modular products per bit, maintaining the consecutive pair V_k,V_k+1.",test_prime_trace_certificates.py,modern profile; verified within documented domain
+prime_trace_certificates,plus_order_trace,"plus_order_trace(n, D, q, x, y)",src/prime_trace_certificates.py,32,42,research/PRIME_TRACE_CERTIFICATES.md,"Check norm-one order witness per prime divisor of odd n.
+
+q primality and q**e divisibility are separate certificate conditions.
+Trace 2 mod p implies alpha=1 mod p in the quadratic algebra, because
+p is odd, D is a unit and x^2-D*y^2=1. No primality conclusion alone.",test_prime_trace_certificates.py,modern profile; verified within documented domain
+prime_trace_certificates,NativeTraceBackend.trace,"NativeTraceBackend.trace(self, t, exponent, n)",src/prime_trace_certificates.py,53,59,research/PRIME_TRACE_CERTIFICATES.md,Exact GMP trace with the same domain as quadratic_trace.,test_prime_trace_certificates.py,modern profile; verified within documented domain
+prime_trace_certificates,NativeTraceBackend.pair_trace,"NativeTraceBackend.pair_trace(self, x, y, D, exponent, n)",src/prime_trace_certificates.py,61,67,research/PRIME_TRACE_CERTIFICATES.md,GMP full quadratic-pair control; return twice its first coordinate.,test_prime_trace_certificates.py,modern profile; verified within documented domain
+prime_trace_certificates,NativeTraceBackend.plus_order,"NativeTraceBackend.plus_order(self, n, D, q, x, y)",src/prime_trace_certificates.py,69,72,research/PRIME_TRACE_CERTIFICATES.md,"Check a PLUS witness with GMP, not the primality of n or q.",test_prime_trace_certificates.py,modern profile; verified within documented domain
+prime_trace_certificates,verify_trace_certificate,"verify_trace_certificate(cert, *, plus_check=plus_order_trace)",src/prime_trace_certificates.py,75,104,research/PRIME_TRACE_CERTIFICATES.md,"Exact dual certificate verification using trace order conditions.
+
+Child proofs use the unchanged recursive verifier. The trace test may
+accept additional valid order witnesses compared with full pair equality
+mod n, but still proves every required order modulo each prime divisor.
+plus_check is a trusted arithmetic implementation, not untrusted input.",test_prime_trace_certificates.py,modern profile; verified within documented domain
+prime_trace_certificates,PreparationBudget.step,"PreparationBudget.step(self, x, c, n)",src/prime_trace_certificates.py,116,119,research/PRIME_TRACE_CERTIFICATES.md,,test_prime_trace_certificates.py,modern profile; verified within documented domain
+prime_trace_certificates,bounded_rho,"bounded_rho(n, budget, *, batched=True, batch=64)",src/prime_trace_certificates.py,122,156,research/PRIME_TRACE_CERTIFICATES.md,"Floyd control or Brent batched-GCD rho, same evaluation budget.
+
+Return a proper factor or None. Used only to prepare n±1 proof evidence.
+This is established modern factor preparation, not a new theorem.",test_prime_trace_certificates.py,modern profile; verified within documented domain
+prime_trace_certificates,shared_budget_certificate,"shared_budget_certificate(n, *, rho_evaluations=300000, trial_limit=10000, dual=True, batched=True, max_checks=64, witness_limit=64, max_depth=16, plus_check=plus_order_trace)",src/prime_trace_certificates.py,159,229,research/PRIME_TRACE_CERTIFICATES.md,"Attempt single/dual certificate with one global rho-evaluation budget.
+
+All child factor preparation uses the same counter; two-sided allocation
+starts with half for n-1 (unused capacity is returned), then n+1. The
+single-sided route can spend all evaluations on n-1. Trial and witness
+work is separately measured/limited per node, so equal rho counts are not
+identical total work. Return (certificate or None, measured preparation).",test_prime_trace_certificates.py,modern profile; verified within documented domain
+prime_elliptic_certificates,elliptic_add,"elliptic_add(P, Q, A, n)",src/prime_elliptic_certificates.py,35,53,research/PRIME_ELLIPTIC_CERTIFICATES.md,"Affine addition with invertible denominator; None denotes infinity.
+
+Nonunit denominators raise ValueError instead of assuming a field.
+Callers must supply points of the same nonsingular short Weierstrass curve.
+Every successful operation commutes with reduction modulo each prime p|n.",test_prime_elliptic_certificates.py,modern restricted CM proof profile; historical gates separate
+prime_elliptic_certificates,elliptic_mul,"elliptic_mul(k, P, A, n)",src/prime_elliptic_certificates.py,56,63,research/PRIME_ELLIPTIC_CERTIFICATES.md,Binary point multiplication; preserves unit-denominator guard.,test_prime_elliptic_certificates.py,modern restricted CM proof profile; historical gates separate
+prime_elliptic_certificates,elliptic_order_bound,elliptic_order_bound(n),src/prime_elliptic_certificates.py,66,70,research/PRIME_ELLIPTIC_CERTIFICATES.md,"Conservative integer upper bound on (n^(1/4)+1)^2, no floats.",test_prime_elliptic_certificates.py,modern restricted CM proof profile; historical gates separate
+prime_elliptic_certificates,verify_elliptic_certificate,verify_elliptic_certificate(c),src/prime_elliptic_certificates.py,73,90,research/PRIME_ELLIPTIC_CERTIFICATES.md,"Exact certificate verifier, independent of CM/order search.
+
+Affine finite point stays finite modulo every divisor. If qP=O with
+certified prime q above the bound, every prime divisor p of n has
+curve group order >=q. Hasse excludes p<=sqrt(n), so n is prime.
+Nonunit denominator, malformed record or unsupported child rejects.",test_prime_elliptic_certificates.py,modern restricted CM proof profile; historical gates separate
+prime_elliptic_certificates,cm_candidate_orders,"cm_candidate_orders(n, D)",src/prime_elliptic_certificates.py,117,153,research/PRIME_ELLIPTIC_CERTIFICATES.md,"Candidate orders under primality assumption from norm equations.
+
+For D=-4,-8 solve a²+|D|/4*b²=n; odd D solve t²+|D|v²=4n.
+Cornacchia Euclidean reduction; check each integer representation.
+D=-3 and -4 include the extra unit twists. No order is trusted by verifier.",test_prime_elliptic_certificates.py,modern restricted CM proof profile; historical gates separate
+prime_elliptic_certificates,cm_prime_certificate,"cm_prime_certificate(n, *, trial_limit=10000, max_nodes=128, max_depth=40, point_limit=12)",src/prime_elliptic_certificates.py,175,220,research/PRIME_ELLIPTIC_CERTIFICATES.md,"Restricted CM search with trial division only for candidate orders.
+
+Return (certificate, counters), or (None, counters) on failed/exhausted
+search. For each norm equation try candidate orders, strip small primes,
+and use the remaining probable prime q only if recursively proved. No
+factoring of n±1 required; no full CM polynomial database, no rho or ECM.
+Bounded search is not a universal decision procedure. For n within the
+published leaf bound this interface returns None (use bounded classifier).",test_prime_elliptic_certificates.py,modern restricted CM proof profile; historical gates separate
+prime_expanded_elliptic,ProjectiveBackend.mul,"ProjectiveBackend.mul(self, k, P, A, n)",src/prime_expanded_elliptic.py,52,53,research/PRIME_EXPANDED_ELLIPTIC.md,,test_prime_expanded_elliptic.py,modern search only; independent proof required
+prime_expanded_elliptic,ProjectiveBackend.affine_mul,"ProjectiveBackend.affine_mul(self, k, P, A, n)",src/prime_expanded_elliptic.py,54,56,research/PRIME_EXPANDED_ELLIPTIC.md,"Same GMP arithmetic affine benchmark control, not proof API.",test_prime_expanded_elliptic.py,modern search only; independent proof required
+prime_expanded_elliptic,expanded_orders,"expanded_orders(n, D)",src/prime_expanded_elliptic.py,67,88,research/PRIME_EXPANDED_ELLIPTIC.md,"Proposed CM orders from a norm equation, not a trusted curve order.",test_prime_expanded_elliptic.py,modern search only; independent proof required
+prime_expanded_elliptic,cm_j_roots,"cm_j_roots(n, D)",src/prime_expanded_elliptic.py,91,98,research/PRIME_EXPANDED_ELLIPTIC.md,"Linear and quadratic class polynomial roots, explicitly checked.",test_prime_expanded_elliptic.py,modern search only; independent proof required
+prime_expanded_elliptic,expanded_curves,"expanded_curves(n, D)",src/prime_expanded_elliptic.py,101,109,research/PRIME_EXPANDED_ELLIPTIC.md,Generate candidate curves and twists; actual point orders checked later.,test_prime_expanded_elliptic.py,modern search only; independent proof required
+prime_expanded_elliptic,expanded_cm_certificate,"expanded_cm_certificate(n, *, trial_limit=10000, max_nodes=128, max_depth=40, point_limit=12, backend=None, discriminants=DISCRIMINANTS, rho_evaluations=0, rho_per_order=100000)",src/prime_expanded_elliptic.py,112,166,research/PRIME_EXPANDED_ELLIPTIC.md,"Bounded expanded CM search. Same trusted affine verification as Cycle 22.
+
+Optional projective GMP arithmetic only changes generation. No claim
+of complete CM search or production fastECPP performance.",test_prime_expanded_elliptic.py,modern search only; independent proof required
+siddhanta_cakra.dynamic,DynamicCurveSearch.orders,"orders(self, n, D)",src/siddhanta_cakra/dynamic.py,9,41,shared/dossiers/siddhanta-cakra/cycle-14/README.md,"Rotate r and -r to the smaller representative before descent.
+For target >4, the larger representative exceeds sqrt(target); its
+first remainder equals the smaller representative. Same terminal b.",test_sc14_dynamic.py,present in SC14; source-derived research labels only
+siddhanta_cakra.dynamic,dynamic_residuals,"dynamic_residuals(n, entries, levels, stats, *, audit=False)",src/siddhanta_cakra/dynamic.py,43,69,shared/dossiers/siddhanta-cakra/cycle-14/README.md,"Build only actual hit relationships; optional explicit diagonal/vedha audit.
+GCD gives exact hit support, so empty positions require no mask. Retain all
+associations; the optional checks never suppress factors. No assumption n prime.",test_sc14_dynamic.py,present in SC14; source-derived research labels only
+siddhanta_cakra.sc14_search,dynamic_prime,"dynamic_prime(n, *, trial_limit=100000, max_nodes=128, max_depth=40, point_limit=12, rho_evaluations=1000000, rho_per_order=100000, backend=None, exact_backend=None, native_search=False, discriminants=DISCRIMINANTS, options=ChartOptions.all(), mode='dynamic', root_rotation=True, batch_lookahead=True, root_composition=False, first_ring=0, lazy_rank=False, dynamic_orientation=True, paired_neighbors=True, stage_size=0, audit_hits=False, feedback=False)",src/siddhanta_cakra/sc14_search.py,17,239,shared/dossiers/siddhanta-cakra/cycle-14/README.md,"Return (status, certificate or None, metrics). Composite only on a failed
+exact bounded test or a failed necessary MR screen. Above bound a passing
+screen is never enough. Mixed child paths, cheap neighbor proof before CM,
+one-step lookahead, global rho cap. SC14 defaults to hit-driven dynamic orbit preparation with radial ranking
+and lookahead. Optional audit explicitly checks hit diagonals and exclusions;
+staged feedback prefilters negative Jacobi symbols and reuses prior orders.
+SC12 and SC13 remain unchanged controls.
+Cached local proof nodes are checked
+by independent affine/power arithmetic; the whole tree rechecked once.",test_sc14_dynamic.py,present in SC14; source-derived research labels only
+siddhanta_cakra.transform,diagonal_axes,"diagonal_axes(a, b, p)",src/siddhanta_cakra/transform.py,13,15,shared/dossiers/siddhanta-cakra/cycle-15/README.md,,test_sc15_transform.py,SC15 implemented; historical attribution separate
+siddhanta_cakra.transform,inverse_axes,"inverse_axes(u, v, p)",src/siddhanta_cakra/transform.py,18,21,shared/dossiers/siddhanta-cakra/cycle-15/README.md,,test_sc15_transform.py,SC15 implemented; historical attribution separate
+siddhanta_cakra.transform,transform_hits,"transform_hits(a, b, p)",src/siddhanta_cakra/transform.py,24,26,shared/dossiers/siddhanta-cakra/cycle-15/README.md,,test_sc15_transform.py,SC15 implemented; historical attribution separate
+siddhanta_cakra.transform,transport_axes,"transport_axes(a, b, p, *, shift=(0, 0), scale=1, transpose=False, reflect=False)",src/siddhanta_cakra/transform.py,29,38,shared/dossiers/siddhanta-cakra/cycle-15/README.md,"Affine coordinate transport, tracking the original zero-axis offsets.
+Unit scaling only; swaps and reflections relabel signs without new proof evidence.
+Return transformed axes and corresponding shifted origins.",test_sc15_transform.py,SC15 implemented; historical attribution separate
+siddhanta_cakra.transform,scale_curve_point,"scale_curve_point(A, B, x, y, u, n)",src/siddhanta_cakra/transform.py,41,44,shared/dossiers/siddhanta-cakra/cycle-15/README.md,"Unit coordinate scaling of an elliptic point, no twist equivalence assumed.",test_sc15_transform.py,SC15 implemented; historical attribution separate
+siddhanta_cakra.transform,prime_support,prime_support(d),src/siddhanta_cakra/transform.py,47,55,shared/dossiers/siddhanta-cakra/cycle-15/README.md,,test_sc15_transform.py,SC15 implemented; historical attribution separate
+siddhanta_cakra.transform,CharacterChart,CharacterChart,src/siddhanta_cakra/transform.py,73,92,shared/dossiers/siddhanta-cakra/cycle-15/README.md,"A signed square-class chart for one odd parent. Zero symbols retained.
+chi(s*f^2)=chi(s) as a signed product of basis symbols, provided f is a unit; otherwise zero.",test_sc15_transform.py,SC15 implemented; historical attribution separate
+siddhanta_cakra.transform,RootBasis,RootBasis,src/siddhanta_cakra/transform.py,94,129,shared/dossiers/siddhanta-cakra/cycle-15/README.md,"Independent rows in the signed parity chart. Each row carries the
+original verified roots whose product realizes it. Elimination is XOR;
+actual root construction is checked modulo n, with unit divisor required.",test_sc15_transform.py,SC15 implemented; historical attribution separate
+siddhanta_cakra.transform,TransformCurveSearch,TransformCurveSearch,src/siddhanta_cakra/transform.py,131,205,shared/dossiers/siddhanta-cakra/cycle-15/README.md,"Use one signed chart per modulus, with optional full parity composition.
+For probable prime parents roots differ at most by sign if actually prime.
+Composite inputs can yield different proposals; no acceptance relies on it.",test_sc15_transform.py,SC15 implemented; historical attribution separate
+siddhanta_cakra.transform,neighbor_support,"neighbor_support(qs, levels, stats)",src/siddhanta_cakra/transform.py,208,220,shared/dossiers/siddhanta-cakra/cycle-15/README.md,"Transpose a batch of child q rows into one common prime-support chart.
+All actual q±1 values are recovered exactly, including overlaps.",test_sc15_transform.py,SC15 implemented; historical attribution separate
+siddhanta_cakra.sc15_search,transformational_prime,"transformational_prime(n, *, trial_limit=100000, max_nodes=128, max_depth=40, point_limit=12, rho_evaluations=1000000, rho_per_order=100000, backend=None, exact_backend=None, native_search=False, discriminants=DISCRIMINANTS, options=ChartOptions.all(), mode='dynamic', root_rotation=True, batch_lookahead=True, root_composition=False, first_ring=0, lazy_rank=False, dynamic_orientation=True, paired_neighbors=True, stage_size=0, audit_hits=False, feedback=False, transform=True, basis_compose=True, character=True, transpose_neighbors=False, cross_chart=True)",src/siddhanta_cakra/sc15_search.py,18,245,shared/dossiers/siddhanta-cakra/cycle-15/README.md,"Return (status, certificate or None, metrics). Composite only on a failed
+exact bounded test or a failed necessary MR screen. Above bound a passing
+screen is never enough. Mixed child paths, cheap neighbor proof before CM,
+one-step lookahead, global rho cap. SC14 defaults to hit-driven dynamic orbit preparation with radial ranking
+and lookahead. Optional audit explicitly checks hit diagonals and exclusions;
+staged feedback prefilters negative Jacobi symbols and reuses prior orders.
+SC12 and SC13 remain unchanged controls.
+Cached local proof nodes are checked
+by independent affine/power arithmetic; the whole tree rechecked once.",test_sc15_transform.py,SC15 implemented; historical attribution separate
+siddhanta_cakra.reverse,order_multiples,"order_multiples(n, q)",src/siddhanta_cakra/reverse.py,7,14,shared/dossiers/siddhanta-cakra/cycle-17/README.md,"Enumerate all multiples in the integral Hasse interval, q above bound.
+No primality assumption on n or q; reject small q to bound enumeration.",test_sc17_reverse.py,SC17 optional; historical attribution separate
+siddhanta_cakra.reverse,reverse_candidates,"reverse_candidates(n, q, discriminants=DISCRIMINANTS)",src/siddhanta_cakra/reverse.py,17,35,shared/dossiers/siddhanta-cakra/cycle-17/README.md,"Return all norm-compatible (q,m,D) in supported chart. May include
+additional proposals beyond heuristic forward descent. Certifier must
+check curve nonsingularity, point order and recursively prove q.",test_sc17_reverse.py,SC17 optional; historical attribution separate
+siddhanta_cakra.sc17_search,reverse_prime,"reverse_prime(n, *, trial_limit=100000, max_nodes=128, max_depth=40, point_limit=12, rho_evaluations=1000000, rho_per_order=100000, backend=None, exact_backend=None, native_search=False, discriminants=DISCRIMINANTS, options=ChartOptions.all(), mode='dynamic', root_rotation=True, batch_lookahead=True, root_composition=False, first_ring=0, lazy_rank=False, dynamic_orientation=True, paired_neighbors=True, stage_size=0, audit_hits=False, feedback=False, transform=True, basis_compose=True, character=True, transpose_neighbors=False, cross_chart=True, family=True, point_reuse=True, reverse_mode='early', reverse_seed_neighbors=True)",src/siddhanta_cakra/sc17_search.py,20,284,shared/dossiers/siddhanta-cakra/cycle-17/README.md,"Return (status, certificate or None, metrics). Composite only on a failed
+exact bounded test or a failed necessary MR screen. Above bound a passing
+screen is never enough. Mixed child paths, cheap neighbor proof before CM,
+one-step lookahead, global rho cap. SC14 defaults to hit-driven dynamic orbit preparation with radial ranking
+and lookahead. Optional audit explicitly checks hit diagonals and exclusions;
+staged feedback prefilters negative Jacobi symbols and reuses prior orders.
+SC12 and SC13 remain unchanged controls.
+Cached local proof nodes are checked
+by independent affine/power arithmetic; the whole tree rechecked once.",test_sc17_reverse.py,SC17 optional; historical attribution separate
+siddhanta_cakra.determination,basis_primes,basis_primes(see source),src/siddhanta_cakra/determination.py,12,28,shared/dossiers/siddhanta-cakra/cycle-18/README.md,"Independent exact support construction: prior SG wheel (mod 30) and
+division by already determined smaller prime rows, not the modern sieve.
+This one-time chart construction is outside warm query timings.",test_sc18_determination.py,SC18 scoped direct determination; candidate above exact bound
+siddhanta_cakra.determination,Determination,Determination(see source),src/siddhanta_cakra/determination.py,30,55,shared/dossiers/siddhanta-cakra/cycle-18/README.md,,test_sc18_determination.py,SC18 scoped direct determination; candidate above exact bound
+siddhanta_cakra.determination,trace_value,trace_value(see source),src/siddhanta_cakra/determination.py,57,62,shared/dossiers/siddhanta-cakra/cycle-18/README.md,,test_sc18_determination.py,SC18 scoped direct determination; candidate above exact bound
+siddhanta_cakra.determination,signed_trace_pass,signed_trace_pass(see source),src/siddhanta_cakra/determination.py,64,68,shared/dossiers/siddhanta-cakra/cycle-18/README.md,"Prime necessary condition; x small, n odd > 31², nonzero symbols.",test_sc18_determination.py,SC18 scoped direct determination; candidate above exact bound
+siddhanta_cakra.determination,shared_support,shared_support(see source),src/siddhanta_cakra/determination.py,70,72,shared/dossiers/siddhanta-cakra/cycle-18/README.md,SC03 batch chart; only for positive n; output exact common support.,test_sc18_determination.py,SC18 scoped direct determination; candidate above exact bound
+siddhanta_cakra.maha,Maha,Maha(see source),src/siddhanta_cakra/maha.py,6,28,shared/dossiers/siddhanta-cakra/cycle-19/README.md,,test_sc19.py,SC19 direct determination; candidate beyond bound
+siddhanta_cakra.maha,predecessor_pass,predecessor_pass(see source),src/siddhanta_cakra/maha.py,30,39,shared/dossiers/siddhanta-cakra/cycle-19/README.md,"Independent mathematical reference, k positive, sign ±1.",test_sc19.py,SC19 direct determination; candidate beyond bound
+siddhanta_cakra.micro,Micro,"Micro(limit=10000,layout=3)",src/siddhanta_cakra/micro.py,7,38,shared/dossiers/siddhanta-cakra/cycle-20/README.md,Raw native unsigned 64-bit chart,test_sc20.py,SC20 direct determination; candidate beyond exact bound
+siddhanta_cakra.gati,Gati,"Gati(limit=10000,policy=None)",src/siddhanta_cakra/gati.py,7,40,shared/dossiers/siddhanta-cakra/cycle-21/README.md,Adaptive native uint64 chart,test_sc21_gati.py,SC21 direct determination; candidate above exact coverage
+siddhanta_cakra.trikala,Trikala.run_buffer,"run_buffer(self, values, mode='chain_gmp')",src/siddhanta_cakra/trikala.py,11,14,shared/dossiers/siddhanta-cakra/cycle-22/README.md,SC22 state determination or diagnostic,test_sc22_trikala.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.trikala,Trikala.run,"run(self, values, mode='chain_gmp')",src/siddhanta_cakra/trikala.py,15,15,shared/dossiers/siddhanta-cakra/cycle-22/README.md,SC22 state determination or diagnostic,test_sc22_trikala.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.trikala,Trikala.power_probe,"power_probe(self, n, mode)",src/siddhanta_cakra/trikala.py,16,18,shared/dossiers/siddhanta-cakra/cycle-22/README.md,SC22 state determination or diagnostic,test_sc22_trikala.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.laya,Laya.__init__,"__init__(self, limit=10000)",src/siddhanta_cakra/laya.py,6,11,shared/dossiers/siddhanta-cakra/cycle-23/README.md,SC23 rhythmic direct determination,test_sc23_laya.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.laya,Laya.run_buffer,"run_buffer(self, values, mode='both_rhythm')",src/siddhanta_cakra/laya.py,12,15,shared/dossiers/siddhanta-cakra/cycle-23/README.md,SC23 rhythmic direct determination,test_sc23_laya.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.laya,Laya.run,"run(self, values, mode='both_rhythm')",src/siddhanta_cakra/laya.py,16,16,shared/dossiers/siddhanta-cakra/cycle-23/README.md,SC23 rhythmic direct determination,test_sc23_laya.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.samanvaya,Samanvaya.__init__,"__init__(self, limit=10000)",src/siddhanta_cakra/samanvaya.py,6,13,shared/dossiers/siddhanta-cakra/cycle-24/README.md,SC24 synchronized direct determination,test_sc24_samanvaya.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.samanvaya,Samanvaya.run_buffer,"run_buffer(self, values, mode='seven')",src/siddhanta_cakra/samanvaya.py,14,17,shared/dossiers/siddhanta-cakra/cycle-24/README.md,SC24 synchronized direct determination,test_sc24_samanvaya.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.samanvaya,Samanvaya.run,"run(self, values, mode='seven')",src/siddhanta_cakra/samanvaya.py,18,18,shared/dossiers/siddhanta-cakra/cycle-24/README.md,SC24 synchronized direct determination,test_sc24_samanvaya.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.ekikrta,Ekikrta.__init__,"__init__(self, limit=10000)",src/siddhanta_cakra/ekikrta.py,8,18,shared/dossiers/siddhanta-cakra/cycle-25/README.md,SC25 unified determination,test_sc25_ekikrta.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.ekikrta,Ekikrta.close,close(self),src/siddhanta_cakra/ekikrta.py,19,20,shared/dossiers/siddhanta-cakra/cycle-25/README.md,SC25 unified determination,test_sc25_ekikrta.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.ekikrta,Ekikrta.set_policy,"set_policy(self, policy)",src/siddhanta_cakra/ekikrta.py,21,21,shared/dossiers/siddhanta-cakra/cycle-25/README.md,SC25 unified determination,test_sc25_ekikrta.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.ekikrta,Ekikrta.probe,"probe(self, values)",src/siddhanta_cakra/ekikrta.py,22,22,shared/dossiers/siddhanta-cakra/cycle-25/README.md,SC25 unified determination,test_sc25_ekikrta.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.ekikrta,Ekikrta.run_buffer,"run_buffer(self, values, mode='fused_small_prefix')",src/siddhanta_cakra/ekikrta.py,23,26,shared/dossiers/siddhanta-cakra/cycle-25/README.md,SC25 unified determination,test_sc25_ekikrta.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.ekikrta,Ekikrta.run,"run(self, values, mode='fused_small_prefix')",src/siddhanta_cakra/ekikrta.py,27,27,shared/dossiers/siddhanta-cakra/cycle-25/README.md,SC25 unified determination,test_sc25_ekikrta.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.bahu,Bahu.__init__,"__init__(self, limit=10000)",src/siddhanta_cakra/bahu.py,6,9,shared/dossiers/siddhanta-cakra/cycle-26/README.md,SC26 simultaneous determination,test_sc26_bahu.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.bahu,Bahu.run_buffer,"run_buffer(self, values, mode='group')",src/siddhanta_cakra/bahu.py,10,13,shared/dossiers/siddhanta-cakra/cycle-26/README.md,SC26 simultaneous determination,test_sc26_bahu.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.bahu,Bahu.run,"run(self, values, mode='group')",src/siddhanta_cakra/bahu.py,14,14,shared/dossiers/siddhanta-cakra/cycle-26/README.md,SC26 simultaneous determination,test_sc26_bahu.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.samksepa,Samksepa.__init__,"__init__(self, limit=10000)",src/siddhanta_cakra/samksepa.py,6,12,shared/dossiers/siddhanta-cakra/cycle-27/README.md,SC27 direct determination,test_sc27_samksepa.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.samksepa,Samksepa.run_buffer,"run_buffer(self, values, mode='direct')",src/siddhanta_cakra/samksepa.py,13,16,shared/dossiers/siddhanta-cakra/cycle-27/README.md,SC27 direct determination,test_sc27_samksepa.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.samksepa,Samksepa.run,"run(self, values, mode='direct')",src/siddhanta_cakra/samksepa.py,17,17,shared/dossiers/siddhanta-cakra/cycle-27/README.md,SC27 direct determination,test_sc27_samksepa.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.mula,Mula.__init__,"__init__(self, limit=10000)",src/siddhanta_cakra/mula.py,6,9,shared/dossiers/siddhanta-cakra/cycle-28/README.md,SC28 direct determination,test_sc28_mula.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.mula,Mula.run_buffer,"run_buffer(self, values, mode='order', stats=False)",src/siddhanta_cakra/mula.py,10,13,shared/dossiers/siddhanta-cakra/cycle-28/README.md,SC28 direct determination,test_sc28_mula.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.mula,Mula.run,"run(self, values, mode='order', stats=False)",src/siddhanta_cakra/mula.py,14,14,shared/dossiers/siddhanta-cakra/cycle-28/README.md,SC28 direct determination,test_sc28_mula.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.vyapaka,Vyapaka.__init__,"__init__(self, limit=10000)",src/siddhanta_cakra/vyapaka.py,7,14,shared/dossiers/siddhanta-cakra/cycle-29/README.md,SC29 order intersection,test_sc29_vyapaka.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.vyapaka,Vyapaka.run_buffer,"run_buffer(self, values, mode='smooth', stats=False)",src/siddhanta_cakra/vyapaka.py,15,18,shared/dossiers/siddhanta-cakra/cycle-29/README.md,SC29 order intersection,test_sc29_vyapaka.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.vyapaka,Vyapaka.run,"run(self, values, mode='smooth', stats=False)",src/siddhanta_cakra/vyapaka.py,19,19,shared/dossiers/siddhanta-cakra/cycle-29/README.md,SC29 order intersection,test_sc29_vyapaka.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.abheda,Abheda.__init__,"__init__(self, limit=10000)",src/siddhanta_cakra/abheda.py,7,12,shared/dossiers/siddhanta-cakra/cycle-30/README.md,SC30 invariant-state direct determination,test_sc30_abheda.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.abheda,Abheda.run_buffer,"run_buffer(self, values, mode='observed', stats=False)",src/siddhanta_cakra/abheda.py,13,16,shared/dossiers/siddhanta-cakra/cycle-30/README.md,SC30 invariant-state direct determination,test_sc30_abheda.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.abheda,Abheda.run,"run(self, values, mode='observed', stats=False)",src/siddhanta_cakra/abheda.py,17,17,shared/dossiers/siddhanta-cakra/cycle-30/README.md,SC30 invariant-state direct determination,test_sc30_abheda.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.abheda_reference,Reference.__init__,"__init__(self, limit=10000)",src/siddhanta_cakra/abheda_reference.py,6,10,shared/dossiers/siddhanta-cakra/cycle-30/README.md,SC30 modern reference only,test_sc30_abheda.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.abheda_reference,Reference.reference,"reference(self, values, mode)",src/siddhanta_cakra/abheda_reference.py,11,14,shared/dossiers/siddhanta-cakra/cycle-30/README.md,SC30 modern reference only,test_sc30_abheda.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.sammiti,Sammiti.__init__,"__init__(self, limit=10000)",src/siddhanta_cakra/sammiti.py,7,12,shared/dossiers/siddhanta-cakra/cycle-31/README.md,SC31 symmetry determination API,test_sc31_sammiti.py,"implemented; derived math, historical gate separate"
+siddhanta_cakra.sammiti,Sammiti.run_buffer,"run_buffer(self, values, mode='symmetry', stats=False)",src/siddhanta_cakra/sammiti.py,13,17,shared/dossiers/siddhanta-cakra/cycle-31/README.md,SC31 symmetry determination API,test_sc31_sammiti.py,"implemented; derived math, historical gate separate"
+siddhanta_cakra.sammiti,Sammiti.run,"run(self, values, mode='symmetry', stats=False)",src/siddhanta_cakra/sammiti.py,18,18,shared/dossiers/siddhanta-cakra/cycle-31/README.md,SC31 symmetry determination API,test_sc31_sammiti.py,"implemented; derived math, historical gate separate"
+siddhanta_cakra.purna,Purna.__init__,"__init__(self, limit=10000)",src/siddhanta_cakra/purna.py,7,10,shared/dossiers/siddhanta-cakra/cycle-32/README.md,SC32 combined remaining-witness direct determination,test_sc32_purna.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.purna,Purna.run_buffer,"run_buffer(self, values, mode='selective', stats=False)",src/siddhanta_cakra/purna.py,11,15,shared/dossiers/siddhanta-cakra/cycle-32/README.md,SC32 combined remaining-witness direct determination,test_sc32_purna.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.purna,Purna.run,"run(self, values, mode='selective', stats=False)",src/siddhanta_cakra/purna.py,16,16,shared/dossiers/siddhanta-cakra/cycle-32/README.md,SC32 combined remaining-witness direct determination,test_sc32_purna.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2,Rank2.__init__,__init__(self),src/siddhanta_cakra/rank2.py,7,10,shared/dossiers/siddhanta-cakra/cycle-32/rank2/README.md,SC32-R2 exact rank experiment,test_sc32_rank2.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2,Rank2._run2,"_run2(self, name, n, wheel, stats, profile=None)",src/siddhanta_cakra/rank2.py,11,17,shared/dossiers/siddhanta-cakra/cycle-32/rank2/README.md,SC32-R2 exact rank experiment,test_sc32_rank2.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2,Rank2.count,"count(self, x, wheel=210, stats=False)",src/siddhanta_cakra/rank2.py,18,18,shared/dossiers/siddhanta-cakra/cycle-32/rank2/README.md,SC32-R2 exact rank experiment,test_sc32_rank2.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2,Rank2.nth,"nth(self, n, wheel=None, stats=False, strategy='guided')",src/siddhanta_cakra/rank2.py,19,24,shared/dossiers/siddhanta-cakra/cycle-32/rank2/README.md,SC32-R2 exact rank experiment,test_sc32_rank2.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v2,Rank2V2.__init__,__init__(self),src/siddhanta_cakra/rank2_v2.py,7,10,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v2/README.md,exact arbitrary rank; query-local reuse,test_sc32_rank2_v2.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v2,Rank2V2._v2,"_v2(self, name, n, wheel, profile, stats)",src/siddhanta_cakra/rank2_v2.py,11,16,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v2/README.md,exact arbitrary rank; query-local reuse,test_sc32_rank2_v2.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v2,Rank2V2.count,"count(self, x, wheel=210, stats=False, compact=True)",src/siddhanta_cakra/rank2_v2.py,17,17,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v2/README.md,exact arbitrary rank; query-local reuse,test_sc32_rank2_v2.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v2,Rank2V2.nth,"nth(self, n, wheel=None, stats=False, strategy='compact')",src/siddhanta_cakra/rank2_v2.py,18,22,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v2/README.md,exact arbitrary rank; query-local reuse,test_sc32_rank2_v2.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v5,Rank2V5.__init__,__init__(self),src/siddhanta_cakra/rank2_v5.py,8,9,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v5/README.md,Empirical scheduling; exact independent rank determination,test_sc32_rank2_v5.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v5,Rank2V5.nth,"nth(self, n, wheel=None, stats=False, strategy='tight')",src/siddhanta_cakra/rank2_v5.py,10,17,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v5/README.md,Empirical scheduling; exact independent rank determination,test_sc32_rank2_v5.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v6,Rank2V6.__init__,__init__(self),src/siddhanta_cakra/rank2_v6.py,8,12,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v6/README.md,SC32-R2-V6 rank determination,test_sc32_rank2_v6.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v6,Rank2V6._v6,"_v6(self, name, n, wheel, stats, strategy)",src/siddhanta_cakra/rank2_v6.py,13,20,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v6/README.md,SC32-R2-V6 rank determination,test_sc32_rank2_v6.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v6,Rank2V6.nth,"nth(self, n, wheel=None, stats=False, strategy='auto')",src/siddhanta_cakra/rank2_v6.py,21,33,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v6/README.md,SC32-R2-V6 rank determination,test_sc32_rank2_v6.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v6,Rank2V6.count,"count(self, x, wheel=210, stats=False, strategy='word_all')",src/siddhanta_cakra/rank2_v6.py,34,34,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v6/README.md,SC32-R2-V6 rank determination,test_sc32_rank2_v6.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v7,Rank2V7.__init__,__init__(self),src/siddhanta_cakra/rank2_v7.py,8,11,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v7/README.md,SC32-R2-V7 exact rank,test_sc32_rank2_v7.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v7,Rank2V7._v7,"_v7(self, name, n, wheel, stats, strategy)",src/siddhanta_cakra/rank2_v7.py,12,19,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v7/README.md,SC32-R2-V7 exact rank,test_sc32_rank2_v7.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v7,Rank2V7.nth,"nth(self, n, wheel=None, stats=False, strategy='auto')",src/siddhanta_cakra/rank2_v7.py,20,31,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v7/README.md,SC32-R2-V7 exact rank,test_sc32_rank2_v7.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v7,Rank2V7.count,"count(self, x, wheel=2310, stats=False, strategy='tail')",src/siddhanta_cakra/rank2_v7.py,32,32,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v7/README.md,SC32-R2-V7 exact rank,test_sc32_rank2_v7.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v8,Rank2V8.__init__,__init__(self),src/siddhanta_cakra/rank2_v8.py,8,15,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v8/README.md,SC32-R2-V8 compact folded wheel,test_sc32_rank2_v8.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v8,Rank2V8.prepare,"prepare(self, wheel)",src/siddhanta_cakra/rank2_v8.py,16,22,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v8/README.md,SC32-R2-V8 compact folded wheel,test_sc32_rank2_v8.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v8,Rank2V8.close,close(self),src/siddhanta_cakra/rank2_v8.py,23,25,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v8/README.md,SC32-R2-V8 compact folded wheel,test_sc32_rank2_v8.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v8,Rank2V8.__del__,__del__(self),src/siddhanta_cakra/rank2_v8.py,26,26,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v8/README.md,SC32-R2-V8 compact folded wheel,test_sc32_rank2_v8.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v8,Rank2V8._v8,"_v8(self, name, n, wheel, stats)",src/siddhanta_cakra/rank2_v8.py,27,31,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v8/README.md,SC32-R2-V8 compact folded wheel,test_sc32_rank2_v8.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v8,Rank2V8.nth,"nth(self, n, wheel=None, stats=False, strategy='auto')",src/siddhanta_cakra/rank2_v8.py,32,42,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v8/README.md,SC32-R2-V8 compact folded wheel,test_sc32_rank2_v8.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v8,Rank2V8.count,"count(self, x, wheel=30030, stats=False)",src/siddhanta_cakra/rank2_v8.py,43,43,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v8/README.md,SC32-R2-V8 compact folded wheel,test_sc32_rank2_v8.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v9,Rank2V9.__init__,__init__(self),src/siddhanta_cakra/rank2_v9.py,14,17,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v9/README.md,SC32 R2 V9 virtual rows and selector,test_sc32_rank2_v9.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v9,Rank2V9._v9,"_v9(self, name, n, wheel, extra, stats, window=False)",src/siddhanta_cakra/rank2_v9.py,18,23,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v9/README.md,SC32 R2 V9 virtual rows and selector,test_sc32_rank2_v9.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v9,Rank2V9.select,"select(self, n, cold=True)",src/siddhanta_cakra/rank2_v9.py,24,36,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v9/README.md,SC32 R2 V9 virtual rows and selector,test_sc32_rank2_v9.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v9,Rank2V9.select_guarded,"select_guarded(self, n, cold=True)",src/siddhanta_cakra/rank2_v9.py,37,50,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v9/README.md,SC32 R2 V9 virtual rows and selector,test_sc32_rank2_v9.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v9,Rank2V9.nth,"nth(self, n, wheel=None, stats=False, strategy='window_auto', extra=0)",src/siddhanta_cakra/rank2_v9.py,51,82,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v9/README.md,SC32 R2 V9 virtual rows and selector,test_sc32_rank2_v9.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v9,Rank2V9.count,"count(self, x, wheel=9699690, stats=False, extra=0, window=False)",src/siddhanta_cakra/rank2_v9.py,83,83,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v9/README.md,SC32 R2 V9 virtual rows and selector,test_sc32_rank2_v9.py,present in integrated software snapshot; historical gates separate
+siddhanta_cakra.rank2_v10,Rank2V10.__init__,__init__(self),src/siddhanta_cakra/rank2_v10.py,7,10,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v10/README.md,V10 exact rank experiment,test_sc32_rank2_v10.py,present; historical gates separate
+siddhanta_cakra.rank2_v10,Rank2V10._v10,"_v10(self, name, n, wheel, extra, stats, window, kernel)",src/siddhanta_cakra/rank2_v10.py,11,16,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v10/README.md,V10 exact rank experiment,test_sc32_rank2_v10.py,present; historical gates separate
+siddhanta_cakra.rank2_v10,Rank2V10.nth,"nth(self, n, wheel=None, stats=False, strategy='auto', extra=1)",src/siddhanta_cakra/rank2_v10.py,17,25,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v10/README.md,V10 exact rank experiment,test_sc32_rank2_v10.py,present; historical gates separate
+siddhanta_cakra.rank2_v10,Rank2V10.count,"count(self, x, wheel=9699690, stats=False, extra=1, window=True, strategy='shared')",src/siddhanta_cakra/rank2_v10.py,26,27,shared/dossiers/siddhanta-cakra/cycle-32/rank2-v10/README.md,V10 exact rank experiment,test_sc32_rank2_v10.py,present; historical gates separate

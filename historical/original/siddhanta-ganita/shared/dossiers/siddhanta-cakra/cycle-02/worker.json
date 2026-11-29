@@ -1,0 +1,8 @@
+{
+  "cycle": "SC-02",
+  "worker_pid": 5265,
+  "test": "test_sc02_intersection_and_exceptions",
+  "passed": true,
+  "seconds": 1.879817424999601,
+  "output": "test_sc02_intersection_and_exceptions (test_siddhanta_cakra.TestCakra.test_sc02_intersection_and_exceptions) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.026s\n\nOK\n"
+}

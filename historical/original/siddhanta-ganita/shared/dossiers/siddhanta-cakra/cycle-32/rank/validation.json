@@ -1,0 +1,16 @@
+{
+  "scope": "SC32-R exact rank experiment; existing SC32 determination unchanged",
+  "integrated_tests_passed": 333,
+  "documentation_checks_passed": 45,
+  "rank_comparisons_bounded_sieve": 1616,
+  "count_comparisons_bounded_sieve": 800,
+  "benchmark_arbitrary_indices": 63,
+  "sc_profile_outputs_compared": 315,
+  "rank_endpoint_reference_checks": 126,
+  "sympy_direct_rank_checks": 15,
+  "observed_errors": 0,
+  "max_x": 100000000000,
+  "max_index": 4118054813,
+  "previous_python_modules_preserved": 79,
+  "new_historical_attributions": 0
+}

@@ -1,0 +1,169 @@
+{
+  "version": "SC-32-R2-V6",
+  "new_v6_tests_passed": 4,
+  "rank_family_tests_passed": 26,
+  "documentation_checks_passed": 45,
+  "reciprocal_integer_comparisons": 40064,
+  "bounded_count_comparisons": 3552,
+  "bounded_rank_comparisons_vs_v5": 2664,
+  "large_rank_endpoint_checks": 24,
+  "maximum_count_wheel_checks": 5,
+  "benchmark_rank_occurrences": 182,
+  "benchmark_endpoint_checks": 364,
+  "observed_rank_errors": 0,
+  "previous_python_source_modules_preserved": 87,
+  "native_common_change": "wheel internal prime array expanded from 5 to 7; earlier modes/algorithms unchanged",
+  "holdout_metrics": {
+    "V5_tight": {
+      "ms": 75.9883558994261,
+      "calls": 91,
+      "updates": 46509529,
+      "retired_updates": 0,
+      "lpf_marks": 0,
+      "reciprocal_entries": 0,
+      "local_marks": 372513,
+      "local_span": 171680,
+      "single_count_actual": 91,
+      "peak_bytes": 1433553
+    },
+    "V6_auto": {
+      "ms": 60.608347803099605,
+      "calls": 91,
+      "updates": 41473001,
+      "retired_updates": 2250315,
+      "lpf_marks": 0,
+      "reciprocal_entries": 276636,
+      "local_marks": 372513,
+      "local_span": 171680,
+      "single_count_actual": 91,
+      "peak_bytes": 1654208
+    },
+    "Lehmer": {
+      "ms": 3318.3570119997967,
+      "calls": 0,
+      "updates": 0,
+      "retired_updates": 0,
+      "lpf_marks": 0,
+      "reciprocal_entries": 0,
+      "local_marks": 0,
+      "local_span": 0,
+      "single_count_actual": 0,
+      "peak_bytes": 0
+    }
+  },
+  "exploratory_metrics": {
+    "V5_tight": {
+      "ms": 70.10724319934525,
+      "calls": 91,
+      "updates": 40110347,
+      "retired_updates": 0,
+      "lpf_marks": 0,
+      "reciprocal_entries": 0,
+      "local_marks": 352351,
+      "local_span": 162868,
+      "single_count_actual": 91,
+      "peak_bytes": 1197816
+    },
+    "V6_auto": {
+      "ms": 56.0502574995553,
+      "calls": 91,
+      "updates": 35987843,
+      "retired_updates": 2031004,
+      "lpf_marks": 0,
+      "reciprocal_entries": 264053,
+      "local_marks": 352351,
+      "local_span": 162868,
+      "single_count_actual": 91,
+      "peak_bytes": 1349264
+    },
+    "Lehmer": {
+      "ms": 2649.648425700798,
+      "calls": 0,
+      "updates": 0,
+      "retired_updates": 0,
+      "lpf_marks": 0,
+      "reciprocal_entries": 0,
+      "local_marks": 0,
+      "local_span": 0,
+      "single_count_actual": 0,
+      "peak_bytes": 0
+    },
+    "retire": {
+      "ms": 67.91530230166245,
+      "calls": 91,
+      "updates": 37976520,
+      "retired_updates": 2133827,
+      "lpf_marks": 0,
+      "reciprocal_entries": 0,
+      "local_marks": 352351,
+      "local_span": 162868,
+      "single_count_actual": 91,
+      "peak_bytes": 1197816
+    },
+    "last_reader": {
+      "ms": 79.69349169998168,
+      "calls": 91,
+      "updates": 33495832,
+      "retired_updates": 6614515,
+      "lpf_marks": 437018,
+      "reciprocal_entries": 0,
+      "local_marks": 352351,
+      "local_span": 162868,
+      "single_count_actual": 91,
+      "peak_bytes": 1427648
+    },
+    "word": {
+      "ms": 72.0746908982619,
+      "calls": 91,
+      "updates": 40110347,
+      "retired_updates": 0,
+      "lpf_marks": 0,
+      "reciprocal_entries": 0,
+      "local_marks": 352351,
+      "local_span": 162868,
+      "single_count_actual": 91,
+      "peak_bytes": 1197816
+    },
+    "word_reciprocal": {
+      "ms": 61.38032050021138,
+      "calls": 91,
+      "updates": 40110347,
+      "retired_updates": 0,
+      "lpf_marks": 0,
+      "reciprocal_entries": 278933,
+      "local_marks": 352351,
+      "local_span": 162868,
+      "single_count_actual": 91,
+      "peak_bytes": 1427648
+    },
+    "word_retire": {
+      "ms": 67.8238937009155,
+      "calls": 91,
+      "updates": 37976520,
+      "retired_updates": 2133827,
+      "lpf_marks": 0,
+      "reciprocal_entries": 0,
+      "local_marks": 352351,
+      "local_span": 162868,
+      "single_count_actual": 91,
+      "peak_bytes": 1197816
+    },
+    "word_all": {
+      "ms": 55.188631401870225,
+      "calls": 91,
+      "updates": 37976520,
+      "retired_updates": 2133827,
+      "lpf_marks": 0,
+      "reciprocal_entries": 278933,
+      "local_marks": 352351,
+      "local_span": 162868,
+      "single_count_actual": 91,
+      "peak_bytes": 1427648
+    }
+  },
+  "peak_bytes_with_wheel_prefix": {
+    "V5_tight": 1442797,
+    "V6_auto": 1774332
+  },
+  "scope": "x<=10^11; exact counts, local correction, unchanged V5 predictor; reference bounds and primecount excluded from runtime; full integrated suite not rerun"
+}

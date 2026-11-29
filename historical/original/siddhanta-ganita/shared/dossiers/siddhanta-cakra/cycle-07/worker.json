@@ -1,0 +1,8 @@
+{
+  "cycle": "SC-07",
+  "worker_pid": 5270,
+  "test": "test_sc07_alternative_order_retention",
+  "passed": true,
+  "seconds": 2.8559525460004807,
+  "output": "test_sc07_alternative_order_retention (test_siddhanta_cakra.TestCakra.test_sc07_alternative_order_retention) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+}

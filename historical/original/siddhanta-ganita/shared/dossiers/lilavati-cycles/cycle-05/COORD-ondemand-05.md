@@ -1,0 +1,9 @@
+# Coordinator — on-demand cycle 05
+
+[Worker A](A-ondemand-05.md): 16 continuous loci 079–094, exact proportions, exchange, principal/interest splitting and equal-fruit allocations. [Worker B](B-ondemand-05.md): 10 target geometry loci 176–185, revisit of incomplete gates rather than new coverage. [Source](S-ondemand-05.md): printed commentary pages visually read; 267 and 270 numeral inconsistencies reread and interpolation report at 182 registered. No new direct manuscript collation.
+
+The latest Library listing still exposes only version 0 of the master ledger and baseline plus manual patches. COORD-012 was previously reported at 1000/5440 gates and 201 tests, but the actual newer integrated master remains inaccessible. **Do not overwrite or increment those totals.** No hourly task re-enabled. All roles performed inline, not parallel independent processes. JSON patches are provisional, not automatic status upgrades.
+
+Overlay on the accessible local audit baseline with cycles 03 and 04 (84 tests): 9 additional test methods bring the verified accessible total to 93/93. Six functions (three monetary/allocation and three geometry routines); existing proportion and allocation APIs reused unchanged. Independent grid checks: 1100 simple-accrual cases, 512 equal-interest configurations, 729 barter configurations, 50 scaled geometry cases. Exact arithmetic; no new trigonometry. Two SVG figures with working relative links. No live GitHub changes. Keep this report with all evidence and code, and reconcile against the actual latest ledger before adopting gate changes.
+
+Next: A 095–110 (allocation, filling, exchange of commodities, gems and gold); B revisit 186–200 geometry including the explicit source construction conditions; source work prioritizes manuscript images and alternate numeral witnesses.

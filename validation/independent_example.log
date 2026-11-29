@@ -1,0 +1,14 @@
+make -C historical/original/siddhanta-ganita/native rank-reference rank-v12-reference
+make[1]: Entering directory '/mnt/data/SC-Nth-prime/historical/original/siddhanta-ganita/native'
+make[1]: Nothing to be done for 'rank-reference'.
+make[1]: Nothing to be done for 'rank-v12-reference'.
+make[1]: Leaving directory '/mnt/data/SC-Nth-prime/historical/original/siddhanta-ganita/native'
+python -m references.verify_rank 123456789 2543568463
+{
+  "rank": 123456789,
+  "prime": 2543568463,
+  "pi_p": 123456789,
+  "pi_p_minus_1": 123456788,
+  "verified": true,
+  "reference": "original independent Lehmer"
+}

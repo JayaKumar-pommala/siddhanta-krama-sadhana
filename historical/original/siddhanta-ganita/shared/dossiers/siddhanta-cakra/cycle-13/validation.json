@@ -1,0 +1,18 @@
+{
+  "unit_tests": 246,
+  "documentation_arithmetic_checks": 45,
+  "prior_python_modules_preserved": 53,
+  "prior_ledger_preserved": true,
+  "local_dossier_links_checked": 52,
+  "local_dossier_links_missing": 0,
+  "final_archive_runs": 2,
+  "final_archive_cases_per_configuration": 18,
+  "final_archive_proof_failures": 0,
+  "archive_order_entries": 598,
+  "archive_distinct_orders": 408,
+  "archive_orbits": 204,
+  "cm_order_sets_checked": 12600,
+  "all_recorded_proof_runs": 920,
+  "all_recorded_successes": 906,
+  "scope": "Earlier exploratory runs include intermediate revisions; all final runs use unchanged independent verify_hybrid; same-object verification, not claimed as serialized replay."
+}

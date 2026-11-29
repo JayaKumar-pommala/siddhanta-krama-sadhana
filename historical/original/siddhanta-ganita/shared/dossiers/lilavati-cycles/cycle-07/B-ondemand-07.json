@@ -1,0 +1,245 @@
+{
+  "batch_id": "ONDEMAND-07-B",
+  "worker": "B",
+  "mode": "proposal_only",
+  "visible_baseline_ledger_sha256": "6930b0237aeb1523887b0ffdd9beb89dda1796c0166cfa4556758042ff91b0a8",
+  "candidate_gate_reviews": [
+    {
+      "locus_id": "LIL-201",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-07.md#lil-201",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 201, associated prose; heading begins LIL-201",
+      "note": "Working review and exact calculations; not diplomatic transcription or independent linguistic verification."
+    },
+    {
+      "locus_id": "LIL-202",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-07.md#lil-202",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 202, associated prose; heading begins LIL-202",
+      "note": "Working review and exact calculations; not diplomatic transcription or independent linguistic verification."
+    },
+    {
+      "locus_id": "LIL-203",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-07.md#lil-203",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 203, associated prose; heading begins LIL-203",
+      "note": "Working review and exact calculations; not diplomatic transcription or independent linguistic verification."
+    },
+    {
+      "locus_id": "LIL-204",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-07.md#lil-204",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 204, associated prose; heading begins LIL-204",
+      "note": "Working review and exact calculations; not diplomatic transcription or independent linguistic verification."
+    },
+    {
+      "locus_id": "LIL-205",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-07.md#lil-205",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 205, associated prose; heading begins LIL-205",
+      "note": "Working review and exact calculations; not diplomatic transcription or independent linguistic verification."
+    },
+    {
+      "locus_id": "LIL-206",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-07.md#lil-206",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 206, associated prose; heading begins LIL-206",
+      "note": "Working review and exact calculations; not diplomatic transcription or independent linguistic verification."
+    },
+    {
+      "locus_id": "LIL-207",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-07.md#lil-207",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 207, associated prose; heading begins LIL-207",
+      "note": "Working review and exact calculations; not diplomatic transcription or independent linguistic verification."
+    },
+    {
+      "locus_id": "LIL-208",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-07.md#lil-208",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 208, associated prose; heading begins LIL-208",
+      "note": "Working review and exact calculations; not diplomatic transcription or independent linguistic verification."
+    },
+    {
+      "locus_id": "LIL-209",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-07.md#lil-209",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 209, associated prose; heading begins LIL-209",
+      "note": "Working review and exact calculations; not diplomatic transcription or independent linguistic verification."
+    },
+    {
+      "locus_id": "LIL-210",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-07.md#lil-210",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 210, associated prose; heading begins LIL-210",
+      "note": "Working review and exact calculations; not diplomatic transcription or independent linguistic verification."
+    },
+    {
+      "locus_id": "LIL-211",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-07.md#lil-211",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 211, associated prose; heading begins LIL-211",
+      "note": "Working review and exact calculations; not diplomatic transcription or independent linguistic verification."
+    },
+    {
+      "locus_id": "LIL-212",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-07.md#lil-212",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 212, associated prose; heading begins LIL-212",
+      "note": "Working review and exact calculations; not diplomatic transcription or independent linguistic verification."
+    },
+    {
+      "locus_id": "LIL-213",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-07.md#lil-213",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 213, associated prose; heading begins LIL-213",
+      "note": "Working review and exact calculations; not diplomatic transcription or independent linguistic verification."
+    },
+    {
+      "locus_id": "LIL-214",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-07.md#lil-214",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 214, associated prose; heading begins LIL-214",
+      "note": "Working review and exact calculations; not diplomatic transcription or independent linguistic verification."
+    },
+    {
+      "locus_id": "LIL-215",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-07.md#lil-215",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "continuous locus 215, associated prose; heading begins LIL-215",
+      "note": "Working review and exact calculations; not diplomatic transcription or independent linguistic verification."
+    }
+  ]
+}

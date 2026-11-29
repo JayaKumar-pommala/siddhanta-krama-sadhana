@@ -1,0 +1,13 @@
+{
+  "sc_cycle": 21,
+  "unit_tests_passed": 287,
+  "documentation_checks_passed": 45,
+  "benchmark_occurrences": 5256520,
+  "known_prime_labels": 242047,
+  "observed_errors": 0,
+  "fresh_random_and_odd_occurrences": 4000000,
+  "previous_python_modules_preserved": 97,
+  "extra_support_probe_residues": 190747,
+  "historical_gate_promotions": 0,
+  "scope": "uint64; exact through B\u00b2; passing beyond coverage is candidate"
+}

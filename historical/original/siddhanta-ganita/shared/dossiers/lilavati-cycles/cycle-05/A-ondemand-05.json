@@ -1,0 +1,286 @@
+{
+  "batch_id": "ONDEMAND-05-A",
+  "worker": "A",
+  "mode": "proposal_only",
+  "visible_baseline_ledger_sha256": "6930b0237aeb1523887b0ffdd9beb89dda1796c0166cfa4556758042ff91b0a8",
+  "candidate_gate_reviews": [
+    {
+      "locus_id": "LIL-079",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-079",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 79; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-080",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-080",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 80; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-081",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-081",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 81; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-082",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm",
+        "documented_implementation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-082",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 82; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-083",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-083",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 83; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-084",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-084",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 84; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-085",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-085",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 85; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-086",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-086",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 86; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-087",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-087",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 87; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-088",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm",
+        "documented_implementation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-088",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 88; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-089",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-089",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 89; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-090",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm",
+        "documented_implementation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-090",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 90; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-091",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-091",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 91; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-092",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm",
+        "documented_implementation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-092",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 92; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-093",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-093",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 93; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    },
+    {
+      "locus_id": "LIL-094",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm",
+        "documented_implementation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-05.md#lil-094",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 94; commentary incipit concordance in report",
+      "note": "Review proposal only; compare exact current gate and evidence before accepting. No automatic status promotion."
+    }
+  ],
+  "validation": {
+    "accessible_overlay_tests": 93,
+    "new_test_methods": 9,
+    "new_parameter_cases": {
+      "interest": 1100,
+      "equal_interest": 512,
+      "exchange": 729,
+      "scaled_geometry": 50
+    }
+  }
+}

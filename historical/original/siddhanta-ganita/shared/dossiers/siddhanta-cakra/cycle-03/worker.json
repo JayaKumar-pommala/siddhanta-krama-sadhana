@@ -1,0 +1,8 @@
+{
+  "cycle": "SC-03",
+  "worker_pid": 5266,
+  "test": "test_sc03_remainder_tree",
+  "passed": true,
+  "seconds": 3.0976353969999764,
+  "output": "test_sc03_remainder_tree (test_siddhanta_cakra.TestCakra.test_sc03_remainder_tree) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.029s\n\nOK\n"
+}

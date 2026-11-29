@@ -1,0 +1,272 @@
+{
+  "LIL": {
+    "work": "LIL",
+    "witnesses": [
+      "https://sa.wikisource.org/wiki/लीलावती_३"
+    ],
+    "loci": [
+      {
+        "chapter": "kuttaka",
+        "locus": "63",
+        "status": "Electronic root reading; selected lexical notes are editorial, not critical."
+      },
+      {
+        "chapter": "kuttaka",
+        "locus": "64",
+        "status": "Electronic root reading; selected lexical notes are editorial, not critical."
+      },
+      {
+        "chapter": "kuttaka",
+        "locus": "65",
+        "status": "Electronic root reading; selected lexical notes are editorial, not critical."
+      },
+      {
+        "chapter": "kuttaka",
+        "locus": "66",
+        "status": "Electronic root reading; selected lexical notes are editorial, not critical."
+      },
+      {
+        "chapter": "kuttaka",
+        "locus": "67",
+        "status": "Electronic root reading; selected lexical notes are editorial, not critical."
+      },
+      {
+        "chapter": "ankapasha",
+        "locus": "76",
+        "status": "Electronic लीलावती ३ numbering 76; UoH typed edition gives 261."
+      },
+      {
+        "chapter": "ankapasha",
+        "locus": "77",
+        "status": "Electronic witness 77; UoH typed edition 264."
+      },
+      {
+        "chapter": "ankapasha",
+        "locus": "unnumbered-before-78",
+        "status": "Unnumbered half-verse in electronic witness; UoH typed edition 266."
+      },
+      {
+        "chapter": "ankapasha",
+        "locus": "78",
+        "status": "Electronic root reading; selected lexical notes are editorial, not critical."
+      },
+      {
+        "chapter": "ankapasha",
+        "locus": "79",
+        "status": "Electronic root reading; selected lexical notes are editorial, not critical."
+      },
+      {
+        "chapter": "shredhi",
+        "locus": "52",
+        "status": "Electronic root reading; selected lexical notes are editorial, not critical."
+      },
+      {
+        "chapter": "shredhi",
+        "locus": "53",
+        "status": "Electronic root reading; selected lexical notes are editorial, not critical."
+      },
+      {
+        "chapter": "shredhi",
+        "locus": "55",
+        "status": "Verse 55 plus immediately following unnumbered half-verse in this edition."
+      },
+      {
+        "chapter": "kshetra",
+        "locus": "39",
+        "status": "Electronic root reading; selected lexical notes are editorial, not critical."
+      },
+      {
+        "chapter": "kshetra",
+        "locus": "40",
+        "status": "Electronic root reading; selected lexical notes are editorial, not critical."
+      },
+      {
+        "chapter": "kshetra",
+        "locus": "42",
+        "status": "Electronic root reading; selected lexical notes are editorial, not critical."
+      },
+      {
+        "chapter": "kshetra",
+        "locus": "43",
+        "status": "Electronic reading व्यामाच् preserved; proofreading pending."
+      },
+      {
+        "chapter": "chiti",
+        "locus": "52",
+        "status": "Verse 52 plus adjacent continuation; numbering is local to the second part."
+      }
+    ],
+    "evidence": "electronic Sanskrit root reading; no new manuscript or commentary verification"
+  },
+  "BIJ": {
+    "work": "BIJ",
+    "witnesses": [
+      "https://sa.wikisource.org/wiki/बीजगणितम्"
+    ],
+    "loci": [
+      {
+        "chapter": "karani",
+        "locus": "34",
+        "status": "Segmented Sanskrit witness, verse 34 grouped subparts; no automatic sandhi normalization."
+      },
+      {
+        "chapter": "karani",
+        "locus": "41",
+        "status": "Segmented witness, grouped 41 subparts; multi-root grammar and procedure need collation."
+      },
+      {
+        "chapter": "karani",
+        "locus": "42",
+        "status": "Segmented Sanskrit witness."
+      },
+      {
+        "chapter": "vargaprakriti",
+        "locus": "70",
+        "status": "Segmented witness, numbering 70; other editions use different numbering."
+      },
+      {
+        "chapter": "vargaprakriti",
+        "locus": "71",
+        "status": "Segmented witness, grouped 71 subparts."
+      },
+      {
+        "chapter": "vargaprakriti",
+        "locus": "75",
+        "status": "Segmented witness, grouped 75 subparts; tie choice and step bound are engineering decisions."
+      },
+      {
+        "chapter": "vargaprakriti",
+        "locus": "76",
+        "status": "Segmented witness; first numerical clauses clear, final phrase provisional."
+      }
+    ],
+    "evidence": "electronic Sanskrit root reading; no new manuscript or commentary verification"
+  },
+  "PING": {
+    "work": "PING",
+    "witnesses": [
+      "https://sa.wikisource.org/wiki/पिङ्गलछन्दःसूत्रम्/अष्टमोऽध्यायः"
+    ],
+    "loci": [
+      {
+        "chapter": "8",
+        "locus": "2",
+        "status": "Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending."
+      },
+      {
+        "chapter": "8",
+        "locus": "3",
+        "status": "Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending."
+      },
+      {
+        "chapter": "8",
+        "locus": "4",
+        "status": "Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending."
+      },
+      {
+        "chapter": "8",
+        "locus": "5",
+        "status": "Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending."
+      },
+      {
+        "chapter": "8",
+        "locus": "6",
+        "status": "Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending."
+      },
+      {
+        "chapter": "8",
+        "locus": "7",
+        "status": "Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending."
+      },
+      {
+        "chapter": "8",
+        "locus": "8",
+        "status": "Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending."
+      },
+      {
+        "chapter": "8",
+        "locus": "9",
+        "status": "Compressed electronic sūtra; segmentation and translation provisional, early commentary verification pending."
+      }
+    ],
+    "evidence": "electronic Sanskrit root reading; no new manuscript or commentary verification"
+  },
+  "VR": {
+    "work": "VR",
+    "witnesses": [
+      "https://sa.wikibooks.org/wiki/वृत्तरत्नाकर"
+    ],
+    "loci": [
+      {
+        "chapter": "6",
+        "locus": "1",
+        "status": "Electronic root verse; only the root text is used, commentary provenance not asserted."
+      },
+      {
+        "chapter": "6",
+        "locus": "2",
+        "status": "Electronic root verse; only the root text is used, commentary provenance not asserted."
+      },
+      {
+        "chapter": "6",
+        "locus": "3",
+        "status": "Electronic root verse; only the root text is used, commentary provenance not asserted."
+      },
+      {
+        "chapter": "6",
+        "locus": "4",
+        "status": "Electronic root verse; only the root text is used, commentary provenance not asserted."
+      },
+      {
+        "chapter": "6",
+        "locus": "5",
+        "status": "Electronic root verse; only the root text is used, commentary provenance not asserted."
+      },
+      {
+        "chapter": "6",
+        "locus": "6",
+        "status": "Electronic root verse; only the root text is used, commentary provenance not asserted."
+      },
+      {
+        "chapter": "6",
+        "locus": "7",
+        "status": "Electronic root verse; only the root text is used, commentary provenance not asserted."
+      },
+      {
+        "chapter": "6",
+        "locus": "8",
+        "status": "Electronic root verse; only the root text is used, commentary provenance not asserted."
+      },
+      {
+        "chapter": "6",
+        "locus": "9",
+        "status": "Electronic root verse; only the root text is used, commentary provenance not asserted."
+      }
+    ],
+    "evidence": "electronic Sanskrit root reading; no new manuscript or commentary verification"
+  },
+  "GSS": {
+    "work": "GSS",
+    "witnesses": [
+      "https://sa.wikisource.org/wiki/गणितसारसङ्ग्रहः"
+    ],
+    "loci": [
+      {
+        "chapter": "mishraka",
+        "locus": "218",
+        "status": "Provisional OCR (1912 Sanskrit edition, p.94); alternative OCR https://jainqq.org/booktext/Ganitasara_Sangraha_of_Mahavira/011112. No exact reading frozen."
+      },
+      {
+        "chapter": "mishraka",
+        "locus": "219",
+        "status": "Provisional OCR, Sanskrit printed page 94; no folio examined."
+      },
+      {
+        "chapter": "parikarma",
+        "locus": "1",
+        "status": "Provisional OCR; Sanskrit printed parikarma chapter, first multiplication rule. Implementation outstanding."
+      }
+    ],
+    "evidence": "provisional corrupted OCR; exact wording not frozen; obtain readable scan"
+  }
+}

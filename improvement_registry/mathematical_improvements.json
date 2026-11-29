@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "I-V16-01",
+      "origin": "historical V16",
+      "relationship": "forward/reverse squarefree lifetime identity",
+      "decision": "experimental",
+      "reason": "fewer counted updates but slower than V14 overall",
+      "evidence": "historical/original/siddhanta-ganita/shared/dossiers/siddhanta-cakra/cycle-32/rank2-v16/README.md"
+    },
+    {
+      "id": "I-GMLRA-01",
+      "origin": "integration",
+      "relationship": "separate original V5 proposal and single-chart V16 attempt",
+      "decision": "experimental integration",
+      "reason": "independent level contracts; no new performance claim"
+    }
+  ]
+}

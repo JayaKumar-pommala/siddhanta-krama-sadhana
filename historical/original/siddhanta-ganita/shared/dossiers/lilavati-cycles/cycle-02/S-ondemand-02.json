@@ -1,0 +1,22 @@
+{
+  "batch_id": "ONDEMAND-02-S",
+  "mode": "proposal_only",
+  "evidence_file": "S-ondemand-02.md",
+  "candidate_gate_reviews": [],
+  "new_inventory_candidates": [
+    {
+      "title": "कर्मप्रदीपिका",
+      "repository": "Kerala ORI MSS / IGNCA",
+      "ms": "12806 A",
+      "roll": 444,
+      "status": "catalogue lead; screenshot timed out"
+    },
+    {
+      "title": "अमृतसागरी / लीलावतीविवृतिः",
+      "repository": "Serampore College (historical)",
+      "catalogue_entry": "1254",
+      "status": "unproofread catalogue OCR; current shelfmark and images needed"
+    }
+  ],
+  "direct_manuscript": "not obtained"
+}

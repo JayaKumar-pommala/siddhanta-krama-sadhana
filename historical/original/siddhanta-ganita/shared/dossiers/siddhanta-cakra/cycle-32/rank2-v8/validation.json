@@ -1,0 +1,162 @@
+{
+  "version": "SC-32-R2-V8",
+  "new_tests_passed": 4,
+  "rank_family_tests_passed": 34,
+  "documentation_checks_passed": 45,
+  "wheel_rank_comparisons": 1308,
+  "bounded_count_comparisons": 840,
+  "bounded_rank_comparisons": 660,
+  "large_rank_endpoint_checks": 18,
+  "maximum_count_wheel_checks": 6,
+  "benchmark_rank_occurrences": 182,
+  "benchmark_endpoint_checks": 364,
+  "observed_rank_errors": 0,
+  "previous_python_source_modules_preserved": 89,
+  "holdout_metrics": {
+    "V7": {
+      "ms": 55.27819319813716,
+      "calls": 92,
+      "updates": 34319690,
+      "local_marks": 483231,
+      "local_span": 221219,
+      "single_count_actual": 90,
+      "seed_cells": 0,
+      "wheel_rows": 0,
+      "tail_rows": 135653,
+      "tail_terms": 5931424,
+      "peak_bytes": 2010712,
+      "wheel_bytes": 0
+    },
+    "V8_auto": {
+      "ms": 45.58711310000945,
+      "calls": 92,
+      "updates": 30017110,
+      "local_marks": 483231,
+      "local_span": 221219,
+      "single_count_actual": 90,
+      "seed_cells": 501998,
+      "wheel_rows": 384,
+      "tail_rows": 139227,
+      "tail_terms": 5844737,
+      "peak_bytes": 1873296,
+      "wheel_bytes": 909440
+    },
+    "V8_matched_wheel": {
+      "ms": 51.316915800998686,
+      "calls": 92,
+      "updates": 34307802,
+      "local_marks": 483231,
+      "local_span": 221219,
+      "single_count_actual": 90,
+      "seed_cells": 568554,
+      "wheel_rows": 371,
+      "tail_rows": 139592,
+      "tail_terms": 5946133,
+      "peak_bytes": 2010712,
+      "wheel_bytes": 2912
+    },
+    "V8_cold": {
+      "ms": 69.89357639922673,
+      "calls": 92,
+      "updates": 30017110,
+      "local_marks": 483231,
+      "local_span": 221219,
+      "single_count_actual": 90,
+      "seed_cells": 501998,
+      "wheel_rows": 384,
+      "tail_rows": 139227,
+      "tail_terms": 5844737,
+      "peak_bytes": 1873296,
+      "wheel_bytes": 909440
+    },
+    "Lehmer": {
+      "ms": 3002.1290211981977,
+      "calls": 0,
+      "updates": 0,
+      "local_marks": 0,
+      "local_span": 0,
+      "single_count_actual": 0,
+      "seed_cells": 0,
+      "wheel_rows": 0,
+      "tail_rows": 0,
+      "tail_terms": 0,
+      "peak_bytes": 0,
+      "wheel_bytes": 0
+    }
+  },
+  "cold_repeat_ms": {
+    "V7": 52.93154189930647,
+    "V8_warm": 43.2435718978013,
+    "V8_wheel_cold": 45.09532769970974
+  },
+  "wheel_setup": {
+    "30": {
+      "median_ms": 0.003513001502142288,
+      "runs_ms": [
+        0.016867999875103123,
+        0.004912999429507181,
+        0.003513001502142288,
+        0.002299000698258169,
+        0.00216899934457615
+      ],
+      "bytes": 104
+    },
+    "210": {
+      "median_ms": 0.0029340008040890098,
+      "runs_ms": [
+        0.0029340008040890098,
+        0.0021340001694625244,
+        0.0029389993869699538,
+        0.002611999661894515,
+        0.003383000148460269
+      ],
+      "bytes": 116
+    },
+    "2310": {
+      "median_ms": 0.0034360000427113846,
+      "runs_ms": [
+        0.003760000254260376,
+        0.0030230003176257014,
+        0.0034090007829945534,
+        0.0034360000427113846,
+        0.003477000063867308
+      ],
+      "bytes": 320
+    },
+    "30030": {
+      "median_ms": 0.00583300061407499,
+      "runs_ms": [
+        0.006034000762156211,
+        0.00545799957762938,
+        0.0052939994930056855,
+        0.005957999746897258,
+        0.00583300061407499
+      ],
+      "bytes": 2912
+    },
+    "510510": {
+      "median_ms": 0.027204001526115462,
+      "runs_ms": [
+        0.03158500112476759,
+        0.027198000680073164,
+        0.0330359998770291,
+        0.0262120011029765,
+        0.027204001526115462
+      ],
+      "bytes": 47960
+    },
+    "9699690": {
+      "median_ms": 0.43362900032661855,
+      "runs_ms": [
+        0.41466800030320883,
+        0.43362900032661855,
+        0.4275620012776926,
+        0.5118459994264413,
+        0.488957999550621
+      ],
+      "bytes": 909440
+    }
+  },
+  "full_integrated_suite": "not rerun",
+  "scope": "exact x<=10^11; wheel caches coprimality only; modern controls separate"
+}

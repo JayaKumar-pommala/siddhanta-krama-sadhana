@@ -1,0 +1,8 @@
+{
+  "cycle": "SC-08",
+  "worker_pid": 5271,
+  "test": "test_sc08_radial_layer",
+  "passed": true,
+  "seconds": 2.853454402999887,
+  "output": "test_sc08_radial_layer (test_siddhanta_cakra.TestCakra.test_sc08_radial_layer) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.024s\n\nOK\n"
+}

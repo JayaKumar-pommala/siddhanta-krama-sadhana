@@ -1,0 +1,12 @@
+{
+  "radius": 3438,
+  "node_count": 25,
+  "sample_count": 5401,
+  "node_max_error": 0.7021672261962522,
+  "node_max_index": 18,
+  "sample_max_error": 1.689375505379303,
+  "sample_max_kala": 4614,
+  "recurrence_endpoint": 3375.4072953615614,
+  "recurrence_shortfall": 62.59270463843859,
+  "geometric_max_float_reference_error": 4.547473508864641e-13
+}

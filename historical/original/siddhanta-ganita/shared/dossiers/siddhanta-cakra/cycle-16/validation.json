@@ -1,0 +1,9 @@
+{
+  "tests": 260,
+  "documentation_checks": 45,
+  "order_comparisons": 91560,
+  "point_transport_checks": 48,
+  "prior_source_modules_unchanged": 59,
+  "proof_attempts": 276,
+  "verified": 270
+}

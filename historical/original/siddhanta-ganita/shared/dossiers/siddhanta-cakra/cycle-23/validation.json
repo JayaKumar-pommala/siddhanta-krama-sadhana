@@ -1,0 +1,18 @@
+{
+  "sc_cycle": 23,
+  "unit_tests_passed": 296,
+  "documentation_checks_passed": 45,
+  "benchmark_occurrences": 3056040,
+  "known_prime_labels": 174691,
+  "independently_checked_pass_occurrences": 174691,
+  "fresh_random_and_odd_occurrences": 2000000,
+  "observed_errors": 0,
+  "trace_prefix_comparisons": 26256,
+  "power_prefix_comparisons": 1641,
+  "rhythm_chain_comparisons": 28650,
+  "power_rhythm_comparisons": 9999,
+  "new_tests": 4,
+  "historical_gate_promotions": 0,
+  "scope": "uint64; exact through B\u00b2; candidate above; prior defaults retained",
+  "previous_python_source_modules_preserved": 68
+}

@@ -1,0 +1,1237 @@
+{
+  "seed": 3202350,
+  "rounds": 3,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "lehmer_setup_ms": 45.37761000028695,
+  "results": {
+    "small": {
+      "indices": [
+        250,
+        570,
+        821,
+        311,
+        33,
+        955,
+        968,
+        203,
+        384,
+        319,
+        646,
+        476,
+        502,
+        934,
+        555,
+        569,
+        524,
+        271,
+        250,
+        694
+      ],
+      "primes": [
+        1583,
+        4139,
+        6311,
+        2063,
+        137,
+        7537,
+        7621,
+        1237,
+        2657,
+        2113,
+        4799,
+        3373,
+        3583,
+        7331,
+        4019,
+        4133,
+        3767,
+        1741,
+        1583,
+        5227
+      ],
+      "count": 20,
+      "modes": {
+        "SC32-R": {
+          "median_ms": 0.21005809999223857,
+          "runs_ms": [
+            0.21005809999223857,
+            0.21222860000307264,
+            0.17388709998158447
+          ],
+          "stats": {
+            "calls": 102,
+            "updates": 11318,
+            "local_tests": 52,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "peak_cells": 198,
+            "peak_bytes": 0
+          }
+        },
+        "compressed": {
+          "median_ms": 0.14016069999343017,
+          "runs_ms": [
+            0.1646965999952954,
+            0.1382499999635911,
+            0.14016069999343017
+          ],
+          "stats": {
+            "calls": 99,
+            "updates": 5652,
+            "local_tests": 47,
+            "local_span": 379,
+            "local_marks": 441,
+            "local_attempts": 20,
+            "peak_cells": 98,
+            "peak_bytes": 784
+          }
+        },
+        "local": {
+          "median_ms": 0.12619940002878138,
+          "runs_ms": [
+            0.10987639998347731,
+            0.12619940002878138,
+            0.14516319997710525
+          ],
+          "stats": {
+            "calls": 61,
+            "updates": 3571,
+            "local_tests": 163,
+            "local_span": 676,
+            "local_marks": 796,
+            "local_attempts": 20,
+            "peak_cells": 98,
+            "peak_bytes": 827
+          }
+        },
+        "wide": {
+          "median_ms": 0.10466589997122355,
+          "runs_ms": [
+            0.10466589997122355,
+            0.1060234999840759,
+            0.10284189997946669
+          ],
+          "stats": {
+            "calls": 61,
+            "updates": 3571,
+            "local_tests": 163,
+            "local_span": 676,
+            "local_marks": 796,
+            "local_attempts": 20,
+            "peak_cells": 98,
+            "peak_bytes": 827
+          }
+        },
+        "guided210": {
+          "median_ms": 0.11110550003650133,
+          "runs_ms": [
+            0.11199320001651358,
+            0.09684880001259444,
+            0.11110550003650133
+          ],
+          "stats": {
+            "calls": 36,
+            "updates": 1757,
+            "local_tests": 421,
+            "local_span": 1316,
+            "local_marks": 1596,
+            "local_attempts": 20,
+            "peak_cells": 88,
+            "peak_bytes": 877
+          }
+        },
+        "guided30": {
+          "median_ms": 0.08348629999090917,
+          "runs_ms": [
+            0.08348629999090917,
+            0.0800306999735767,
+            0.09495999997852778
+          ],
+          "stats": {
+            "calls": 36,
+            "updates": 2931,
+            "local_tests": 421,
+            "local_span": 1316,
+            "local_marks": 1596,
+            "local_attempts": 20,
+            "peak_cells": 88,
+            "peak_bytes": 877
+          }
+        },
+        "guided2310": {
+          "median_ms": 0.22251609998420463,
+          "runs_ms": [
+            0.20855150000897993,
+            0.22251609998420463,
+            0.3738802000043506
+          ],
+          "stats": {
+            "calls": 36,
+            "updates": 1238,
+            "local_tests": 421,
+            "local_span": 1316,
+            "local_marks": 1596,
+            "local_attempts": 20,
+            "peak_cells": 88,
+            "peak_bytes": 877
+          }
+        },
+        "Lehmer": {
+          "median_ms": 0.02687789997253276,
+          "runs_ms": [
+            0.036716099975819816,
+            0.02687789997253276,
+            0.025500800029476522
+          ],
+          "stats": {
+            "calls": 0,
+            "updates": 0,
+            "local_tests": 0,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "peak_cells": 0,
+            "peak_bytes": 0
+          }
+        }
+      },
+      "validation_seconds": 0.00047233299983417965
+    },
+    "medium": {
+      "indices": [
+        2350,
+        56864,
+        28486,
+        45721,
+        84406,
+        30253,
+        2037,
+        11011,
+        66896,
+        28489,
+        10501,
+        76744,
+        88379,
+        57690,
+        36374,
+        4232,
+        29562,
+        22512,
+        52060,
+        81074
+      ],
+      "primes": [
+        20897,
+        704243,
+        331027,
+        555253,
+        1081763,
+        353527,
+        17747,
+        116579,
+        840109,
+        331063,
+        110603,
+        975263,
+        1136741,
+        715237,
+        432613,
+        40343,
+        344801,
+        255859,
+        639739,
+        1035247
+      ],
+      "count": 20,
+      "modes": {
+        "SC32-R": {
+          "median_ms": 4.558652000014263,
+          "runs_ms": [
+            5.033761000049708,
+            4.558652000014263,
+            4.365768999832653
+          ],
+          "stats": {
+            "calls": 128,
+            "updates": 1197940,
+            "local_tests": 56,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "peak_cells": 2452,
+            "peak_bytes": 0
+          }
+        },
+        "compressed": {
+          "median_ms": 1.7189840000355616,
+          "runs_ms": [
+            2.2754960000384017,
+            1.60186099992643,
+            1.7189840000355616
+          ],
+          "stats": {
+            "calls": 125,
+            "updates": 586037,
+            "local_tests": 59,
+            "local_span": 468,
+            "local_marks": 732,
+            "local_attempts": 20,
+            "peak_cells": 1226,
+            "peak_bytes": 9517
+          }
+        },
+        "local": {
+          "median_ms": 1.150322999819764,
+          "runs_ms": [
+            1.5505699998357159,
+            1.150322999819764,
+            1.1343050000505173
+          ],
+          "stats": {
+            "calls": 44,
+            "updates": 210806,
+            "local_tests": 109885,
+            "local_span": 255844,
+            "local_marks": 427606,
+            "local_attempts": 20,
+            "peak_cells": 1226,
+            "peak_bytes": 37537
+          }
+        },
+        "wide": {
+          "median_ms": 1.237600999957067,
+          "runs_ms": [
+            1.237600999957067,
+            1.297351000175695,
+            1.201868999942235
+          ],
+          "stats": {
+            "calls": 44,
+            "updates": 210806,
+            "local_tests": 109885,
+            "local_span": 255844,
+            "local_marks": 427606,
+            "local_attempts": 20,
+            "peak_cells": 1226,
+            "peak_bytes": 37537
+          }
+        },
+        "guided210": {
+          "median_ms": 0.6301379999058554,
+          "runs_ms": [
+            3.1372519997603376,
+            0.6301379999058554,
+            0.5850849997841578
+          ],
+          "stats": {
+            "calls": 32,
+            "updates": 152990,
+            "local_tests": 22134,
+            "local_span": 52561,
+            "local_marks": 86989,
+            "local_attempts": 20,
+            "peak_cells": 1082,
+            "peak_bytes": 19484
+          }
+        },
+        "guided30": {
+          "median_ms": 0.7272139996530314,
+          "runs_ms": [
+            0.8045250001487148,
+            0.7272139996530314,
+            0.6219479996616428
+          ],
+          "stats": {
+            "calls": 32,
+            "updates": 173274,
+            "local_tests": 22134,
+            "local_span": 52561,
+            "local_marks": 86989,
+            "local_attempts": 20,
+            "peak_cells": 1082,
+            "peak_bytes": 19484
+          }
+        },
+        "guided2310": {
+          "median_ms": 0.9774929999366577,
+          "runs_ms": [
+            1.5416920000461687,
+            0.9774929999366577,
+            0.80215500020131
+          ],
+          "stats": {
+            "calls": 32,
+            "updates": 133858,
+            "local_tests": 22134,
+            "local_span": 52561,
+            "local_marks": 86989,
+            "local_attempts": 20,
+            "peak_cells": 1082,
+            "peak_bytes": 19484
+          }
+        },
+        "Lehmer": {
+          "median_ms": 1.218260999849008,
+          "runs_ms": [
+            2.0848009999099304,
+            1.218260999849008,
+            0.6614559997615288
+          ],
+          "stats": {
+            "calls": 0,
+            "updates": 0,
+            "local_tests": 0,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "peak_cells": 0,
+            "peak_bytes": 0
+          }
+        }
+      },
+      "validation_seconds": 0.00025904299991452717
+    },
+    "large": {
+      "indices": [
+        4151214,
+        7682873,
+        7333469,
+        3925100,
+        7176236,
+        5143225,
+        4761064,
+        2905651,
+        1724392,
+        9353261,
+        778052,
+        4039026
+      ],
+      "primes": [
+        70597543,
+        135702121,
+        129164857,
+        66519157,
+        126230921,
+        88647161,
+        81665741,
+        48310961,
+        27707983,
+        167164229,
+        11837251,
+        68572571
+      ],
+      "count": 12,
+      "modes": {
+        "SC32-R": {
+          "median_ms": 120.89863899973352,
+          "runs_ms": [
+            118.01838700012013,
+            120.89863899973352,
+            127.01633599999695
+          ],
+          "stats": {
+            "calls": 88,
+            "updates": 40940993,
+            "local_tests": 64,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "peak_cells": 29966,
+            "peak_bytes": 0
+          }
+        },
+        "compressed": {
+          "median_ms": 33.80488899983902,
+          "runs_ms": [
+            39.13758799990319,
+            33.80488899983902,
+            33.77311700023711
+          ],
+          "stats": {
+            "calls": 73,
+            "updates": 17506232,
+            "local_tests": 54,
+            "local_span": 347,
+            "local_marks": 672,
+            "local_attempts": 12,
+            "peak_cells": 14982,
+            "peak_bytes": 115781
+          }
+        },
+        "local": {
+          "median_ms": 18.055269000342378,
+          "runs_ms": [
+            24.294785000165575,
+            17.57847499993659,
+            18.055269000342378
+          ],
+          "stats": {
+            "calls": 36,
+            "updates": 8942244,
+            "local_tests": 64959,
+            "local_span": 146480,
+            "local_marks": 290226,
+            "local_attempts": 12,
+            "peak_cells": 14982,
+            "peak_bytes": 144240
+          }
+        },
+        "wide": {
+          "median_ms": 20.751788999859855,
+          "runs_ms": [
+            20.751788999859855,
+            18.541937000009057,
+            24.592872000084753
+          ],
+          "stats": {
+            "calls": 35,
+            "updates": 8886873,
+            "local_tests": 171205,
+            "local_span": 394279,
+            "local_marks": 751115,
+            "local_attempts": 12,
+            "peak_cells": 14982,
+            "peak_bytes": 280733
+          }
+        },
+        "guided210": {
+          "median_ms": 22.00959999981933,
+          "runs_ms": [
+            22.00959999981933,
+            12.61716199996954,
+            88.21562200000699
+          ],
+          "stats": {
+            "calls": 19,
+            "updates": 4794661,
+            "local_tests": 611543,
+            "local_span": 1395985,
+            "local_marks": 2704340,
+            "local_attempts": 12,
+            "peak_cells": 13154,
+            "peak_bytes": 408580
+          }
+        },
+        "guided30": {
+          "median_ms": 13.508747000287258,
+          "runs_ms": [
+            13.508747000287258,
+            13.893143000132113,
+            12.832414000058634
+          ],
+          "stats": {
+            "calls": 19,
+            "updates": 4973723,
+            "local_tests": 611543,
+            "local_span": 1395985,
+            "local_marks": 2704340,
+            "local_attempts": 12,
+            "peak_cells": 13154,
+            "peak_bytes": 408580
+          }
+        },
+        "guided2310": {
+          "median_ms": 13.183390999984113,
+          "runs_ms": [
+            13.40451700025369,
+            12.404857000092306,
+            13.183390999984113
+          ],
+          "stats": {
+            "calls": 19,
+            "updates": 4616283,
+            "local_tests": 611543,
+            "local_span": 1395985,
+            "local_marks": 2704340,
+            "local_attempts": 12,
+            "peak_cells": 13154,
+            "peak_bytes": 408580
+          }
+        },
+        "Lehmer": {
+          "median_ms": 20.17531699993924,
+          "runs_ms": [
+            24.02083800006949,
+            20.17531699993924,
+            20.15753100022266
+          ],
+          "stats": {
+            "calls": 0,
+            "updates": 0,
+            "local_tests": 0,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "peak_cells": 0,
+            "peak_bytes": 0
+          }
+        }
+      },
+      "validation_seconds": 0.006875469999613415
+    },
+    "very_large": {
+      "indices": [
+        81943761,
+        23007312,
+        73002744,
+        44230343,
+        75598011,
+        24633923,
+        88904232,
+        69611148
+      ],
+      "primes": [
+        1652857343,
+        433170677,
+        1463612939,
+        863347453,
+        1518425723,
+        465573343,
+        1800890849,
+        1392116939
+      ],
+      "count": 8,
+      "modes": {
+        "SC32-R": {
+          "median_ms": 648.2986430000892,
+          "runs_ms": [
+            665.1057479998599,
+            631.8488090000756,
+            648.2986430000892
+          ],
+          "stats": {
+            "calls": 72,
+            "updates": 226942294,
+            "local_tests": 45,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "peak_cells": 97990,
+            "peak_bytes": 0
+          }
+        },
+        "compressed": {
+          "median_ms": 186.04991899974266,
+          "runs_ms": [
+            188.91366699972423,
+            186.04991899974266,
+            183.81304099966655
+          ],
+          "stats": {
+            "calls": 57,
+            "updates": 98042413,
+            "local_tests": 46,
+            "local_span": 255,
+            "local_marks": 539,
+            "local_attempts": 8,
+            "peak_cells": 48994,
+            "peak_bytes": 378872
+          }
+        },
+        "local": {
+          "median_ms": 98.86152299986861,
+          "runs_ms": [
+            97.9840449999756,
+            98.86152299986861,
+            101.2366199997814
+          ],
+          "stats": {
+            "calls": 32,
+            "updates": 53818353,
+            "local_tests": 3460,
+            "local_span": 8057,
+            "local_marks": 16913,
+            "local_attempts": 8,
+            "peak_cells": 48994,
+            "peak_bytes": 379976
+          }
+        },
+        "wide": {
+          "median_ms": 79.23785399998451,
+          "runs_ms": [
+            79.23785399998451,
+            81.19416399995316,
+            78.48665599976812
+          ],
+          "stats": {
+            "calls": 24,
+            "updates": 41139370,
+            "local_tests": 499243,
+            "local_span": 1115994,
+            "local_marks": 2357605,
+            "local_attempts": 8,
+            "peak_cells": 48994,
+            "peak_bytes": 564204
+          }
+        },
+        "guided210": {
+          "median_ms": 72.2049840001091,
+          "runs_ms": [
+            73.69734699977926,
+            67.82731499970396,
+            72.2049840001091
+          ],
+          "stats": {
+            "calls": 21,
+            "updates": 35438587,
+            "local_tests": 436223,
+            "local_span": 971406,
+            "local_marks": 2019202,
+            "local_attempts": 8,
+            "peak_cells": 42950,
+            "peak_bytes": 749592
+          }
+        },
+        "guided30": {
+          "median_ms": 71.32913800023744,
+          "runs_ms": [
+            72.30845899994165,
+            71.32913800023744,
+            69.03409000005922
+          ],
+          "stats": {
+            "calls": 21,
+            "updates": 36178473,
+            "local_tests": 436223,
+            "local_span": 971406,
+            "local_marks": 2019202,
+            "local_attempts": 8,
+            "peak_cells": 42950,
+            "peak_bytes": 749592
+          }
+        },
+        "guided2310": {
+          "median_ms": 68.6033850001877,
+          "runs_ms": [
+            65.95662100016852,
+            69.96087099969373,
+            68.6033850001877
+          ],
+          "stats": {
+            "calls": 21,
+            "updates": 34699457,
+            "local_tests": 436223,
+            "local_span": 971406,
+            "local_marks": 2019202,
+            "local_attempts": 8,
+            "peak_cells": 42950,
+            "peak_bytes": 749592
+          }
+        },
+        "Lehmer": {
+          "median_ms": 192.26467700036665,
+          "runs_ms": [
+            201.10178000004453,
+            187.20932699989135,
+            192.26467700036665
+          ],
+          "stats": {
+            "calls": 0,
+            "updates": 0,
+            "local_tests": 0,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "peak_cells": 0,
+            "peak_bytes": 0
+          }
+        }
+      },
+      "validation_seconds": 0.06709662000002936
+    },
+    "extended": {
+      "indices": [
+        299270337,
+        268043353,
+        331753095,
+        179344241
+      ],
+      "primes": [
+        6444847463,
+        5741267747,
+        7180295873,
+        3765547631
+      ],
+      "count": 4,
+      "modes": {
+        "SC32-R": {
+          "median_ms": 1013.209414999892,
+          "runs_ms": [
+            1040.7043059999523,
+            1001.1539050001375,
+            1013.209414999892
+          ],
+          "stats": {
+            "calls": 34,
+            "updates": 353898745,
+            "local_tests": 24,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "peak_cells": 196172,
+            "peak_bytes": 0
+          }
+        },
+        "compressed": {
+          "median_ms": 305.02067499992336,
+          "runs_ms": [
+            297.32320799985246,
+            305.02067499992336,
+            310.4794679998122
+          ],
+          "stats": {
+            "calls": 32,
+            "updates": 167881633,
+            "local_tests": 33,
+            "local_span": 133,
+            "local_marks": 275,
+            "local_attempts": 4,
+            "peak_cells": 98086,
+            "peak_bytes": 758026
+          }
+        },
+        "local": {
+          "median_ms": 153.14566200004265,
+          "runs_ms": [
+            151.81901500000095,
+            153.14566200004265,
+            155.73702999972738
+          ],
+          "stats": {
+            "calls": 16,
+            "updates": 84802564,
+            "local_tests": 3964,
+            "local_span": 8506,
+            "local_marks": 18542,
+            "local_attempts": 4,
+            "peak_cells": 98086,
+            "peak_bytes": 761550
+          }
+        },
+        "wide": {
+          "median_ms": 142.31203500003176,
+          "runs_ms": [
+            138.89846799975203,
+            147.65443499982212,
+            142.31203500003176
+          ],
+          "stats": {
+            "calls": 14,
+            "updates": 76105877,
+            "local_tests": 397145,
+            "local_span": 875119,
+            "local_marks": 1901174,
+            "local_attempts": 4,
+            "peak_cells": 98086,
+            "peak_bytes": 1149177
+          }
+        },
+        "guided210": {
+          "median_ms": 107.45663299985608,
+          "runs_ms": [
+            100.30866599981891,
+            107.45663299985608,
+            108.28494100042008
+          ],
+          "stats": {
+            "calls": 11,
+            "updates": 55351452,
+            "local_tests": 225247,
+            "local_span": 499066,
+            "local_marks": 1088441,
+            "local_attempts": 4,
+            "peak_cells": 85916,
+            "peak_bytes": 1091269
+          }
+        },
+        "guided30": {
+          "median_ms": 108.39911099992605,
+          "runs_ms": [
+            106.75727300031213,
+            111.35090999960084,
+            108.39911099992605
+          ],
+          "stats": {
+            "calls": 11,
+            "updates": 56185314,
+            "local_tests": 225247,
+            "local_span": 499066,
+            "local_marks": 1088441,
+            "local_attempts": 4,
+            "peak_cells": 85916,
+            "peak_bytes": 1091269
+          }
+        },
+        "guided2310": {
+          "median_ms": 102.588631999879,
+          "runs_ms": [
+            102.42523800025083,
+            104.46658899991235,
+            102.588631999879
+          ],
+          "stats": {
+            "calls": 11,
+            "updates": 54517986,
+            "local_tests": 225247,
+            "local_span": 499066,
+            "local_marks": 1088441,
+            "local_attempts": 4,
+            "peak_cells": 85916,
+            "peak_bytes": 1091269
+          }
+        },
+        "Lehmer": {
+          "median_ms": 384.91536399988036,
+          "runs_ms": [
+            384.91536399988036,
+            378.04007700015063,
+            398.1381529997634
+          ],
+          "stats": {
+            "calls": 0,
+            "updates": 0,
+            "local_tests": 0,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "peak_cells": 0,
+            "peak_bytes": 0
+          }
+        }
+      },
+      "validation_seconds": 0.15334960200016212
+    },
+    "prior_very_large": {
+      "indices": [
+        40235940,
+        87246010,
+        79421847,
+        72561093,
+        81869585,
+        66706812,
+        60889510,
+        10844064
+      ],
+      "primes": [
+        781359277,
+        1765580329,
+        1599365891,
+        1454301841,
+        1651280429,
+        1331045257,
+        1209095843,
+        195507941
+      ],
+      "count": 8,
+      "modes": {
+        "SC32-R": {
+          "median_ms": 522.354949000146,
+          "runs_ms": [
+            528.1113070000174,
+            522.1912080000948,
+            522.354949000146
+          ],
+          "stats": {
+            "calls": 56,
+            "updates": 186693378,
+            "local_tests": 32,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "peak_cells": 97070,
+            "peak_bytes": 0
+          }
+        },
+        "compressed": {
+          "median_ms": 179.16979600022387,
+          "runs_ms": [
+            182.4577140000656,
+            177.51728700022795,
+            179.16979600022387
+          ],
+          "stats": {
+            "calls": 56,
+            "updates": 93067227,
+            "local_tests": 33,
+            "local_span": 258,
+            "local_marks": 579,
+            "local_attempts": 8,
+            "peak_cells": 48534,
+            "peak_bytes": 375277
+          }
+        },
+        "local": {
+          "median_ms": 102.60734700023022,
+          "runs_ms": [
+            103.28610900023705,
+            102.45979100000113,
+            102.60734700023022
+          ],
+          "stats": {
+            "calls": 31,
+            "updates": 54828637,
+            "local_tests": 11725,
+            "local_span": 27582,
+            "local_marks": 56087,
+            "local_attempts": 8,
+            "peak_cells": 48534,
+            "peak_bytes": 376548
+          }
+        },
+        "wide": {
+          "median_ms": 84.63390499991874,
+          "runs_ms": [
+            84.8564240000087,
+            84.63390499991874,
+            83.56249400003435
+          ],
+          "stats": {
+            "calls": 24,
+            "updates": 42227548,
+            "local_tests": 512628,
+            "local_span": 1155193,
+            "local_marks": 2443246,
+            "local_attempts": 8,
+            "peak_cells": 48534,
+            "peak_bytes": 577384
+          }
+        },
+        "guided210": {
+          "median_ms": 71.29456599977857,
+          "runs_ms": [
+            71.29456599977857,
+            71.68603800027995,
+            65.17994999967414
+          ],
+          "stats": {
+            "calls": 21,
+            "updates": 35521253,
+            "local_tests": 190025,
+            "local_span": 422252,
+            "local_marks": 878336,
+            "local_attempts": 8,
+            "peak_cells": 42548,
+            "peak_bytes": 482325
+          }
+        },
+        "guided30": {
+          "median_ms": 68.19569300023431,
+          "runs_ms": [
+            66.03005300030418,
+            68.19569300023431,
+            68.67360400019606
+          ],
+          "stats": {
+            "calls": 21,
+            "updates": 36260635,
+            "local_tests": 190025,
+            "local_span": 422252,
+            "local_marks": 878336,
+            "local_attempts": 8,
+            "peak_cells": 42548,
+            "peak_bytes": 482325
+          }
+        },
+        "guided2310": {
+          "median_ms": 66.02841599988096,
+          "runs_ms": [
+            66.02841599988096,
+            65.97729800023444,
+            85.2868160000071
+          ],
+          "stats": {
+            "calls": 21,
+            "updates": 34782627,
+            "local_tests": 190025,
+            "local_span": 422252,
+            "local_marks": 878336,
+            "local_attempts": 8,
+            "peak_cells": 42548,
+            "peak_bytes": 482325
+          }
+        },
+        "Lehmer": {
+          "median_ms": 194.8551039999984,
+          "runs_ms": [
+            194.8551039999984,
+            186.13301000004867,
+            198.6825129997669
+          ],
+          "stats": {
+            "calls": 0,
+            "updates": 0,
+            "local_tests": 0,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "peak_cells": 0,
+            "peak_bytes": 0
+          }
+        }
+      },
+      "validation_seconds": 0.07440801799975816
+    },
+    "prior_extended": {
+      "indices": [
+        497868575,
+        304836793,
+        207124006
+      ],
+      "primes": [
+        10987992179,
+        6570616139,
+        4380238999
+      ],
+      "count": 3,
+      "modes": {
+        "SC32-R": {
+          "median_ms": 909.5167489999767,
+          "runs_ms": [
+            906.0180709998349,
+            925.3986670000813,
+            909.5167489999767
+          ],
+          "stats": {
+            "calls": 25,
+            "updates": 319011091,
+            "local_tests": 21,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "peak_cells": 240320,
+            "peak_bytes": 0
+          }
+        },
+        "compressed": {
+          "median_ms": 251.4870649997647,
+          "runs_ms": [
+            252.12000800001988,
+            244.14240900023287,
+            251.4870649997647
+          ],
+          "stats": {
+            "calls": 22,
+            "updates": 135643416,
+            "local_tests": 21,
+            "local_span": 102,
+            "local_marks": 232,
+            "local_attempts": 3,
+            "peak_cells": 120160,
+            "peak_bytes": 930642
+          }
+        },
+        "local": {
+          "median_ms": 137.6409440003954,
+          "runs_ms": [
+            150.7732599998235,
+            135.56777199983117,
+            137.6409440003954
+          ],
+          "stats": {
+            "calls": 12,
+            "updates": 74532276,
+            "local_tests": 1990,
+            "local_span": 4577,
+            "local_marks": 10056,
+            "local_attempts": 3,
+            "peak_cells": 120160,
+            "peak_bytes": 933294
+          }
+        },
+        "wide": {
+          "median_ms": 128.8116259997878,
+          "runs_ms": [
+            125.4023189999316,
+            129.67054099999586,
+            128.8116259997878
+          ],
+          "stats": {
+            "calls": 11,
+            "updates": 70414032,
+            "local_tests": 189496,
+            "local_span": 426852,
+            "local_marks": 925845,
+            "local_attempts": 3,
+            "peak_cells": 120160,
+            "peak_bytes": 1011733
+          }
+        },
+        "guided210": {
+          "median_ms": 101.21755999989546,
+          "runs_ms": [
+            101.50741000006747,
+            101.21755999989546,
+            99.43808699972578
+          ],
+          "stats": {
+            "calls": 9,
+            "updates": 53037485,
+            "local_tests": 8316,
+            "local_span": 18027,
+            "local_marks": 39320,
+            "local_attempts": 3,
+            "peak_cells": 105250,
+            "peak_bytes": 844484
+          }
+        },
+        "guided30": {
+          "median_ms": 105.08874100014509,
+          "runs_ms": [
+            110.323580000113,
+            96.64728899997499,
+            105.08874100014509
+          ],
+          "stats": {
+            "calls": 9,
+            "updates": 53795785,
+            "local_tests": 8316,
+            "local_span": 18027,
+            "local_marks": 39320,
+            "local_attempts": 3,
+            "peak_cells": 105250,
+            "peak_bytes": 844484
+          }
+        },
+        "guided2310": {
+          "median_ms": 98.11800299985407,
+          "runs_ms": [
+            108.21731299984094,
+            98.11800299985407,
+            97.75728599970535
+          ],
+          "stats": {
+            "calls": 9,
+            "updates": 52279509,
+            "local_tests": 8316,
+            "local_span": 18027,
+            "local_marks": 39320,
+            "local_attempts": 3,
+            "peak_cells": 105250,
+            "peak_bytes": 844484
+          }
+        },
+        "Lehmer": {
+          "median_ms": 363.60056100011207,
+          "runs_ms": [
+            363.60056100011207,
+            360.37238399967464,
+            374.98078200042073
+          ],
+          "stats": {
+            "calls": 0,
+            "updates": 0,
+            "local_tests": 0,
+            "local_span": 0,
+            "local_marks": 0,
+            "local_attempts": 0,
+            "peak_cells": 0,
+            "peak_bytes": 0
+          }
+        }
+      },
+      "validation_seconds": 0.1367227340001591
+    }
+  }
+}

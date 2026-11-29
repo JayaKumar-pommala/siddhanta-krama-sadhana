@@ -1,0 +1,15 @@
+{
+  "sc_cycle": 24,
+  "unit_tests_passed": 299,
+  "documentation_checks_passed": 45,
+  "benchmark_occurrences": 3055791,
+  "known_prime_labels": 174216,
+  "independently_checked_pass_occurrences": 174216,
+  "observed_errors": 0,
+  "sevenfold_comparisons": 14460,
+  "schedule_comparisons": 384,
+  "new_tests": 3,
+  "previous_python_source_modules_preserved": 100,
+  "historical_gate_promotions": 0,
+  "scope": "uint64; exact through configured B\u00b2; candidate beyond; no new external primality algorithm; prior defaults unchanged"
+}

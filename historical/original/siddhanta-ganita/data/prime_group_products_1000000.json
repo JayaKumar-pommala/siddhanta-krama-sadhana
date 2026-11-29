@@ -1,0 +1,210 @@
+{
+  "limit": 1000000,
+  "repetitions": 3,
+  "query": {
+    "cycle11": {
+      "times": [
+        0.59048,
+        0.626649,
+        0.590299
+      ],
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0,
+      "median_seconds": 0.59048,
+      "setup_median_seconds": 2.7029999955630046e-05,
+      "padded_leaves": 64,
+      "stored_integer_payload_bytes": 2071
+    },
+    "group_1": {
+      "times": [
+        0.569792,
+        0.553137,
+        0.570563
+      ],
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0,
+      "median_seconds": 0.569792,
+      "setup_median_seconds": 2.946499989775475e-05,
+      "padded_leaves": 64,
+      "stored_integer_payload_bytes": 2071
+    },
+    "group_2": {
+      "times": [
+        0.554021,
+        0.536259,
+        0.540892
+      ],
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0,
+      "median_seconds": 0.540892,
+      "setup_median_seconds": 2.551800002947857e-05,
+      "padded_leaves": 32,
+      "stored_integer_payload_bytes": 1742
+    },
+    "group_4": {
+      "times": [
+        0.539348,
+        0.520744,
+        0.541218
+      ],
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0,
+      "median_seconds": 0.539348,
+      "setup_median_seconds": 2.4235999944721698e-05,
+      "padded_leaves": 16,
+      "stored_integer_payload_bytes": 1436
+    },
+    "group_8": {
+      "times": [
+        0.536111,
+        0.515818,
+        0.521048
+      ],
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0,
+      "median_seconds": 0.521048,
+      "setup_median_seconds": 2.5888999971357407e-05,
+      "padded_leaves": 8,
+      "stored_integer_payload_bytes": 1142
+    },
+    "group_16": {
+      "times": [
+        0.531451,
+        0.521131,
+        0.526951
+      ],
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0,
+      "median_seconds": 0.526951,
+      "setup_median_seconds": 3.8336999978128006e-05,
+      "padded_leaves": 4,
+      "stored_integer_payload_bytes": 854
+    }
+  },
+  "preparation": {
+    "maximum": 1000000000000,
+    "bound": 1000000,
+    "records": {
+      "cycle11": {
+        "times": [
+          0.8910183860000416,
+          0.8919897399998717,
+          0.8500284760000341
+        ],
+        "median_seconds": 0.8910183860000416,
+        "padded_leaves": 65536,
+        "stored_integer_payload_bytes": 10573364
+      },
+      "1_paired": {
+        "times": [
+          0.8420208170000478,
+          0.8809785759999613,
+          0.8435692079999626
+        ],
+        "median_seconds": 0.8435692079999626,
+        "padded_leaves": 65536,
+        "stored_integer_payload_bytes": 10573364
+      },
+      "1_horner": {
+        "times": [
+          0.8406366419999358,
+          0.8266831690000345,
+          0.8260142019998966
+        ],
+        "median_seconds": 0.8266831690000345,
+        "padded_leaves": 65536,
+        "stored_integer_payload_bytes": 10573364
+      },
+      "1_differences": {
+        "times": [
+          0.834866963000195,
+          0.8293035950000558,
+          0.8772130150000521
+        ],
+        "median_seconds": 0.834866963000195,
+        "padded_leaves": 65536,
+        "stored_integer_payload_bytes": 10573364
+      },
+      "2_paired": {
+        "times": [
+          0.8913660150001306,
+          0.8846935100000337,
+          0.8619049620001533
+        ],
+        "median_seconds": 0.8846935100000337,
+        "padded_leaves": 32768,
+        "stored_integer_payload_bytes": 9909449
+      },
+      "2_horner": {
+        "times": [
+          0.8912838349999674,
+          0.8494658960000834,
+          0.8524126529998739
+        ],
+        "median_seconds": 0.8524126529998739,
+        "padded_leaves": 32768,
+        "stored_integer_payload_bytes": 9909449
+      },
+      "2_differences": {
+        "times": [
+          0.856720150000001,
+          0.8482533200001399,
+          0.8484311180000077
+        ],
+        "median_seconds": 0.8484311180000077,
+        "padded_leaves": 32768,
+        "stored_integer_payload_bytes": 9909449
+      },
+      "4_paired": {
+        "times": [
+          0.8384012450001137,
+          0.8397448489999988,
+          0.859331253999926
+        ],
+        "median_seconds": 0.8397448489999988,
+        "padded_leaves": 16384,
+        "stored_integer_payload_bytes": 9268875
+      },
+      "4_horner": {
+        "times": [
+          0.8436764949999542,
+          0.8498823639999955,
+          0.8557524479999756
+        ],
+        "median_seconds": 0.8498823639999955,
+        "padded_leaves": 16384,
+        "stored_integer_payload_bytes": 9268875
+      },
+      "8_paired": {
+        "times": [
+          0.858223425999995,
+          0.9100008119999075,
+          0.8344706870000209
+        ],
+        "median_seconds": 0.858223425999995,
+        "padded_leaves": 8192,
+        "stored_integer_payload_bytes": 8640343
+      },
+      "8_differences": {
+        "times": [
+          0.8528909280000789,
+          0.9184754809998594,
+          0.8409693630001129
+        ],
+        "median_seconds": 0.8528909280000789,
+        "padded_leaves": 8192,
+        "stored_integer_payload_bytes": 8640343
+      }
+    },
+    "completed_configurations": 11,
+    "status": "partial initial run plus focused repeat for 8-block paired and differences. Unmeasured combinations omitted; preparation only, not a full scan of 10^12 integers.",
+    "root_bits": 4930353
+  },
+  "note": "Query times captured to six decimals in completed log; setup medians rerun after interrupted process; independent sieve validation included in all query times."
+}

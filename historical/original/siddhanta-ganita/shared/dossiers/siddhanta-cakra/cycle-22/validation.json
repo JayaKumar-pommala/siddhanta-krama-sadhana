@@ -1,0 +1,15 @@
+{
+  "sc_cycle": 22,
+  "unit_tests_passed": 292,
+  "documentation_checks_passed": 45,
+  "benchmark_occurrences": 3032851,
+  "known_prime_labels": 151371,
+  "fresh_random_and_odd_occurrences": 2000000,
+  "observed_errors": 0,
+  "power_oracle_comparisons": 96792,
+  "new_tests": 5,
+  "historical_gate_promotions": 0,
+  "scope": "uint64; exact through B\u00b2; passing beyond coverage is candidate",
+  "previous_python_source_modules_preserved": 67,
+  "native_sc19_body_preserved": true
+}

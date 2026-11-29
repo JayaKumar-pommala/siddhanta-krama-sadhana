@@ -1,0 +1,13 @@
+{
+  "sc_cycle": 26,
+  "unit_tests_passed": 307,
+  "documentation_checks_passed": 45,
+  "benchmark_occurrences": 5211670,
+  "prime_pass_occurrences": 226300,
+  "within_dataset_distinct_pass_checks": 217215,
+  "observed_errors": 0,
+  "residue_position_checks": 20477,
+  "previous_python_source_modules_preserved": 71,
+  "historical_gate_promotions": 0,
+  "scope": "uint64; exact through configured B\u00b2; candidate above; exact common-factor exclusion; unchanged prior API defaults"
+}

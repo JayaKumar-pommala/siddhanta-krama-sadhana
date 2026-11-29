@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "siddhanta-ganita"
+version = "1.0.0"
+description = "Native Sanskrit-source-based mathematics and its applications"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+siddhanta-ganita = "src.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["src", "src.*"]

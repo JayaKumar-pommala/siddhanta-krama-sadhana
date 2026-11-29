@@ -1,0 +1,115 @@
+{
+  "batch_id": "ONDEMAND-02-A",
+  "worker": "A",
+  "mode": "proposal_only",
+  "visible_baseline_ledger_sha256": "6930b0237aeb1523887b0ffdd9beb89dda1796c0166cfa4556758042ff91b0a8",
+  "candidate_gate_reviews": [
+    {
+      "locus_id": "LIL-045",
+      "gate_names": [
+        "detailed_meaning",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "formula_and_conditions",
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-02.md",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_45",
+      "note": "Candidate only: reconcile individual gates against current ledger; no downgrade or automatic promotion."
+    },
+    {
+      "locus_id": "LIL-046",
+      "gate_names": [
+        "detailed_meaning",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "formula_and_conditions",
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-02.md",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_46",
+      "note": "Candidate only: reconcile individual gates against current ledger; no downgrade or automatic promotion."
+    },
+    {
+      "locus_id": "LIL-047",
+      "gate_names": [
+        "detailed_meaning",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "formula_and_conditions",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-02.md",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_47",
+      "note": "Candidate only: reconcile individual gates against current ledger; no downgrade or automatic promotion."
+    },
+    {
+      "locus_id": "LIL-048",
+      "gate_names": [
+        "detailed_meaning",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "formula_and_conditions",
+        "early_commentary",
+        "native_algorithm",
+        "proof_or_reasoning",
+        "documented_implementation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-02.md",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_48",
+      "note": "Candidate only: reconcile individual gates against current ledger; no downgrade or automatic promotion."
+    },
+    {
+      "locus_id": "LIL-049",
+      "gate_names": [
+        "detailed_meaning",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "formula_and_conditions",
+        "early_commentary",
+        "native_algorithm",
+        "proof_or_reasoning",
+        "documented_implementation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-02.md",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_49",
+      "note": "Candidate only: reconcile individual gates against current ledger; no downgrade or automatic promotion."
+    },
+    {
+      "locus_id": "LIL-050",
+      "gate_names": [
+        "detailed_meaning",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "formula_and_conditions",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-02.md",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_50",
+      "note": "Candidate only: reconcile individual gates against current ledger; no downgrade or automatic promotion."
+    }
+  ],
+  "additional_source": "https://scholar.uoc.ac.in/items/0df3ecc2-282e-4116-9f14-7b0891a0d584",
+  "validation": {
+    "baseline_tests_passed": 70,
+    "two_shadow_configurations": 1600,
+    "kuttaka_configurations": 13125
+  },
+  "integration": "pending_latest_master_access"
+}

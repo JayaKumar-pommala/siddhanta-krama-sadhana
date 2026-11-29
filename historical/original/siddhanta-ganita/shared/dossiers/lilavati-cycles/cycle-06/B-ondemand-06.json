@@ -1,0 +1,253 @@
+{
+  "batch_id": "ONDEMAND-06-B",
+  "worker": "B",
+  "mode": "proposal_only",
+  "visible_baseline_ledger_sha256": "6930b0237aeb1523887b0ffdd9beb89dda1796c0166cfa4556758042ff91b0a8",
+  "candidate_gate_reviews": [
+    {
+      "locus_id": "LIL-186",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-06.md#lil-186",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 186; associated prose and commentary concordance",
+      "note": "Working individual review only; do not automatically promote gates."
+    },
+    {
+      "locus_id": "LIL-187",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-06.md#lil-187",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 187; associated prose and commentary concordance",
+      "note": "Working individual review only; do not automatically promote gates."
+    },
+    {
+      "locus_id": "LIL-188",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-06.md#lil-188",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 188; associated prose and commentary concordance",
+      "note": "Working individual review only; do not automatically promote gates."
+    },
+    {
+      "locus_id": "LIL-189",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-06.md#lil-189",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 189; associated prose and commentary concordance",
+      "note": "Working individual review only; do not automatically promote gates."
+    },
+    {
+      "locus_id": "LIL-190",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-06.md#lil-190",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 190; associated prose and commentary concordance",
+      "note": "Working individual review only; do not automatically promote gates."
+    },
+    {
+      "locus_id": "LIL-191",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-06.md#lil-191",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 191; associated prose and commentary concordance",
+      "note": "Working individual review only; do not automatically promote gates."
+    },
+    {
+      "locus_id": "LIL-192",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-06.md#lil-192",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 192; associated prose and commentary concordance",
+      "note": "Working individual review only; do not automatically promote gates."
+    },
+    {
+      "locus_id": "LIL-193",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-06.md#lil-193",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 193; associated prose and commentary concordance",
+      "note": "Working individual review only; do not automatically promote gates."
+    },
+    {
+      "locus_id": "LIL-194",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-06.md#lil-194",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 194; associated prose and commentary concordance",
+      "note": "Working individual review only; do not automatically promote gates."
+    },
+    {
+      "locus_id": "LIL-195",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-06.md#lil-195",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 195; associated prose and commentary concordance",
+      "note": "Working individual review only; do not automatically promote gates."
+    },
+    {
+      "locus_id": "LIL-196",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-06.md#lil-196",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 196; associated prose and commentary concordance",
+      "note": "Working individual review only; do not automatically promote gates."
+    },
+    {
+      "locus_id": "LIL-197",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-06.md#lil-197",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 197; associated prose and commentary concordance",
+      "note": "Working individual review only; do not automatically promote gates."
+    },
+    {
+      "locus_id": "LIL-198",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-06.md#lil-198",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 198; associated prose and commentary concordance",
+      "note": "Working individual review only; do not automatically promote gates."
+    },
+    {
+      "locus_id": "LIL-199",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-06.md#lil-199",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 199; associated prose and commentary concordance",
+      "note": "Working individual review only; do not automatically promote gates."
+    },
+    {
+      "locus_id": "LIL-200",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples"
+      ],
+      "status": "PARTIAL",
+      "evidence": "B-ondemand-06.md#lil-200",
+      "source": "https://sa.wikisource.org/wiki/लीलावती_2",
+      "locator": "continuous locus 200; associated prose and commentary concordance",
+      "note": "Working individual review only; do not automatically promote gates."
+    }
+  ]
+}

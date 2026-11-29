@@ -1,0 +1,44 @@
+{
+  "version": "SC-32-R2-V1",
+  "scope": "exact arbitrary Nth prime within x<=10^11; no full prefix enumeration; no historical attribution",
+  "unit_tests_passed": 339,
+  "documentation_arithmetic_checks_passed": 45,
+  "bounded_rank_comparisons": 4236,
+  "bounded_count_comparisons": 1563,
+  "preliminary_R2_count_comparisons": 3300,
+  "exploratory_benchmark_occurrences": 91,
+  "holdout_benchmark_occurrences": 91,
+  "benchmark_occurrences": 182,
+  "independent_endpoint_checks": 364,
+  "observed_rank_errors": 0,
+  "previous_src_python_modules_preserved": 82,
+  "max_x": 100000000000,
+  "max_rank": 4118054813,
+  "max_rank_verified_prime": 99999999977,
+  "holdout": {
+    "R2": {
+      "sum_medians_ms": 563.5165905004669,
+      "calls": 172,
+      "updates": 279507707,
+      "local_marks": 5605340,
+      "local_span": 2788262,
+      "peak_bytes": 2170193
+    },
+    "V1_auto": {
+      "sum_medians_ms": 249.98896880106258,
+      "calls": 175,
+      "updates": 117466933,
+      "local_marks": 7030249,
+      "local_span": 3514784,
+      "peak_bytes": 2529235
+    },
+    "Lehmer": {
+      "sum_medians_ms": 2649.3948224007454,
+      "calls": 0,
+      "updates": 0,
+      "local_marks": 0,
+      "local_span": 0,
+      "peak_bytes": 0
+    }
+  }
+}

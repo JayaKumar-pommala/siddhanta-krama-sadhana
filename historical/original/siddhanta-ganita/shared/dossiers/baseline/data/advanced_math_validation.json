@@ -1,0 +1,18 @@
+{
+  "root_loci": 174,
+  "new_loci": 45,
+  "provisional_ocr_loci": 3,
+  "unit_tests_passed": 44,
+  "documentation_example_checks_passed": 45,
+  "kuttaka_input_combinations": 18900,
+  "chakravala_nonsquares_2_to_500": 478,
+  "prosody_patterns_lengths_0_to_12": 8191,
+  "relative_links_checked": 1419,
+  "broken_relative_links": 0,
+  "images": 26,
+  "svg_xml_parse": "passed",
+  "previous_native_modules_unchanged": 16,
+  "new_direct_folios": 0,
+  "new_early_commentary_verifications": 0,
+  "version": "1.0.0"
+}

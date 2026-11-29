@@ -1,0 +1,3 @@
+id,origin,target,decision,reason
+I-V16-01,V16,L2,experimental,Valid lifetime identity but slower in aggregate
+I-GMLRA-01,GMLRA,L1-L4,experimental,Packaging integration only

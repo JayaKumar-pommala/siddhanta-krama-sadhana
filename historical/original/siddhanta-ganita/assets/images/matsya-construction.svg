@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 505" role="img">
+<title>Matsya construction: a circle through three points</title><desc>SS 6.14–16 | two perpendicular bisectors locate the center</desc>
+<rect width="900" height="505" rx="16" fill="#ffffff"/>
+<text x="32" y="41" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" fill="#172b3d" text-anchor="start" font-weight="600">Matsya construction: a circle through three points</text>
+<text x="32" y="67" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">SS 6.14–16 | two perpendicular bisectors locate the center</text>
+<line x1="32" y1="84" x2="868" y2="84" stroke="#d8e0e6" stroke-width="1" stroke-linecap="round"/>
+<circle cx="280" cy="280" r="100" stroke="#172b3d" stroke-width="2" fill="none"/>
+<path d="M280 180 A100 100 0 0 1 280 380" stroke="#a66b13" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="280" y1="180" x2="380" y2="280" stroke="#356bb2" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="280" cy="180" r="85" stroke="#356bb2" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<circle cx="380" cy="280" r="85" stroke="#356bb2" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<circle cx="296.6458398396842" cy="263.3541601603158" r="3.8" stroke="#356bb2" stroke-width="0" fill="#356bb2"/>
+<circle cx="363.3541601603158" cy="196.64583983968416" r="3.8" stroke="#356bb2" stroke-width="0" fill="#356bb2"/>
+<line x1="411.31727983645294" y1="148.68272016354706" x2="248.68272016354706" y2="311.31727983645294" stroke="#356bb2" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="380" y1="280" x2="280" y2="380" stroke="#087d79" stroke-width="1.5" stroke-linecap="round"/>
+<circle cx="380" cy="280" r="85" stroke="#087d79" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<circle cx="280" cy="380" r="85" stroke="#087d79" stroke-width="1" fill="none" stroke-dasharray="5 4"/>
+<circle cx="296.6458398396842" cy="296.6458398396842" r="3.8" stroke="#087d79" stroke-width="0" fill="#087d79"/>
+<circle cx="363.3541601603158" cy="363.3541601603158" r="3.8" stroke="#087d79" stroke-width="0" fill="#087d79"/>
+<line x1="411.31727983645294" y1="411.31727983645294" x2="248.68272016354706" y2="248.68272016354706" stroke="#087d79" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="280" cy="180" r="3.8" stroke="#a66b13" stroke-width="0" fill="#a66b13"/>
+<text x="289" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#a66b13" text-anchor="start" font-weight="400">P1</text>
+<circle cx="380" cy="280" r="3.8" stroke="#a66b13" stroke-width="0" fill="#a66b13"/>
+<text x="389" y="272" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#a66b13" text-anchor="start" font-weight="400">P2</text>
+<circle cx="280" cy="380" r="3.8" stroke="#a66b13" stroke-width="0" fill="#a66b13"/>
+<text x="289" y="372" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#a66b13" text-anchor="start" font-weight="400">P3</text>
+<circle cx="280" cy="280" r="3.8" stroke="#172b3d" stroke-width="0" fill="#172b3d"/>
+<text x="268" y="300" font-family="DejaVu Sans, Arial, sans-serif" font-size="15" fill="#172b3d" text-anchor="end" font-weight="400">O</text>
+<rect x="590" y="145" width="270" height="183" rx="7" fill="#f3f7fa" stroke="#d8e0e6"/>
+<text x="607" y="172" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#172b3d" text-anchor="start" font-weight="600">Construction</text>
+<text x="607" y="201" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">1. Mark three points.</text>
+<text x="607" y="228" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">2. Intersect equal circles.</text>
+<text x="607" y="255" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">3. Join their intersections.</text>
+<text x="607" y="282" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">4. Meet at center O.</text>
+<text x="607" y="309" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">5. Draw through P1–P3.</text>
+<line x1="32" y1="468" x2="868" y2="468" stroke="#d8e0e6" stroke-width="1" stroke-linecap="round"/>
+<text x="32" y="490" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#536579" text-anchor="start" font-weight="400">Exact planar example; circles and bisectors represent the derived compass-and-string construction.</text>
+</svg>

@@ -1,0 +1,1197 @@
+{
+  "seed": 270071,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "results": {
+    "fresh_random_u64": {
+      "count": 1000000,
+      "known_primes": 23188,
+      "sha256_native_u64": "30f13fd3f52586e494bec1e036ca54bb0320d830089f4714ed0c7e70175c8c85",
+      "validation_seconds": 1.632509179002227,
+      "independently_checked_pass_occurrences": 23188,
+      "distinct_passes_validated": 23188,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.08341025600020657,
+          "runs": [
+            0.08330145999934757,
+            0.086802206998982,
+            0.08115428600285668,
+            0.08341025600020657,
+            0.09859062200121116
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct": {
+          "seconds": 0.0816573789998074,
+          "runs": [
+            0.0816573789998074,
+            0.08133251800245489,
+            0.08317797700146912,
+            0.09002349499860429,
+            0.08049803499670816
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "long_prefix": {
+          "seconds": 0.08159597799749463,
+          "runs": [
+            0.08667089200025657,
+            0.08045786900038365,
+            0.08159597799749463,
+            0.08576752499720897,
+            0.0798989859977155
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_prefix": {
+          "seconds": 0.0826528129982762,
+          "runs": [
+            0.08409209399906103,
+            0.0826528129982762,
+            0.0805101369987824,
+            0.08577756200247677,
+            0.08166229400012526
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "native_power": {
+          "seconds": 0.0843485849982244,
+          "runs": [
+            0.0843485849982244,
+            0.08429855199938174,
+            0.08496458200170309,
+            0.08642998300274485,
+            0.0839511410013074
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_power": {
+          "seconds": 0.08381171700239065,
+          "runs": [
+            0.08498559000145178,
+            0.08385849000114831,
+            0.08111833899965859,
+            0.08381171700239065,
+            0.0826771979991463
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "prefix_power": {
+          "seconds": 0.08647768200171413,
+          "runs": [
+            0.08791956400091294,
+            0.08568063400161918,
+            0.08647768200171413,
+            0.09306124700015062,
+            0.08389282499774708
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "all": {
+          "seconds": 0.08305481999923359,
+          "runs": [
+            0.08566796900049667,
+            0.08305481999923359,
+            0.08420265200038557,
+            0.08127493199935998,
+            0.08062147499731509
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.22975773199868854,
+          "runs": [
+            0.22919732599984854,
+            0.22922346999985166,
+            0.23367168600088917,
+            0.2427206610009307,
+            0.22975773199868854
+          ],
+          "passes": 23188,
+          "exact": 10,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.14576062000196544,
+          "runs": [
+            0.149924656998337,
+            0.14436086199930287,
+            0.14576062000196544,
+            0.14456988600068144,
+            0.14611802799845464
+          ],
+          "passes": 23188,
+          "exact": 23188,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "fresh_odd_u64": {
+      "count": 1000000,
+      "known_primes": 46143,
+      "sha256_native_u64": "692a7a74f26e0cbb7c8f301db06ec1f3ff87bbcbe14e02b93f98cf9c3765401f",
+      "validation_seconds": 3.7943211080018955,
+      "independently_checked_pass_occurrences": 46143,
+      "distinct_passes_validated": 46143,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.15678990200103726,
+          "runs": [
+            0.15678990200103726,
+            0.15348040500248317,
+            0.15408713999931933,
+            0.1656985480003641,
+            0.1605658440021216
+          ],
+          "passes": 46143,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct": {
+          "seconds": 0.1490577350014064,
+          "runs": [
+            0.1565162050028448,
+            0.14871059500001138,
+            0.1490577350014064,
+            0.14907125999889104,
+            0.1485608900002262
+          ],
+          "passes": 46143,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "long_prefix": {
+          "seconds": 0.15575607500068145,
+          "runs": [
+            0.15333310300047742,
+            0.1545628329986357,
+            0.15575607500068145,
+            0.18574049399830983,
+            0.16052296300040325
+          ],
+          "passes": 46143,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_prefix": {
+          "seconds": 0.15198140000211424,
+          "runs": [
+            0.16455285499978345,
+            0.14916761699714698,
+            0.15674392900109524,
+            0.15117490100237774,
+            0.15198140000211424
+          ],
+          "passes": 46143,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "native_power": {
+          "seconds": 0.1606067520006036,
+          "runs": [
+            0.2118512320012087,
+            0.1606067520006036,
+            0.1578747960011242,
+            0.16842635499779135,
+            0.15851541300071403
+          ],
+          "passes": 46143,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_power": {
+          "seconds": 0.15891035899767303,
+          "runs": [
+            0.17372943900045357,
+            0.15235673999995925,
+            0.156636666997656,
+            0.15986811900074827,
+            0.15891035899767303
+          ],
+          "passes": 46143,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "prefix_power": {
+          "seconds": 0.16331361600168748,
+          "runs": [
+            0.16331361600168748,
+            0.16357059300207766,
+            0.1664916430017911,
+            0.1551489039993612,
+            0.15947708200110355
+          ],
+          "passes": 46143,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "all": {
+          "seconds": 0.15483293900251738,
+          "runs": [
+            0.19353722099913284,
+            0.15397039799790946,
+            0.1676834499994584,
+            0.15483293900251738,
+            0.1537638939989847
+          ],
+          "passes": 46143,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.4355848419982067,
+          "runs": [
+            0.43449261099885916,
+            0.4332517850016302,
+            0.4355848419982067,
+            0.4565604780000285,
+            0.437142570001015
+          ],
+          "passes": 46143,
+          "exact": 10,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.28779117899830453,
+          "runs": [
+            0.28350992299965583,
+            0.28779117899830453,
+            0.2751553859998239,
+            0.2924166669981787,
+            0.29961890400227276
+          ],
+          "passes": 46143,
+          "exact": 46143,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "dense_small": {
+      "count": 1000000,
+      "known_primes": 78498,
+      "sha256_native_u64": "22bfd6d2627e40db8748b193e7d32519f8c328a780d8aebb9ca6d800dc206b9d",
+      "validation_seconds": 0.2846768300005351,
+      "independently_checked_pass_occurrences": 78498,
+      "distinct_passes_validated": 78498,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.0015973789995769039,
+          "runs": [
+            0.001720382999337744,
+            0.0015973789995769039,
+            0.0015216659994621295,
+            0.0013983610006107483,
+            0.0016643790004309267
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct": {
+          "seconds": 0.0016704379995644558,
+          "runs": [
+            0.0017292560005444102,
+            0.0017616650002310053,
+            0.0016704379995644558,
+            0.001522375998320058,
+            0.0014688329974887893
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "long_prefix": {
+          "seconds": 0.0015272180025931448,
+          "runs": [
+            0.0015272180025931448,
+            0.0015023220003058668,
+            0.001958682001713896,
+            0.0014977220016589854,
+            0.0015313830008381046
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_prefix": {
+          "seconds": 0.001600462001078995,
+          "runs": [
+            0.0019106480031041428,
+            0.001600462001078995,
+            0.0020291459986765403,
+            0.001494762000220362,
+            0.0014846270023554098
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "native_power": {
+          "seconds": 0.0016457470010209363,
+          "runs": [
+            0.0018911730003310367,
+            0.0016457470010209363,
+            0.0017960980003408622,
+            0.0015308479996747337,
+            0.0015132320004340727
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_power": {
+          "seconds": 0.0016399730011471547,
+          "runs": [
+            0.001876673999504419,
+            0.0015364190003310796,
+            0.0016978919993562158,
+            0.0016399730011471547,
+            0.0014743589999852702
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "prefix_power": {
+          "seconds": 0.0016733230004319921,
+          "runs": [
+            0.0018666140022105537,
+            0.0016733230004319921,
+            0.0015436799985764083,
+            0.0019210329992347397,
+            0.0016579000002820976
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "all": {
+          "seconds": 0.0020114790022489615,
+          "runs": [
+            0.0020114790022489615,
+            0.0017928400011442136,
+            0.0021587730007013306,
+            0.0022437690022343304,
+            0.0014973510005802382
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.13317504899896448,
+          "runs": [
+            0.12944206700194627,
+            0.1345083030028036,
+            0.13060291399960988,
+            0.13317504899896448,
+            0.13590867500170134
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.1278619440017792,
+          "runs": [
+            0.12479570800132933,
+            0.16830150199893978,
+            0.1294309869990684,
+            0.12387215399940033,
+            0.1278619440017792
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "prime_only": {
+      "count": 23188,
+      "known_primes": 23188,
+      "sha256_native_u64": "2904457acc3dfd91221979c8bfb919b877dc9daf84fda03b8a7dc5f22252b698",
+      "validation_seconds": 1.6012311060003412,
+      "independently_checked_pass_occurrences": 23188,
+      "distinct_passes_validated": 23188,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.025874732997181127,
+          "runs": [
+            0.025874732997181127,
+            0.0260703679996368,
+            0.025052230997971492,
+            0.025150236000627046,
+            0.028810103998694103
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct": {
+          "seconds": 0.024987281001813244,
+          "runs": [
+            0.025451609002629993,
+            0.024987281001813244,
+            0.03197427200211678,
+            0.024671896997460863,
+            0.024147781001374824
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "long_prefix": {
+          "seconds": 0.025232478001271375,
+          "runs": [
+            0.025618136998673435,
+            0.025232478001271375,
+            0.026345419999415753,
+            0.025110563001362607,
+            0.024552311002480565
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_prefix": {
+          "seconds": 0.024432439997326583,
+          "runs": [
+            0.024339848998351954,
+            0.024239262002083706,
+            0.024432439997326583,
+            0.025321042001451133,
+            0.02450419100205181
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "native_power": {
+          "seconds": 0.026345038000727072,
+          "runs": [
+            0.026345049998781178,
+            0.025860988000204088,
+            0.02478637000240269,
+            0.026345038000727072,
+            0.02644779199908953
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_power": {
+          "seconds": 0.02565386099740863,
+          "runs": [
+            0.025897022998833563,
+            0.02565386099740863,
+            0.024820779002766358,
+            0.028820089999499032,
+            0.024784976998489583
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "prefix_power": {
+          "seconds": 0.02553655100200558,
+          "runs": [
+            0.02553655100200558,
+            0.02584335500068846,
+            0.02522161700107972,
+            0.02548844600096345,
+            0.025978919002227485
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "all": {
+          "seconds": 0.024625759000628022,
+          "runs": [
+            0.027742551999835996,
+            0.024376040000788635,
+            0.024971425002149772,
+            0.024625759000628022,
+            0.02421271200000774
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.14441649099899223,
+          "runs": [
+            0.14441649099899223,
+            0.1493381509972096,
+            0.14815967400136287,
+            0.14326986900050542,
+            0.14283110500036855
+          ],
+          "passes": 23188,
+          "exact": 10,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.0781875200009381,
+          "runs": [
+            0.07536717200127896,
+            0.07992513099816279,
+            0.07949394499883056,
+            0.0781875200009381,
+            0.07645961999878637
+          ],
+          "passes": 23188,
+          "exact": 23188,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "mixed_64bit": {
+      "count": 10000,
+      "known_primes": 2560,
+      "sha256_native_u64": "26f8b60b13258e01c7d486dcc6d9445cb648fd40b16892065cccbc77f8761785",
+      "validation_seconds": 0.015804533002665266,
+      "independently_checked_pass_occurrences": 2560,
+      "distinct_passes_validated": 2560,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.002572637667374996,
+          "runs": [
+            0.002572637667374996,
+            0.0026704843330662698,
+            0.002823576665832661,
+            0.0025710913335691052,
+            0.0024554023342110063
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct": {
+          "seconds": 0.0025064930002069255,
+          "runs": [
+            0.0025064930002069255,
+            0.0037506883333359533,
+            0.0024124406663759146,
+            0.002871959666663315,
+            0.0023524973330495413
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "long_prefix": {
+          "seconds": 0.002482809000260507,
+          "runs": [
+            0.0026200143329333514,
+            0.002478865999970973,
+            0.0029099659999095215,
+            0.002482809000260507,
+            0.002383479666605126
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_prefix": {
+          "seconds": 0.002510819333110703,
+          "runs": [
+            0.0027426273336459417,
+            0.002510819333110703,
+            0.0024457143335894216,
+            0.002686627334090493,
+            0.0024518030004401226
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "native_power": {
+          "seconds": 0.0025259423321889094,
+          "runs": [
+            0.0025259423321889094,
+            0.0026193949997832533,
+            0.002486220000719186,
+            0.0025013226671338393,
+            0.0025436669990691976
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_power": {
+          "seconds": 0.0025460596662014723,
+          "runs": [
+            0.0025460596662014723,
+            0.002459559000271838,
+            0.0027699053340863125,
+            0.002611195000402707,
+            0.0025055076669862806
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "prefix_power": {
+          "seconds": 0.002592324000337006,
+          "runs": [
+            0.0027344253333770516,
+            0.002479537666658871,
+            0.0027903706662376257,
+            0.002592324000337006,
+            0.0024821436672937125
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "all": {
+          "seconds": 0.002644710332485071,
+          "runs": [
+            0.00265456733298682,
+            0.002526767332407568,
+            0.0033106400005635805,
+            0.002644710332485071,
+            0.002574532000532296
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.009360452999923533,
+          "runs": [
+            0.009451619667136887,
+            0.008795193333450394,
+            0.010631584666649966,
+            0.00886589700045685,
+            0.009360452999923533
+          ],
+          "passes": 2560,
+          "exact": 2500,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.00735390699992422,
+          "runs": [
+            0.006910451333775806,
+            0.00735390699992422,
+            0.008338838334263224,
+            0.0075954723336811485,
+            0.007158496333431685
+          ],
+          "passes": 2560,
+          "exact": 2560,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "adversarial": {
+      "count": 489,
+      "known_primes": 0,
+      "sha256_native_u64": "e41ec696ea602fcdd9138d405f43d94451e51a7b6d6fee1e75dca53c4ae55b46",
+      "validation_seconds": 1.3179997040424496e-06,
+      "independently_checked_pass_occurrences": 0,
+      "distinct_passes_validated": 0,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.00023676380005781538,
+          "runs": [
+            0.00023676380005781538,
+            0.00022809279998909916,
+            0.00024125899999489776,
+            0.0002319936500498443,
+            0.00026758135009004037
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct": {
+          "seconds": 0.00022829714998806594,
+          "runs": [
+            0.00022079759983171244,
+            0.0002153630499378778,
+            0.00023519895003119018,
+            0.00022829714998806594,
+            0.00024112069986585992
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "long_prefix": {
+          "seconds": 0.00022701714988215826,
+          "runs": [
+            0.00023031900000205496,
+            0.00022288324998953613,
+            0.00022701714988215826,
+            0.00024595150007371557,
+            0.00021770255007140803
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_prefix": {
+          "seconds": 0.00022326575017359574,
+          "runs": [
+            0.0002246787498734193,
+            0.00022037905000615865,
+            0.00025695280000945784,
+            0.00022326575017359574,
+            0.00021500490001926664
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "native_power": {
+          "seconds": 0.00023017910007183673,
+          "runs": [
+            0.00022692309994454263,
+            0.00023017910007183673,
+            0.00023576655003125778,
+            0.00024486804995831334,
+            0.00022531779995915713
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_power": {
+          "seconds": 0.00022998749991529622,
+          "runs": [
+            0.00024231249990407376,
+            0.00022908070004632464,
+            0.00022728160001861397,
+            0.00022998749991529622,
+            0.0002337911500944756
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "prefix_power": {
+          "seconds": 0.00023293855010706466,
+          "runs": [
+            0.00024196555004891708,
+            0.000224317700121901,
+            0.00023233699994307244,
+            0.00024104169988277137,
+            0.00023293855010706466
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "all": {
+          "seconds": 0.00023333744993578876,
+          "runs": [
+            0.00021728245010308456,
+            0.0002352229999814881,
+            0.0002176964999307529,
+            0.00023333744993578876,
+            0.00025661894997028865
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.0006853011500425055,
+          "runs": [
+            0.0006746740000380669,
+            0.0006868758498967508,
+            0.0007195457999841892,
+            0.0006853011500425055,
+            0.0006831823500760947
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.00023313319998123915,
+          "runs": [
+            0.00023313319998123915,
+            0.00022821585007477553,
+            0.0002450271000270732,
+            0.00023335969999607186,
+            0.0002282780000314233
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "fresh_carmichael": {
+      "count": 1181,
+      "known_primes": 0,
+      "sha256_native_u64": "168e92c4df05eae85a55a03968082c022a34c550bfd28179c66750e1a8b31bd7",
+      "validation_seconds": 1.862998033175245e-06,
+      "independently_checked_pass_occurrences": 0,
+      "distinct_passes_validated": 0,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.0007124081001165905,
+          "runs": [
+            0.0007124081001165905,
+            0.0009754889999385342,
+            0.0008703821999006322,
+            0.000639307550045487,
+            0.0006447210998885566
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct": {
+          "seconds": 0.0007075930499922834,
+          "runs": [
+            0.0008062194001468015,
+            0.0009724903000460472,
+            0.0007075930499922834,
+            0.0006642622000072151,
+            0.0006473552000898053
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "long_prefix": {
+          "seconds": 0.0006749135000063688,
+          "runs": [
+            0.0009111953500905656,
+            0.000769694399969012,
+            0.0006749135000063688,
+            0.0006694543500998407,
+            0.0006464351499744225
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_prefix": {
+          "seconds": 0.0006825451500844792,
+          "runs": [
+            0.000856201550050173,
+            0.0007814234999386826,
+            0.0006733095498930198,
+            0.0006825451500844792,
+            0.0006524644000819535
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "native_power": {
+          "seconds": 0.0007234151498778374,
+          "runs": [
+            0.0010569622998445993,
+            0.0007442866999554099,
+            0.0007158120499298093,
+            0.0007234151498778374,
+            0.0006869279999591526
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_power": {
+          "seconds": 0.0006734914999469765,
+          "runs": [
+            0.0007861774998673354,
+            0.000782931150024524,
+            0.0006734914999469765,
+            0.0006685216500045499,
+            0.0006476062999354326
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "prefix_power": {
+          "seconds": 0.000693502749891195,
+          "runs": [
+            0.0008646213000247371,
+            0.0009096292000322137,
+            0.000667650450122892,
+            0.0006722196500049904,
+            0.000693502749891195
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "all": {
+          "seconds": 0.0006651364999925135,
+          "runs": [
+            0.0007969107500684913,
+            0.0007210923000457115,
+            0.0006651364999925135,
+            0.0006626589000006788,
+            0.0006525679000333184
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.00194250144995749,
+          "runs": [
+            0.0020384528999784378,
+            0.00194250144995749,
+            0.0017627166998863686,
+            0.0019499250500302878,
+            0.0017851000999144161
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.0006452518500736915,
+          "runs": [
+            0.0007056535001538578,
+            0.0007317016999877524,
+            0.0006170749999000691,
+            0.0006452518500736915,
+            0.0006424902001526788
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    }
+  }
+}

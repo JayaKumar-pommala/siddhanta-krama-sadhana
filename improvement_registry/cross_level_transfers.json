@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "transfers": [
+    {
+      "from": "historical V5",
+      "to": "L1",
+      "decision": "implemented heuristic only"
+    },
+    {
+      "from": "historical V16",
+      "to": "L2",
+      "decision": "single-chart native attempt"
+    },
+    {
+      "from": "historical V14",
+      "to": "L3",
+      "decision": "recovered baseline"
+    },
+    {
+      "from": "historical V14 count",
+      "to": "L4",
+      "decision": "native endpoint replay; formal proof open"
+    }
+  ]
+}

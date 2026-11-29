@@ -1,0 +1,22 @@
+{
+  "loci": {
+    "PARTIAL": 90,
+    "PENDING": 182
+  },
+  "gates": {
+    "PARTIAL": 1079,
+    "N/A": 14,
+    "BLOCKED": 108,
+    "PENDING": 4191,
+    "COMPLETE": 48
+  },
+  "example_records": {
+    "PENDING": 78,
+    "COMPLETE": 55,
+    "PARTIAL": 3
+  },
+  "opening_audit_loci": 54,
+  "direct_manuscript_figure_matches": 1,
+  "full_direct_transcriptions": 0,
+  "unit_tests": 70
+}

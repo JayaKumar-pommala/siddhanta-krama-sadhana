@@ -1,0 +1,87 @@
+{
+  "mode": "on-demand local verification workers",
+  "worker_processes_observed": 10,
+  "workers": [
+    {
+      "cycle": "SC-01",
+      "worker_pid": 5264,
+      "test": "test_sc01_diagonals_and_unpaired",
+      "passed": true,
+      "seconds": 3.0764894359999744,
+      "output": "test_sc01_diagonals_and_unpaired (test_siddhanta_cakra.TestCakra.test_sc01_diagonals_and_unpaired) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.002s\n\nOK\n"
+    },
+    {
+      "cycle": "SC-02",
+      "worker_pid": 5265,
+      "test": "test_sc02_intersection_and_exceptions",
+      "passed": true,
+      "seconds": 1.879817424999601,
+      "output": "test_sc02_intersection_and_exceptions (test_siddhanta_cakra.TestCakra.test_sc02_intersection_and_exceptions) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.026s\n\nOK\n"
+    },
+    {
+      "cycle": "SC-03",
+      "worker_pid": 5266,
+      "test": "test_sc03_remainder_tree",
+      "passed": true,
+      "seconds": 3.0976353969999764,
+      "output": "test_sc03_remainder_tree (test_siddhanta_cakra.TestCakra.test_sc03_remainder_tree) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.029s\n\nOK\n"
+    },
+    {
+      "cycle": "SC-04",
+      "worker_pid": 5267,
+      "test": "test_sc04_tile9",
+      "passed": true,
+      "seconds": 3.075338739000472,
+      "output": "test_sc04_tile9 (test_siddhanta_cakra.TestCakra.test_sc04_tile9) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.006s\n\nOK\n"
+    },
+    {
+      "cycle": "SC-05",
+      "worker_pid": 5268,
+      "test": "test_sc05_tile10_and_preserve_associations",
+      "passed": true,
+      "seconds": 2.954091841999798,
+      "output": "test_sc05_tile10_and_preserve_associations (test_siddhanta_cakra.TestCakra.test_sc05_tile10_and_preserve_associations) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.009s\n\nOK\n"
+    },
+    {
+      "cycle": "SC-06",
+      "worker_pid": 5269,
+      "test": "test_sc06_recursive_budget_guard",
+      "passed": true,
+      "seconds": 2.9707019140005286,
+      "output": "test_sc06_recursive_budget_guard (test_siddhanta_cakra.TestCakra.test_sc06_recursive_budget_guard) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.052s\n\nOK\n"
+    },
+    {
+      "cycle": "SC-07",
+      "worker_pid": 5270,
+      "test": "test_sc07_alternative_order_retention",
+      "passed": true,
+      "seconds": 2.8559525460004807,
+      "output": "test_sc07_alternative_order_retention (test_siddhanta_cakra.TestCakra.test_sc07_alternative_order_retention) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+    },
+    {
+      "cycle": "SC-08",
+      "worker_pid": 5271,
+      "test": "test_sc08_radial_layer",
+      "passed": true,
+      "seconds": 2.853454402999887,
+      "output": "test_sc08_radial_layer (test_siddhanta_cakra.TestCakra.test_sc08_radial_layer) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.024s\n\nOK\n"
+    },
+    {
+      "cycle": "SC-09",
+      "worker_pid": 5272,
+      "test": "test_sc09_exact_certificate_and_corruption",
+      "passed": true,
+      "seconds": 2.8902471370001876,
+      "output": "test_sc09_exact_certificate_and_corruption (test_siddhanta_cakra.TestCakra.test_sc09_exact_certificate_and_corruption) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.254s\n\nOK\n"
+    },
+    {
+      "cycle": "SC-10",
+      "worker_pid": 5273,
+      "test": "test_sc10_refusal_and_public_contract",
+      "passed": true,
+      "seconds": 3.01737471099932,
+      "output": "test_sc10_refusal_and_public_contract (test_siddhanta_cakra.TestCakra.test_sc10_refusal_and_public_contract) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+    }
+  ],
+  "all_passed": true
+}

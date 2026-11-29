@@ -1,0 +1,78 @@
+{
+  "version": "SC-32-R2-V13",
+  "benchmark_rank_occurrences": 111,
+  "benchmark_endpoint_checks": 222,
+  "observed_errors": 0,
+  "new_tests_passed": 5,
+  "bounded_count_comparisons": 3096,
+  "bounded_rank_comparisons": 624,
+  "large_count_comparisons": 72,
+  "symmetry_identity_examples": 6,
+  "documentation_checks_passed": 45,
+  "full_rank_family_regression": "25-second timeout (exit 124); not claimed passed",
+  "full_integrated_regression": "not run",
+  "previous_src_python_modules_preserved": 95,
+  "primecount": "unavailable: library and CLI absent, GitHub hostname resolution failed",
+  "primesieve": "unavailable; actual-library harness supplied",
+  "stats": {
+    "V11": {
+      "calls": 111,
+      "one_chart": 111,
+      "updates": 27022146,
+      "tail_terms": 5654505,
+      "tail_sources": 135080,
+      "symmetric_terms": 0,
+      "boundary_groups": 0,
+      "fallback_calls": 0
+    },
+    "V12": {
+      "calls": 111,
+      "one_chart": 111,
+      "updates": 26894837,
+      "tail_terms": 5546130,
+      "tail_sources": 131108,
+      "symmetric_terms": 0,
+      "boundary_groups": 0,
+      "fallback_calls": 0
+    },
+    "V12_primary": {
+      "calls": 119,
+      "one_chart": 109,
+      "updates": 27739775,
+      "tail_terms": 5537189,
+      "tail_sources": 135194,
+      "symmetric_terms": 0,
+      "boundary_groups": 0,
+      "fallback_calls": 8
+    },
+    "V13_symmetric": {
+      "calls": 111,
+      "one_chart": 111,
+      "updates": 23114024,
+      "tail_terms": 877675,
+      "tail_sources": 128565,
+      "symmetric_terms": 877675,
+      "boundary_groups": 3945,
+      "fallback_calls": 0
+    },
+    "V13_paired": {
+      "calls": 111,
+      "one_chart": 111,
+      "updates": 16555290,
+      "tail_terms": 877675,
+      "tail_sources": 128565,
+      "symmetric_terms": 877675,
+      "boundary_groups": 3945,
+      "fallback_calls": 0
+    }
+  },
+  "sum_group_median_ms": {
+    "V11": 39.87627289834563,
+    "V12": 40.637500750654,
+    "V12_primary": 38.628843149126624,
+    "V13_symmetric": 32.28832565137054,
+    "V13_paired": 35.572367897748336,
+    "Lehmer_matched": 627.1525821010982,
+    "Lehmer": 3165.5552177496247
+  }
+}

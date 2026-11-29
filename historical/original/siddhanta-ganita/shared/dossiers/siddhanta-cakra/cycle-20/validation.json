@@ -1,0 +1,13 @@
+{
+  "sc_cycle": 20,
+  "unit_tests_passed": 282,
+  "documentation_checks_passed": 45,
+  "benchmark_occurrences": 3112669,
+  "known_prime_labels": 151993,
+  "observed_errors": 0,
+  "support_layout_checks": 160000,
+  "previous_python_modules_preserved": 65,
+  "native_sc19_body_preserved": true,
+  "historical_gate_promotions": 0,
+  "scope": "uint64 raw; exact through B\u00b2; survivors beyond coverage are candidates"
+}

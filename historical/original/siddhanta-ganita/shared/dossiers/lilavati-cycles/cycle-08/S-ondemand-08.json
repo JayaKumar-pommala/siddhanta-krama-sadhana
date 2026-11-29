@@ -1,0 +1,134 @@
+{
+  "batch_id": "ONDEMAND-08-S",
+  "worker": "S",
+  "mode": "proposal_only",
+  "visible_baseline_ledger_sha256": "6930b0237aeb1523887b0ffdd9beb89dda1796c0166cfa4556758042ff91b0a8",
+  "candidate_gate_reviews": [
+    {
+      "locus_id": "LIL-127",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-08.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.74–77",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    },
+    {
+      "locus_id": "LIL-128",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-08.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.74–77",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    },
+    {
+      "locus_id": "LIL-130",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-08.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.74–77",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    },
+    {
+      "locus_id": "LIL-133",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-08.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.74–77",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    },
+    {
+      "locus_id": "LIL-135",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-08.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.74–77",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    },
+    {
+      "locus_id": "LIL-136",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-08.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed pp.74–77",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    },
+    {
+      "locus_id": "LIL-217",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-08.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p.98",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    },
+    {
+      "locus_id": "LIL-220",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-08.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p.98",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    },
+    {
+      "locus_id": "LIL-221",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-08.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p.98",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    },
+    {
+      "locus_id": "LIL-222",
+      "gate_names": [
+        "early_commentary",
+        "variants"
+      ],
+      "status": "PARTIAL",
+      "evidence": "S-ondemand-08.md",
+      "source": "https://scholar.uoc.ac.in/server/api/core/bitstreams/071119d2-4ef4-4fcd-a245-860b8d9572a7/content",
+      "locator": "printed p.98",
+      "note": "Working review or printed apparatus evidence only. No full-locus completion, independent linguistic proofreading or direct handwritten transcription claimed."
+    }
+  ],
+  "validation": {
+    "cycle08_test_methods": 11,
+    "integrated_test_methods": 126,
+    "independent_documentation_checks": 45
+  },
+  "historical_gate_promotions": 0
+}

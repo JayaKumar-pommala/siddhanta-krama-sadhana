@@ -1,0 +1,257 @@
+{
+  "batch_id": "ONDEMAND-04-A",
+  "worker": "A",
+  "mode": "proposal_only",
+  "visible_baseline_ledger_sha256": "6930b0237aeb1523887b0ffdd9beb89dda1796c0166cfa4556758042ff91b0a8",
+  "candidate_gate_reviews": [
+    {
+      "locus_id": "LIL-064",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-04.md#lil-064",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_64",
+      "note": "Working semantic/lexical review; full diplomatic root transcription and independent proofreading not claimed. Reconcile against current ledger; no automatic gate promotion."
+    },
+    {
+      "locus_id": "LIL-065",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm",
+        "documented_implementation",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-04.md#lil-065",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_65",
+      "note": "Working semantic/lexical review; full diplomatic root transcription and independent proofreading not claimed. Reconcile against current ledger; no automatic gate promotion."
+    },
+    {
+      "locus_id": "LIL-066",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm",
+        "documented_implementation",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-04.md#lil-066",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_66",
+      "note": "Working semantic/lexical review; full diplomatic root transcription and independent proofreading not claimed. Reconcile against current ledger; no automatic gate promotion."
+    },
+    {
+      "locus_id": "LIL-067",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-04.md#lil-067",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_67",
+      "note": "Working semantic/lexical review; full diplomatic root transcription and independent proofreading not claimed. Reconcile against current ledger; no automatic gate promotion."
+    },
+    {
+      "locus_id": "LIL-068",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-04.md#lil-068",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_68",
+      "note": "Working semantic/lexical review; full diplomatic root transcription and independent proofreading not claimed. Reconcile against current ledger; no automatic gate promotion."
+    },
+    {
+      "locus_id": "LIL-069",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-04.md#lil-069",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_69",
+      "note": "Working semantic/lexical review; full diplomatic root transcription and independent proofreading not claimed. Reconcile against current ledger; no automatic gate promotion."
+    },
+    {
+      "locus_id": "LIL-070",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-04.md#lil-070",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_70",
+      "note": "Working semantic/lexical review; full diplomatic root transcription and independent proofreading not claimed. Reconcile against current ledger; no automatic gate promotion."
+    },
+    {
+      "locus_id": "LIL-071",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-04.md#lil-071",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_71",
+      "note": "Working semantic/lexical review; full diplomatic root transcription and independent proofreading not claimed. Reconcile against current ledger; no automatic gate promotion."
+    },
+    {
+      "locus_id": "LIL-072",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-04.md#lil-072",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_72",
+      "note": "Working semantic/lexical review; full diplomatic root transcription and independent proofreading not claimed. Reconcile against current ledger; no automatic gate promotion."
+    },
+    {
+      "locus_id": "LIL-073",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm",
+        "documented_implementation",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-04.md#lil-073",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_73",
+      "note": "Working semantic/lexical review; full diplomatic root transcription and independent proofreading not claimed. Reconcile against current ledger; no automatic gate promotion."
+    },
+    {
+      "locus_id": "LIL-074",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-04.md#lil-074",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_74",
+      "note": "Working semantic/lexical review; full diplomatic root transcription and independent proofreading not claimed. Reconcile against current ledger; no automatic gate promotion."
+    },
+    {
+      "locus_id": "LIL-075",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-04.md#lil-075",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_75",
+      "note": "Working semantic/lexical review; full diplomatic root transcription and independent proofreading not claimed. Reconcile against current ledger; no automatic gate promotion."
+    },
+    {
+      "locus_id": "LIL-076",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "original_examples",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-04.md#lil-076",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_76",
+      "note": "Working semantic/lexical review; full diplomatic root transcription and independent proofreading not claimed. Reconcile against current ledger; no automatic gate promotion."
+    },
+    {
+      "locus_id": "LIL-077",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions",
+        "proof_or_reasoning",
+        "native_algorithm",
+        "documented_implementation",
+        "tests_and_independent_validation"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-04.md#lil-077",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_77",
+      "note": "Working semantic/lexical review; full diplomatic root transcription and independent proofreading not claimed. Reconcile against current ledger; no automatic gate promotion."
+    },
+    {
+      "locus_id": "LIL-078",
+      "gate_names": [
+        "translation",
+        "technical_terms",
+        "anvaya_or_procedure",
+        "detailed_meaning",
+        "formula_and_conditions"
+      ],
+      "status": "PARTIAL",
+      "evidence": "A-ondemand-04.md#lil-078",
+      "source": "https://tylergneill.github.io/gretil-mirror/gretil/corpustei/transformations/html/sa_bhAskara-lIlAvatI.htm",
+      "locator": "Lil_78",
+      "note": "Working semantic/lexical review; full diplomatic root transcription and independent proofreading not claimed. Reconcile against current ledger; no automatic gate promotion."
+    }
+  ]
+}

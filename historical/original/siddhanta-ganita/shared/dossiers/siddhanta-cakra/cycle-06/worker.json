@@ -1,0 +1,8 @@
+{
+  "cycle": "SC-06",
+  "worker_pid": 5269,
+  "test": "test_sc06_recursive_budget_guard",
+  "passed": true,
+  "seconds": 2.9707019140005286,
+  "output": "test_sc06_recursive_budget_guard (test_siddhanta_cakra.TestCakra.test_sc06_recursive_budget_guard) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.052s\n\nOK\n"
+}

@@ -1,0 +1,139 @@
+{
+  "cases": 18,
+  "order_sets": 756,
+  "eligible_curve_sets": 269,
+  "class_parameters": 29,
+  "signed_classes": 41,
+  "basis": 20,
+  "results": {
+    "sc14": {
+      "seconds": [
+        0.034855182999308454,
+        0.03264405899972189,
+        0.03529575300126453,
+        0.03552311900057248,
+        0.04006694199961203,
+        0.03393870199943194,
+        0.03550146799898357
+      ],
+      "metrics": {
+        "cm_root_requests": 702,
+        "cm_kernel_calls": 486,
+        "descent_original": 1608,
+        "descent_actual": 804,
+        "root_reuses": 216
+      },
+      "median": 0.03529575300126453
+    },
+    "sc15full": {
+      "seconds": [
+        0.031239504000041052,
+        0.03202865599996585,
+        0.03702519099897472,
+        0.029393778999292408,
+        0.032955902999674436,
+        0.031363740999950096,
+        0.03089758200076176
+      ],
+      "metrics": {
+        "cm_root_requests": 702,
+        "character_requests": 571,
+        "character_basis_calls": 360,
+        "character_root_exclusions": 244,
+        "cm_kernel_calls": 214,
+        "descent_original": 1608,
+        "descent_actual": 804,
+        "descent_unique": 774,
+        "root_reuses": 278,
+        "basis_compositions": 113,
+        "basis_terms": 254,
+        "basis_max_terms": 3,
+        "class_root_requests": 147,
+        "class_root_compositions": 85,
+        "class_root_successes": 147
+      },
+      "median": 0.031363740999950096
+    },
+    "sc15class_only": {
+      "seconds": [
+        0.031577171001117676,
+        0.031355385999631835,
+        0.030154220999975223,
+        0.037413333000586135,
+        0.031176639999102917,
+        0.03253417599989916,
+        0.039630273000511806
+      ],
+      "metrics": {
+        "cm_root_requests": 702,
+        "character_requests": 571,
+        "character_basis_calls": 360,
+        "character_root_exclusions": 244,
+        "cm_kernel_calls": 242,
+        "descent_original": 1608,
+        "descent_actual": 804,
+        "descent_unique": 774,
+        "root_reuses": 278,
+        "class_root_requests": 147,
+        "basis_compositions": 85,
+        "basis_terms": 170,
+        "basis_max_terms": 2,
+        "class_root_compositions": 85,
+        "class_root_successes": 147
+      },
+      "median": 0.031577171001117676
+    },
+    "sc15no_compose": {
+      "seconds": [
+        0.037904413999058306,
+        0.032573259000855614,
+        0.03362885000024107,
+        0.0368968370003131,
+        0.0336520910004765,
+        0.036196552000546944,
+        0.03650065900001209
+      ],
+      "metrics": {
+        "cm_root_requests": 702,
+        "character_requests": 571,
+        "character_basis_calls": 360,
+        "character_root_exclusions": 244,
+        "cm_kernel_calls": 242,
+        "descent_original": 1608,
+        "descent_actual": 804,
+        "descent_unique": 774,
+        "root_reuses": 278,
+        "class_root_requests": 147,
+        "class_kernel_calls": 85,
+        "class_root_successes": 147
+      },
+      "median": 0.036196552000546944
+    },
+    "sc15no_character": {
+      "seconds": [
+        0.06779355700018641,
+        0.03310725700066541,
+        0.03195444300035888,
+        0.03310070999941672,
+        0.03275100700011535,
+        0.03258246600125858,
+        0.035703506999198
+      ],
+      "metrics": {
+        "cm_root_requests": 702,
+        "cm_kernel_calls": 458,
+        "descent_original": 1608,
+        "descent_actual": 804,
+        "descent_unique": 774,
+        "root_reuses": 278,
+        "basis_compositions": 113,
+        "basis_terms": 254,
+        "basis_max_terms": 3,
+        "class_root_requests": 147,
+        "class_root_compositions": 85,
+        "class_root_successes": 147
+      },
+      "median": 0.03310070999941672
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "sc_cycle": 32,
+  "unit_tests_passed": 330,
+  "documentation_checks_passed": 45,
+  "benchmark_occurrences": 2203193,
+  "prime_pass_occurrences": 139593,
+  "distinct_within_dataset_pass_checks": 138946,
+  "observed_errors": 0,
+  "exact_counts": {
+    "sc31_remaining": 87235,
+    "pruned": 87403,
+    "radical": 87403,
+    "selective": 87403
+  },
+  "lost_exact_vs_sc31": {
+    "sc31_remaining": 0,
+    "pruned": 0,
+    "radical": 0,
+    "selective": 0
+  },
+  "witness_calls": {
+    "sc31_remaining": 43558,
+    "pruned": 23563,
+    "radical": 16351,
+    "selective": 15344
+  },
+  "structured_inputs": 180000,
+  "structured_ms": {
+    "sc31_remaining": 43.81168700007265,
+    "pruned": 38.56361599986258,
+    "radical": 37.86768600008372,
+    "selective": 37.77138800012381,
+    "sc27": 31.618901000001642,
+    "gmp": 117.50035800014302,
+    "mr_matched_gmp": 61.08598999998094
+  },
+  "previous_python_modules_preserved": 78,
+  "scope": "uint64; same screening conditions; exact only after verified divisor coverage or order-based exclusion; no recursive certificates or external classifier in SC query; prior APIs preserved"
+}

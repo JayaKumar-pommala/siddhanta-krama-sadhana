@@ -1,0 +1,997 @@
+{
+  "seed": 32153179,
+  "protocol": "Five rotated warm scalar rounds; all four reverse profiles delegate small ranks <=100000 to V14 stable in this rank workload; stats and independent verification outside timing; sum of group medians.",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "results": {
+    "small": {
+      "indices": [
+        777,
+        88,
+        518,
+        224,
+        737,
+        27,
+        498,
+        299,
+        941,
+        724,
+        780,
+        774,
+        34,
+        924,
+        827,
+        395,
+        884,
+        803,
+        685,
+        767,
+        261,
+        226,
+        808,
+        387,
+        623,
+        543,
+        825,
+        742,
+        75,
+        919
+      ],
+      "primes": [
+        5903,
+        457,
+        3709,
+        1423,
+        5581,
+        103,
+        3557,
+        1979,
+        7417,
+        5479,
+        5939,
+        5879,
+        139,
+        7229,
+        6353,
+        2711,
+        6869,
+        6163,
+        5119,
+        5843,
+        1663,
+        1429,
+        6211,
+        2671,
+        4603,
+        3919,
+        6337,
+        5647,
+        379,
+        7193
+      ],
+      "modes": {
+        "V14_stable": {
+          "median_ms": 0.033171700003246464,
+          "runs_ms": [
+            0.0416352333559189,
+            0.03169816676139211,
+            0.04118109997458911,
+            0.033171700003246464,
+            0.03087779999380776
+          ],
+          "totals": {
+            "calls": 30,
+            "updates": 362,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 30
+        },
+        "reverse": {
+          "median_ms": 0.03528346666522945,
+          "runs_ms": [
+            0.0384210332413204,
+            0.03485256675048731,
+            0.03447633340935378,
+            0.035370266778045334,
+            0.03528346666522945
+          ],
+          "totals": {
+            "calls": 30,
+            "updates": 362,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 30
+        },
+        "reverse_bitmap": {
+          "median_ms": 0.03471673323171368,
+          "runs_ms": [
+            0.039378566725645214,
+            0.03740923336105576,
+            0.03469486667502982,
+            0.03471673323171368,
+            0.034237533327541314
+          ],
+          "totals": {
+            "calls": 30,
+            "updates": 362,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 30
+        },
+        "reverse_cached": {
+          "median_ms": 0.03865423326108915,
+          "runs_ms": [
+            0.03865423326108915,
+            0.03514060008455999,
+            0.03994443335007721,
+            0.03415003326760294,
+            0.04015839998222267
+          ],
+          "totals": {
+            "calls": 30,
+            "updates": 362,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 30
+        },
+        "reverse_bitmap_cached": {
+          "median_ms": 0.034844399973129235,
+          "runs_ms": [
+            0.03490116663063721,
+            0.034844399973129235,
+            0.04099889993085526,
+            0.034288900011839964,
+            0.03446063334801389
+          ],
+          "totals": {
+            "calls": 30,
+            "updates": 362,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 30
+        }
+      }
+    },
+    "medium": {
+      "indices": [
+        20145,
+        30209,
+        3428,
+        54933,
+        19385,
+        34391,
+        19533,
+        40933,
+        95054,
+        44488,
+        81723,
+        61988,
+        7545,
+        97686,
+        26288,
+        37390,
+        20091,
+        10786,
+        14503,
+        23805,
+        23095,
+        81829,
+        69091,
+        70047,
+        12282,
+        32770,
+        68077,
+        85872,
+        56394,
+        6287,
+        73232,
+        81131,
+        23605,
+        76024,
+        36423,
+        28780,
+        49726,
+        91770,
+        3886,
+        13382,
+        7116,
+        55467,
+        14999,
+        14549,
+        57625,
+        7991,
+        64981,
+        73052,
+        47865,
+        70559
+      ],
+      "primes": [
+        226547,
+        352931,
+        31957,
+        678463,
+        217271,
+        407263,
+        219053,
+        492113,
+        1230029,
+        538799,
+        1044299,
+        773453,
+        76733,
+        1266899,
+        303581,
+        445631,
+        225829,
+        113963,
+        157771,
+        272003,
+        263323,
+        1045679,
+        869927,
+        883061,
+        131477,
+        386119,
+        856381,
+        1102181,
+        697759,
+        62627,
+        926587,
+        1036067,
+        269461,
+        965407,
+        433253,
+        334771,
+        608347,
+        1183769,
+        36653,
+        144497,
+        71887,
+        685429,
+        163819,
+        158359,
+        714361,
+        81701,
+        814049,
+        924283,
+        583631,
+        890053
+      ],
+      "modes": {
+        "V14_stable": {
+          "median_ms": 0.19794969994109124,
+          "runs_ms": [
+            0.2043415999651188,
+            0.19794969994109124,
+            0.16428759990958497,
+            0.21263790004013572,
+            0.149972299914225
+          ],
+          "totals": {
+            "calls": 50,
+            "updates": 43746,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 50
+        },
+        "reverse": {
+          "median_ms": 0.17956230003619567,
+          "runs_ms": [
+            0.15743340009066742,
+            0.19311420001031365,
+            0.17956230003619567,
+            0.23410049980157055,
+            0.15853850018174853
+          ],
+          "totals": {
+            "calls": 50,
+            "updates": 43746,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 50
+        },
+        "reverse_bitmap": {
+          "median_ms": 0.16490940033691004,
+          "runs_ms": [
+            0.15707509992353152,
+            0.31102799985092133,
+            0.17111299966927618,
+            0.16490940033691004,
+            0.1585024998348672
+          ],
+          "totals": {
+            "calls": 50,
+            "updates": 43746,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 50
+        },
+        "reverse_cached": {
+          "median_ms": 0.1624294000066584,
+          "runs_ms": [
+            0.14831480002612807,
+            0.1624294000066584,
+            0.2355361997615546,
+            0.1607287002116209,
+            0.16550680011278018
+          ],
+          "totals": {
+            "calls": 50,
+            "updates": 43746,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 50
+        },
+        "reverse_bitmap_cached": {
+          "median_ms": 0.16920160014706198,
+          "runs_ms": [
+            0.15474939973501023,
+            0.1875071000540629,
+            0.19647689987323247,
+            0.15261269982147496,
+            0.16920160014706198
+          ],
+          "totals": {
+            "calls": 50,
+            "updates": 43746,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 0,
+            "symmetric_terms": 0
+          },
+          "peak_bytes": 12864,
+          "one_chart": 50
+        }
+      }
+    },
+    "large": {
+      "indices": [
+        6637174,
+        1954931,
+        5218790,
+        7841357,
+        5793211,
+        4964006,
+        2450549,
+        8570046,
+        1736694,
+        1887478,
+        8472900,
+        5297654,
+        2203981,
+        1305226,
+        382348,
+        2832447
+      ],
+      "primes": [
+        116196089,
+        31674079,
+        90033079,
+        138674171,
+        100585283,
+        85371131,
+        40295377,
+        152371409,
+        27918599,
+        30509671,
+        150536213,
+        91476109,
+        35995361,
+        20583527,
+        5524399,
+        47013409
+      ],
+      "modes": {
+        "V14_stable": {
+          "median_ms": 1.7629530011618044,
+          "runs_ms": [
+            1.877130998764187,
+            1.7629530011618044,
+            2.142860001185909,
+            1.5740099988761358,
+            1.7104710022977088
+          ],
+          "totals": {
+            "calls": 16,
+            "updates": 714360,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 46230,
+            "symmetric_terms": 44829
+          },
+          "peak_bytes": 89904,
+          "one_chart": 16
+        },
+        "reverse": {
+          "median_ms": 1.9775090004259255,
+          "runs_ms": [
+            1.9704070000443608,
+            1.7138319999503437,
+            2.048066999122966,
+            1.9775090004259255,
+            1.9916810015274677
+          ],
+          "totals": {
+            "calls": 16,
+            "updates": 615137,
+            "roots": 15662,
+            "dependencies": 7163,
+            "omitted_seeds": 290,
+            "dependency_scans": 9584,
+            "basis_marks": 7211,
+            "early_rows": 261,
+            "seed_cells": 45940,
+            "symmetric_terms": 44829
+          },
+          "peak_bytes": 94536,
+          "one_chart": 16
+        },
+        "reverse_bitmap": {
+          "median_ms": 1.8718999999691732,
+          "runs_ms": [
+            1.8041379989881534,
+            2.001132997975219,
+            2.568239000538597,
+            1.8531249988882337,
+            1.8718999999691732
+          ],
+          "totals": {
+            "calls": 16,
+            "updates": 615137,
+            "roots": 15662,
+            "dependencies": 7163,
+            "omitted_seeds": 290,
+            "dependency_scans": 9584,
+            "basis_marks": 7211,
+            "early_rows": 261,
+            "seed_cells": 45940,
+            "symmetric_terms": 44829
+          },
+          "peak_bytes": 100976,
+          "one_chart": 16
+        },
+        "reverse_cached": {
+          "median_ms": 1.5927679996821098,
+          "runs_ms": [
+            1.6781790000095498,
+            1.5879710008448455,
+            1.5927679996821098,
+            1.532741000119131,
+            1.593146997038275
+          ],
+          "totals": {
+            "calls": 16,
+            "updates": 615137,
+            "roots": 15662,
+            "dependencies": 7163,
+            "omitted_seeds": 290,
+            "dependency_scans": 9584,
+            "basis_marks": 7211,
+            "early_rows": 261,
+            "seed_cells": 45940,
+            "symmetric_terms": 44829
+          },
+          "peak_bytes": 85624,
+          "one_chart": 16
+        },
+        "reverse_bitmap_cached": {
+          "median_ms": 1.7593680022400804,
+          "runs_ms": [
+            1.668679000431439,
+            1.6604679985903203,
+            3.551336001692107,
+            1.7593680022400804,
+            1.8256459989061113
+          ],
+          "totals": {
+            "calls": 16,
+            "updates": 615137,
+            "roots": 15662,
+            "dependencies": 7163,
+            "omitted_seeds": 290,
+            "dependency_scans": 9584,
+            "basis_marks": 7211,
+            "early_rows": 261,
+            "seed_cells": 45940,
+            "symmetric_terms": 44829
+          },
+          "peak_bytes": 92064,
+          "one_chart": 16
+        }
+      }
+    },
+    "very_large": {
+      "indices": [
+        36947590,
+        43820163,
+        81200429,
+        56560014,
+        65866088,
+        87956601,
+        25743003,
+        57419630
+      ],
+      "primes": [
+        714153113,
+        854899657,
+        1637073227,
+        1118696681,
+        1313378609,
+        1780712147,
+        487732211,
+        1136626633
+      ],
+      "modes": {
+        "V14_stable": {
+          "median_ms": 6.375515000399901,
+          "runs_ms": [
+            7.638793998921756,
+            6.214944001840195,
+            6.375515000399901,
+            6.25508699886268,
+            7.773440000164555
+          ],
+          "totals": {
+            "calls": 10,
+            "updates": 3508865,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 90386,
+            "symmetric_terms": 132586
+          },
+          "peak_bytes": 292940,
+          "one_chart": 7
+        },
+        "reverse": {
+          "median_ms": 7.241274997795699,
+          "runs_ms": [
+            7.241274997795699,
+            6.4500990010856185,
+            7.408709003357217,
+            7.01147099971422,
+            7.573984999908134
+          ],
+          "totals": {
+            "calls": 10,
+            "updates": 3068672,
+            "roots": 27953,
+            "dependencies": 16829,
+            "omitted_seeds": 411,
+            "dependency_scans": 21840,
+            "basis_marks": 17261,
+            "early_rows": 265,
+            "seed_cells": 89975,
+            "symmetric_terms": 132586
+          },
+          "peak_bytes": 317170,
+          "one_chart": 7
+        },
+        "reverse_bitmap": {
+          "median_ms": 7.686922999710077,
+          "runs_ms": [
+            9.28124799975194,
+            7.269304998771986,
+            7.778195998980664,
+            7.462997000402538,
+            7.686922999710077
+          ],
+          "totals": {
+            "calls": 10,
+            "updates": 3068672,
+            "roots": 27953,
+            "dependencies": 16829,
+            "omitted_seeds": 411,
+            "dependency_scans": 21840,
+            "basis_marks": 17261,
+            "early_rows": 265,
+            "seed_cells": 89975,
+            "symmetric_terms": 132586
+          },
+          "peak_bytes": 352426,
+          "one_chart": 7
+        },
+        "reverse_cached": {
+          "median_ms": 7.085370001732372,
+          "runs_ms": [
+            6.585284998436691,
+            7.4235619977116585,
+            5.818625002575573,
+            7.085370001732372,
+            7.175416998506989
+          ],
+          "totals": {
+            "calls": 10,
+            "updates": 3068672,
+            "roots": 27953,
+            "dependencies": 16829,
+            "omitted_seeds": 411,
+            "dependency_scans": 21840,
+            "basis_marks": 17261,
+            "early_rows": 265,
+            "seed_cells": 89975,
+            "symmetric_terms": 132586
+          },
+          "peak_bytes": 288286,
+          "one_chart": 7
+        },
+        "reverse_bitmap_cached": {
+          "median_ms": 6.686386001092615,
+          "runs_ms": [
+            6.686386001092615,
+            7.515355999203166,
+            6.427167998481309,
+            7.2635260003153235,
+            6.584704999113455
+          ],
+          "totals": {
+            "calls": 10,
+            "updates": 3068672,
+            "roots": 27953,
+            "dependencies": 16829,
+            "omitted_seeds": 411,
+            "dependency_scans": 21840,
+            "basis_marks": 17261,
+            "early_rows": 265,
+            "seed_cells": 89975,
+            "symmetric_terms": 132586
+          },
+          "peak_bytes": 323542,
+          "one_chart": 7
+        }
+      }
+    },
+    "extended": {
+      "indices": [
+        466276283,
+        370191170,
+        479425831,
+        101832423
+      ],
+      "primes": [
+        10258616827,
+        8054899823,
+        10561967771,
+        2077380719
+      ],
+      "modes": {
+        "V14_stable": {
+          "median_ms": 8.4409080009209,
+          "runs_ms": [
+            9.872849001112627,
+            8.694219999597408,
+            7.860670000809478,
+            7.347026999923401,
+            8.4409080009209
+          ],
+          "totals": {
+            "calls": 4,
+            "updates": 5502235,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 116102,
+            "symmetric_terms": 216350
+          },
+          "peak_bytes": 706104,
+          "one_chart": 4
+        },
+        "reverse": {
+          "median_ms": 9.921534001477994,
+          "runs_ms": [
+            9.909438998874975,
+            9.576877000654349,
+            9.921534001477994,
+            10.10962600048515,
+            12.433975000021746
+          ],
+          "totals": {
+            "calls": 4,
+            "updates": 4427492,
+            "roots": 32712,
+            "dependencies": 24757,
+            "omitted_seeds": 582,
+            "dependency_scans": 32431,
+            "basis_marks": 26744,
+            "early_rows": 209,
+            "seed_cells": 115520,
+            "symmetric_terms": 216350
+          },
+          "peak_bytes": 771964,
+          "one_chart": 4
+        },
+        "reverse_bitmap": {
+          "median_ms": 10.912556001130724,
+          "runs_ms": [
+            11.638381001830567,
+            9.767075000127079,
+            10.988154001097428,
+            10.267216002830537,
+            10.912556001130724
+          ],
+          "totals": {
+            "calls": 4,
+            "updates": 4427492,
+            "roots": 32712,
+            "dependencies": 24757,
+            "omitted_seeds": 582,
+            "dependency_scans": 32431,
+            "basis_marks": 26744,
+            "early_rows": 209,
+            "seed_cells": 115520,
+            "symmetric_terms": 216350
+          },
+          "peak_bytes": 901764,
+          "one_chart": 4
+        },
+        "reverse_cached": {
+          "median_ms": 8.875299001374515,
+          "runs_ms": [
+            8.875299001374515,
+            9.106109999265755,
+            8.793480999884196,
+            8.740664001379628,
+            9.681483999884222
+          ],
+          "totals": {
+            "calls": 4,
+            "updates": 4427492,
+            "roots": 32712,
+            "dependencies": 24757,
+            "omitted_seeds": 582,
+            "dependency_scans": 32431,
+            "basis_marks": 26744,
+            "early_rows": 209,
+            "seed_cells": 115520,
+            "symmetric_terms": 216350
+          },
+          "peak_bytes": 701644,
+          "one_chart": 4
+        },
+        "reverse_bitmap_cached": {
+          "median_ms": 9.45564799985732,
+          "runs_ms": [
+            10.150253001484089,
+            9.022091002407251,
+            9.45564799985732,
+            8.540647999325301,
+            10.178349999478087
+          ],
+          "totals": {
+            "calls": 4,
+            "updates": 4427492,
+            "roots": 32712,
+            "dependencies": 24757,
+            "omitted_seeds": 582,
+            "dependency_scans": 32431,
+            "basis_marks": 26744,
+            "early_rows": 209,
+            "seed_cells": 115520,
+            "symmetric_terms": 216350
+          },
+          "peak_bytes": 831444,
+          "one_chart": 4
+        }
+      }
+    },
+    "upper": {
+      "indices": [
+        2883744221,
+        1206876371,
+        2128023203
+      ],
+      "primes": [
+        68952681439,
+        27756757219,
+        50206270657
+      ],
+      "modes": {
+        "V14_stable": {
+          "median_ms": 18.450978997861966,
+          "runs_ms": [
+            24.50727699761046,
+            21.030251002230216,
+            18.450978997861966,
+            16.646420997858513,
+            17.889373997604707
+          ],
+          "totals": {
+            "calls": 3,
+            "updates": 15119912,
+            "roots": 0,
+            "dependencies": 0,
+            "omitted_seeds": 0,
+            "dependency_scans": 0,
+            "basis_marks": 0,
+            "early_rows": 0,
+            "seed_cells": 213716,
+            "symmetric_terms": 524684
+          },
+          "peak_bytes": 1740248,
+          "one_chart": 3
+        },
+        "reverse": {
+          "median_ms": 27.206687998841517,
+          "runs_ms": [
+            27.245029999903636,
+            27.44563099986408,
+            26.87497499937308,
+            27.206687998841517,
+            25.615307997213677
+          ],
+          "totals": {
+            "calls": 3,
+            "updates": 11979714,
+            "roots": 57933,
+            "dependencies": 48024,
+            "omitted_seeds": 901,
+            "dependency_scans": 62652,
+            "basis_marks": 52848,
+            "early_rows": 240,
+            "seed_cells": 212815,
+            "symmetric_terms": 524684
+          },
+          "peak_bytes": 1912924,
+          "one_chart": 3
+        },
+        "reverse_bitmap": {
+          "median_ms": 28.176580999570433,
+          "runs_ms": [
+            26.463996000529733,
+            26.445553001394728,
+            28.38103500107536,
+            28.176580999570433,
+            30.87112600042019
+          ],
+          "totals": {
+            "calls": 3,
+            "updates": 11979714,
+            "roots": 57933,
+            "dependencies": 48024,
+            "omitted_seeds": 901,
+            "dependency_scans": 62652,
+            "basis_marks": 52848,
+            "early_rows": 240,
+            "seed_cells": 212815,
+            "symmetric_terms": 524684
+          },
+          "peak_bytes": 2391388,
+          "one_chart": 3
+        },
+        "reverse_cached": {
+          "median_ms": 20.657330001995433,
+          "runs_ms": [
+            20.42018599968287,
+            20.657330001995433,
+            20.615133998944657,
+            22.46716700028628,
+            23.131620000640396
+          ],
+          "totals": {
+            "calls": 3,
+            "updates": 11979714,
+            "roots": 57933,
+            "dependencies": 48024,
+            "omitted_seeds": 901,
+            "dependency_scans": 62652,
+            "basis_marks": 52848,
+            "early_rows": 240,
+            "seed_cells": 212815,
+            "symmetric_terms": 524684
+          },
+          "peak_bytes": 1741116,
+          "one_chart": 3
+        },
+        "reverse_bitmap_cached": {
+          "median_ms": 22.449347998190206,
+          "runs_ms": [
+            22.56165699873236,
+            21.22811400113278,
+            22.5337270021555,
+            22.449347998190206,
+            22.411901998566464
+          ],
+          "totals": {
+            "calls": 3,
+            "updates": 11979714,
+            "roots": 57933,
+            "dependencies": 48024,
+            "omitted_seeds": 901,
+            "dependency_scans": 62652,
+            "basis_marks": 52848,
+            "early_rows": 240,
+            "seed_cells": 212815,
+            "symmetric_terms": 524684
+          },
+          "peak_bytes": 2219580,
+          "one_chart": 3
+        }
+      }
+    }
+  }
+}

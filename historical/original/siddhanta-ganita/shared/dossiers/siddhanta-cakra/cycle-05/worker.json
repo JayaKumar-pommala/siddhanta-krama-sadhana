@@ -1,0 +1,8 @@
+{
+  "cycle": "SC-05",
+  "worker_pid": 5268,
+  "test": "test_sc05_tile10_and_preserve_associations",
+  "passed": true,
+  "seconds": 2.954091841999798,
+  "output": "test_sc05_tile10_and_preserve_associations (test_siddhanta_cakra.TestCakra.test_sc05_tile10_and_preserve_associations) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.009s\n\nOK\n"
+}

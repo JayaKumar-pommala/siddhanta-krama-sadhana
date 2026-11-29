@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" role="img">
+<title>Kapālaka: water-vessel timing</title><desc>SS 13.23 | a calibrated count of sixty sinkings in one ahoratra</desc>
+<rect width="900" height="460" rx="16" fill="#ffffff"/>
+<text x="32" y="41" font-family="DejaVu Sans, Arial, sans-serif" font-size="25" fill="#172b3d" text-anchor="start" font-weight="600">Kapālaka: water-vessel timing</text>
+<text x="32" y="67" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">SS 13.23 | a calibrated count of sixty sinkings in one ahoratra</text>
+<line x1="32" y1="84" x2="868" y2="84" stroke="#d8e0e6" stroke-width="1" stroke-linecap="round"/>
+<path d="M105 162 L125 360 Q300 397 475 360 L495 162" stroke="#172b3d" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M117 240 Q300 229 483 240 L475 360 Q300 397 125 360 Z" stroke="#356bb2" stroke-width="1" fill="#dfeffb" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M207 196 Q300 174 393 196 L372 255 Q300 296 228 255 Z" stroke="#a66b13" stroke-width="3" fill="#fff2d5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="300" cy="273" r="4" stroke="#172b3d" stroke-width="1" fill="#ffffff"/>
+<line x1="300" y1="325" x2="300" y2="280" stroke="#356bb2" stroke-width="2" stroke-linecap="round"/>
+<path d="M294 286 L300 278 L306 286" stroke="#356bb2" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300" y="159" font-family="DejaVu Sans, Arial, sans-serif" font-size="16" fill="#a66b13" text-anchor="middle" font-weight="400">Copper vessel</text>
+<text x="300" y="344" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" fill="#356bb2" text-anchor="middle" font-weight="400">Water enters through lower hole</text>
+<rect x="535" y="140" width="325" height="156" rx="7" fill="#f3f7fa" stroke="#d8e0e6"/>
+<text x="552" y="167" font-family="DejaVu Sans, Arial, sans-serif" font-size="17" fill="#172b3d" text-anchor="start" font-weight="600">Count calibration</text>
+<text x="552" y="196" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">60 sinkings = 1 ahoratra</text>
+<text x="552" y="223" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">1 sinking = 1 nadi</text>
+<text x="552" y="250" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">5 sinkings = 5 nadi</text>
+<text x="552" y="277" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" fill="#536579" text-anchor="start" font-weight="400">No hydraulic dimensions specified.</text>
+<line x1="32" y1="423" x2="868" y2="423" stroke="#d8e0e6" stroke-width="1" stroke-linecap="round"/>
+<text x="32" y="445" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#536579" text-anchor="start" font-weight="400">Schematic only; count relationship is stated, fabrication and physical calibration remain open.</text>
+</svg>

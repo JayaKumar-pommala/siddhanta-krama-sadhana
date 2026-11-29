@@ -1,0 +1,18 @@
+item,attempt,outcome,source_url
+Whish 60,archive PDF download link,redirect to mirror inaccessible to browsing tool,https://archive.org/details/raswhish59-60
+EAP790/1/153,catalogue and image viewer,catalogue returns 13 TIFF images; viewer not returning readable folio in tool,https://eap.bl.uk/archive-file/EAP790-1-153
+EAP790/1/153,direct IIIF image request from runtime,DNS failure; no image acquired,"https://images.eap.bl.uk/EAP790/EAP790_1_153/1.jp2/full/1500,/0/default.jpg"
+SS Parameśvara 1957,bibliographic acquisition,catalogue only; scan not acquired,https://rmrl.in/ta/onlinecat/73650/the-surya-siddhanta-with-the-commentary-of-paramesvara
+AB Sūryadeva 1976,PDF page screenshots,"pages 11,21,30,31,45,47–49,55–56 verified; other requests timed out",https://www.ebharatisampat.in/pdfs/ebharati-pdf-1644218746AryabhatiyaofAryabhata-Commentary-SuryadevYajan-KVSharma-Vol-3.pdf
+AB Bhāskara and Someśvara 1976,electronic witnesses,Bhāskara selected Sanskrit text accessible; Someśvara target retrieval failed,https://betaportal.textgrid.d.sub.uni-goettingen.de/browse/49kf7.0?lang=en
+AB Parameśvara 1874,PDF screenshot attempts,timed out; not used as textual authority,https://www.wilbourhall.org/pdfs/AryabhatiyaSanskrit.pdf
+AB Parameśvara verse 10,proofread Sanskrit e-text,accessible; marked as requiring second proofread,https://ambuda.org/proofing/aarybhttiiym/36/revision/3088
+AB Parameśvara 1874,alternate Wikimedia scan,success: selected Sanskrit printed pages visually checked; not manuscript,https://upload.wikimedia.org/wikipedia/commons/3/3b/The_Aryabhatiya%3B_with_the_commentary_Bhatad%C3%AEpik%C3%A2_of_Param%C3%A2d%C3%AE%C3%A7vara_%28IA_aryabhatiyawithc00arya%29.pdf
+AB Bhāskara 1976,alternate e-text,selected Gītikā passages accessible,https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AryabhaTa-AryabhaTIya-comm.htm
+SS Parameśvara 1957,Lucknow Digital Library,"digitized catalogue; registration required, pages not inspected",https://lucknowdigitallibrary.com/publications/surya-siddhanta-with-the-commentary-of-parameshvara
+SS Whish 139,archive catalogue,target folio images not acquired,https://archive.org/details/raswhish137-139
+SS Caṇḍeśvara MS 00000293,catalogue and scan listing,"1395 copy, described coverage XI–XIII outside target loci; not counted",https://commons.wikimedia.org/wiki/File:सूर्यसिद्धान्त_with_भाष्य_(IA_dli.granth.16405).pdf
+SS Madanapāla MS 00000294,catalogue and scan listing,"1402 copy, later Golādhyāya material outside target loci; not counted",https://commons.wikimedia.org/wiki/File:सूर्यसिद्धान्त_with_वासनार्णव_(IA_dli.granth.16406).pdf
+SS-MUM-293,expanded scope catalogue cross-check,Included for XI–XIII mathematical applications; original 34-locus coverage unchanged; no folio transcription,https://granthsanjeevani.com/jspui/handle/123456789/16405
+SS-MUM-294,expanded scope catalogue cross-check,Added to manuscript and commentary registry; later spherical astronomy; no folio transcription,https://granthsanjeevani.com/jspui/handle/123456789/16406
+Paramesvara SS 1957,Internet Archive public edition PDF,PDF mirror inaccessible; corrupted OCR accessible as locator only,https://archive.org/details/suryasiddhanta-shukla

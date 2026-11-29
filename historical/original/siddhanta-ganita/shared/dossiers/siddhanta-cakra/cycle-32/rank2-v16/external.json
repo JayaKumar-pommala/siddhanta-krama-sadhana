@@ -1,0 +1,11 @@
+{
+  "threads": 1,
+  "source": "actual installed libraries/CLI only",
+  "rank": {},
+  "count": {},
+  "missing": [
+    "libprimecount",
+    "libprimesieve",
+    "primecount CLI"
+  ]
+}

@@ -1,0 +1,917 @@
+{
+  "seed": 260071,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "results": {
+    "fresh_random_u64": {
+      "count": 1000000,
+      "known_primes": 23366,
+      "sha256_native_u64": "f8e517a3a3795b5bbc0a3cedecb1a34b63304e62f4860cf35401263edc0b6090",
+      "validation_seconds": 1.8013606290005555,
+      "independently_checked_pass_occurrences": 23366,
+      "distinct_passes_validated": 23366,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.08439977200032445,
+          "runs": [
+            0.0857940130008501,
+            0.08439977200032445,
+            0.08296721299848286,
+            0.0833235460013384,
+            0.085372263998579
+          ],
+          "passes": 23366,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "group": {
+          "seconds": 0.08663246300056926,
+          "runs": [
+            0.08820898799967836,
+            0.08663246300056926,
+            0.08476874799816869,
+            0.10207530900152051,
+            0.08341369600020698
+          ],
+          "passes": 23366,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.2334639740001876,
+          "runs": [
+            0.2357289609972213,
+            0.2314092080014234,
+            0.22896938899793895,
+            0.2611237370001618,
+            0.2334639740001876
+          ],
+          "passes": 23366,
+          "exact": 4,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.1495340950023092,
+          "runs": [
+            0.148725918999844,
+            0.16495254500114243,
+            0.1495340950023092,
+            0.14560750499731512,
+            0.153369935000228
+          ],
+          "passes": 23366,
+          "exact": 23366,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "fresh_odd_u64": {
+      "count": 1000000,
+      "known_primes": 45731,
+      "sha256_native_u64": "ac1a9c3ceac6efbc487464a958eee28c7545f6d19c62a76d420fc96845026009",
+      "validation_seconds": 3.4190705720029655,
+      "independently_checked_pass_occurrences": 45731,
+      "distinct_passes_validated": 45731,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.15649040599964792,
+          "runs": [
+            0.15569324399984907,
+            0.1563653939992946,
+            0.15649040599964792,
+            0.15790007499890635,
+            0.1597876929990889
+          ],
+          "passes": 45731,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "group": {
+          "seconds": 0.1626950720019522,
+          "runs": [
+            0.1626950720019522,
+            0.1537370199985162,
+            0.15642247299911105,
+            0.16491118900012225,
+            0.1681961649992445
+          ],
+          "passes": 45731,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.44050751000031596,
+          "runs": [
+            0.43524073300068267,
+            0.4362295509999967,
+            0.44050751000031596,
+            0.47480739900129265,
+            0.45139887500045006
+          ],
+          "passes": 45731,
+          "exact": 7,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.28603492499678396,
+          "runs": [
+            0.28625196299981326,
+            0.2845704350002052,
+            0.28603492499678396,
+            0.2819783439990715,
+            0.33293005200175685
+          ],
+          "passes": 45731,
+          "exact": 45731,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "dense_small": {
+      "count": 1000000,
+      "known_primes": 78498,
+      "sha256_native_u64": "22bfd6d2627e40db8748b193e7d32519f8c328a780d8aebb9ca6d800dc206b9d",
+      "validation_seconds": 0.28262335500039626,
+      "independently_checked_pass_occurrences": 78498,
+      "distinct_passes_validated": 78498,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.001725295001961058,
+          "runs": [
+            0.001725295001961058,
+            0.0019662500017147977,
+            0.0019341870029165875,
+            0.001525766998383915,
+            0.001506970998889301
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "group": {
+          "seconds": 0.003971713998907944,
+          "runs": [
+            0.004037942999275401,
+            0.004944496999087278,
+            0.003422027002670802,
+            0.003971713998907944,
+            0.002976763000333449
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.1469377120010904,
+          "runs": [
+            0.1396635189994413,
+            0.27010169999994105,
+            0.23494502899848158,
+            0.1354219610002474,
+            0.1469377120010904
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.14962195299813175,
+          "runs": [
+            0.1357015780013171,
+            0.1806464120018063,
+            0.15498941699843272,
+            0.14962195299813175,
+            0.13243607999902451
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "large_consecutive": {
+      "count": 1000000,
+      "known_primes": 24280,
+      "sha256_native_u64": "97ab13fcfc2817b8c5223ea5b516b6df74153b84bd5f2a4d4500db32bef45595",
+      "validation_seconds": 1.3560339310024574,
+      "independently_checked_pass_occurrences": 24280,
+      "distinct_passes_validated": 24280,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.07536426899969229,
+          "runs": [
+            0.07574339399798191,
+            0.07419921399923624,
+            0.08155564199842047,
+            0.07536426899969229,
+            0.07438278799963882
+          ],
+          "passes": 24280,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "group": {
+          "seconds": 0.07257419999950798,
+          "runs": [
+            0.07303719599804026,
+            0.07106521699824953,
+            0.07304403400121373,
+            0.07257419999950798,
+            0.07065456300188089
+          ],
+          "passes": 24280,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.21234056100001908,
+          "runs": [
+            0.21234056100001908,
+            0.21045969999977387,
+            0.2132842149985663,
+            0.20980409999901894,
+            0.21430778200010536
+          ],
+          "passes": 24280,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.13588671400066232,
+          "runs": [
+            0.13588671400066232,
+            0.13567099400097504,
+            0.13628831900132354,
+            0.13479808400006732,
+            0.1369411970008514
+          ],
+          "passes": 24280,
+          "exact": 24280,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "large_stride_840": {
+      "count": 200000,
+      "known_primes": 21214,
+      "sha256_native_u64": "3433059bcc00b08cf2f4ad9dcc9bbac8c71b2911024b08d6312eed8a68823ca8",
+      "validation_seconds": 1.2871717730013188,
+      "independently_checked_pass_occurrences": 21214,
+      "distinct_passes_validated": 21214,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.06012879500121926,
+          "runs": [
+            0.060319014999549836,
+            0.059373897001933074,
+            0.06012879500121926,
+            0.060928246999537805,
+            0.059497707999980776
+          ],
+          "passes": 21214,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "group": {
+          "seconds": 0.060216870999283856,
+          "runs": [
+            0.058488028997089714,
+            0.05789104900031816,
+            0.061292632002732717,
+            0.060216870999283856,
+            0.06390758300040034
+          ],
+          "passes": 21214,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.2261777300009271,
+          "runs": [
+            0.21969892400011304,
+            0.24216255500141415,
+            0.2230282559976331,
+            0.2261777300009271,
+            0.25045521600259235
+          ],
+          "passes": 21214,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.1559474460009369,
+          "runs": [
+            0.1559474460009369,
+            0.16924009200010914,
+            0.128330873001687,
+            0.1643229170003906,
+            0.12775984999825596
+          ],
+          "passes": 21214,
+          "exact": 21214,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "large_stride_210": {
+      "count": 200000,
+      "known_primes": 21100,
+      "sha256_native_u64": "9379c63c7f4310c72715dbdb647cfaeb5bbf91ef13178bd6e0417bc6fe8c1bc2",
+      "validation_seconds": 1.161915548997058,
+      "independently_checked_pass_occurrences": 21100,
+      "distinct_passes_validated": 21100,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.060336644000926754,
+          "runs": [
+            0.06190379699910409,
+            0.06011065900020185,
+            0.05950310600019293,
+            0.060336644000926754,
+            0.06187873399903765
+          ],
+          "passes": 21100,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "group": {
+          "seconds": 0.05848935100220842,
+          "runs": [
+            0.05848935100220842,
+            0.05946568000217667,
+            0.058666561999416444,
+            0.05812075699941488,
+            0.05676360099823796
+          ],
+          "passes": 21100,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.209272392999992,
+          "runs": [
+            0.20590683299815282,
+            0.21393393999824184,
+            0.2035783560022537,
+            0.209272392999992,
+            0.2115352110013191
+          ],
+          "passes": 21100,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.11474005299896817,
+          "runs": [
+            0.11456667500169715,
+            0.11862487600228633,
+            0.12015705999874626,
+            0.11474005299896817,
+            0.11422586499975296
+          ],
+          "passes": 21100,
+          "exact": 21100,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "all_composite_stride": {
+      "count": 200000,
+      "known_primes": 0,
+      "sha256_native_u64": "ed2713610a468dcf311f55a3a71d2a5661f6c7c29b4fdbadfe19a5d35464eca4",
+      "validation_seconds": 3.1410017982125282e-06,
+      "independently_checked_pass_occurrences": 0,
+      "distinct_passes_validated": 0,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.001294773999688914,
+          "runs": [
+            0.0013383730001805816,
+            0.001259658998606028,
+            0.0013626639993162826,
+            0.0010625920003803913,
+            0.001294773999688914
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "group": {
+          "seconds": 0.00013683200086234137,
+          "runs": [
+            0.0002602400018076878,
+            0.00013628500164486468,
+            0.0001365749994874932,
+            0.0001378519991703797,
+            0.00013683200086234137
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.002237040000181878,
+          "runs": [
+            0.0025702689999889117,
+            0.0023987759996089153,
+            0.002136570998118259,
+            0.002237040000181878,
+            0.0022351500010699965
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.0008510429979651235,
+          "runs": [
+            0.0008510429979651235,
+            0.0008527110003342386,
+            0.0007704670024395455,
+            0.0007426590018440038,
+            0.000996866001514718
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "repeated_shuffled": {
+      "count": 200000,
+      "known_primes": 5021,
+      "sha256_native_u64": "41633d7d0a6904ac673168fd7912557d44aa7ff8911829e55a14d41d5de965d3",
+      "validation_seconds": 0.001348803998553194,
+      "independently_checked_pass_occurrences": 5021,
+      "distinct_passes_validated": 13,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.017198151999764377,
+          "runs": [
+            0.017198151999764377,
+            0.017664498001977336,
+            0.016323620999173727,
+            0.016955983999650925,
+            0.018167156998970313
+          ],
+          "passes": 5021,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "group": {
+          "seconds": 0.0012032500017085113,
+          "runs": [
+            0.0013047379979980178,
+            0.0012032500017085113,
+            0.0012989450005989056,
+            0.0011065590006182902,
+            0.0010861350019695237
+          ],
+          "passes": 5021,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.04642222700204002,
+          "runs": [
+            0.04758921499887947,
+            0.04642222700204002,
+            0.047805138001422165,
+            0.0460081880009966,
+            0.04593488000318757
+          ],
+          "passes": 5021,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.030162327999278205,
+          "runs": [
+            0.02972058600062155,
+            0.040331726999284,
+            0.032758171000750735,
+            0.028382988999510417,
+            0.030162327999278205
+          ],
+          "passes": 5021,
+          "exact": 5021,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "adjacent_repeats": {
+      "count": 200000,
+      "known_primes": 4530,
+      "sha256_native_u64": "a879b4dee5599193c525a29e0eb62673a711925a1e9eef66bac25b49ec3b2e92",
+      "validation_seconds": 0.032707318001484964,
+      "independently_checked_pass_occurrences": 4530,
+      "distinct_passes_validated": 453,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.014150308001262601,
+          "runs": [
+            0.013417355999990832,
+            0.014038631998118944,
+            0.01470057099868427,
+            0.016755217999161687,
+            0.014150308001262601
+          ],
+          "passes": 4530,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "group": {
+          "seconds": 0.0019717730028787628,
+          "runs": [
+            0.0018120759996236302,
+            0.0020856369992543478,
+            0.001824394999857759,
+            0.002057640998827992,
+            0.0019717730028787628
+          ],
+          "passes": 4530,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.04082110899980762,
+          "runs": [
+            0.042123397000978,
+            0.04082110899980762,
+            0.03808964800191461,
+            0.03682036799727939,
+            0.042265677999239415
+          ],
+          "passes": 4530,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.025937182999768993,
+          "runs": [
+            0.025904935999278678,
+            0.025937182999768993,
+            0.032329022000340046,
+            0.02821418300300138,
+            0.025490290001471294
+          ],
+          "passes": 4530,
+          "exact": 4530,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "mixed_64bit": {
+      "count": 10000,
+      "known_primes": 2560,
+      "sha256_native_u64": "26f8b60b13258e01c7d486dcc6d9445cb648fd40b16892065cccbc77f8761785",
+      "validation_seconds": 0.022263925999141065,
+      "independently_checked_pass_occurrences": 2560,
+      "distinct_passes_validated": 2560,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.0025461823327835495,
+          "runs": [
+            0.003085481666251629,
+            0.0024466370001997952,
+            0.0024349483331510178,
+            0.0025461823327835495,
+            0.0027590143339087567
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "group": {
+          "seconds": 0.00264830266678473,
+          "runs": [
+            0.0027128473338962067,
+            0.002603415666574923,
+            0.0025101059994388684,
+            0.00264830266678473,
+            0.0027968043335325397
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.009318279000581242,
+          "runs": [
+            0.009215724333140921,
+            0.00969885533292351,
+            0.009064178332967762,
+            0.009318279000581242,
+            0.011354220000309093
+          ],
+          "passes": 2560,
+          "exact": 2500,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.007412854333476086,
+          "runs": [
+            0.007382764666544972,
+            0.007412854333476086,
+            0.007208903333472942,
+            0.007777520999904179,
+            0.007935040333298579
+          ],
+          "passes": 2560,
+          "exact": 2560,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "adversarial": {
+      "count": 489,
+      "known_primes": 0,
+      "sha256_native_u64": "e41ec696ea602fcdd9138d405f43d94451e51a7b6d6fee1e75dca53c4ae55b46",
+      "validation_seconds": 2.273001882713288e-06,
+      "independently_checked_pass_occurrences": 0,
+      "distinct_passes_validated": 0,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.00023890675001894123,
+          "runs": [
+            0.00023890675001894123,
+            0.00023615595000592293,
+            0.0002526390000639367,
+            0.0002662440499989316,
+            0.00023086740002327134
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "group": {
+          "seconds": 0.0002618414000608027,
+          "runs": [
+            0.00026580664998618884,
+            0.0002618414000608027,
+            0.00027255344994046025,
+            0.00024014515001908877,
+            0.0002605709500130615
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.0007236068498968961,
+          "runs": [
+            0.0007208177499705926,
+            0.0007453363999957219,
+            0.0006745842500095022,
+            0.0007912778000900289,
+            0.0007236068498968961
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.0002695199998925091,
+          "runs": [
+            0.00024887295003281904,
+            0.0002695199998925091,
+            0.0002840665500116302,
+            0.0002550911500293296,
+            0.0002738888000749284
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "fresh_carmichael": {
+      "count": 1181,
+      "known_primes": 0,
+      "sha256_native_u64": "168e92c4df05eae85a55a03968082c022a34c550bfd28179c66750e1a8b31bd7",
+      "validation_seconds": 2.0379993657115847e-06,
+      "independently_checked_pass_occurrences": 0,
+      "distinct_passes_validated": 0,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.0006862674501462607,
+          "runs": [
+            0.0007021250999969198,
+            0.0006573947499418864,
+            0.0006862674501462607,
+            0.0006614136500502354,
+            0.0007447121000950574
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "group": {
+          "seconds": 0.0006855296500361874,
+          "runs": [
+            0.0006789773999116733,
+            0.0006565965000845609,
+            0.0006855296500361874,
+            0.0006951823001145385,
+            0.0007299961000171607
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.0018581570000606007,
+          "runs": [
+            0.0018019980499957456,
+            0.0019788721499935493,
+            0.0018581570000606007,
+            0.001885470249908394,
+            0.0017678260999673511
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.0006647581500146771,
+          "runs": [
+            0.0006555287500304985,
+            0.0007053132500004722,
+            0.0006647581500146771,
+            0.0006215452498508966,
+            0.000700170649906795
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "large_common_factor": {
+      "count": 200000,
+      "known_primes": 0,
+      "sha256_native_u64": "21ee9003120662670f9eefc05299e1e4da7ea1b8e277cf799b71fcffbf06f9cc",
+      "validation_seconds": 3.3090000215452164e-06,
+      "independently_checked_pass_occurrences": 0,
+      "distinct_passes_validated": 0,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.011904761999176117,
+          "runs": [
+            0.011615316001552856,
+            0.012263555003301008,
+            0.011904761999176117,
+            0.015497300002607517,
+            0.011052011999709066
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "group": {
+          "seconds": 0.0001716759979899507,
+          "runs": [
+            0.0001716759979899507,
+            0.00015607599925715476,
+            0.00017748599930200726,
+            0.0012960890016984195,
+            0.00014663600086350925
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.01504379399921163,
+          "runs": [
+            0.014957709001464536,
+            0.01504379399921163,
+            0.015692234002926853,
+            0.025903112000378314,
+            0.014482919999863952
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.012898831999336835,
+          "runs": [
+            0.012748821001878241,
+            0.012898831999336835,
+            0.01322623599844519,
+            0.01287085100193508,
+            0.012918033000460127
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    }
+  }
+}

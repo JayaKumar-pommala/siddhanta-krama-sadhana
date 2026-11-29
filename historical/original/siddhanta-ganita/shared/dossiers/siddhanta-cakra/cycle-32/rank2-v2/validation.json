@@ -1,0 +1,146 @@
+{
+  "version": "SC-32-R2-V2",
+  "unit_tests_passed": 343,
+  "documentation_arithmetic_checks_passed": 45,
+  "new_unit_tests": 4,
+  "bounded_count_comparisons": 3126,
+  "bounded_rank_comparisons": 9531,
+  "benchmark_occurrences": 182,
+  "holdout_occurrences": 91,
+  "independent_endpoint_checks": 364,
+  "observed_rank_errors": 0,
+  "previous_src_python_modules_preserved": 83,
+  "max_x": 100000000000,
+  "max_rank": 4118054813,
+  "max_rank_verified_prime": 99999999977,
+  "holdout": {
+    "R2": {
+      "sum_medians_ms": 425.09477060029894,
+      "calls": 170,
+      "updates": 227326723,
+      "local_marks": 6177911,
+      "map_positions": 0,
+      "map_reused": 0,
+      "peak_bytes": 2069304
+    },
+    "V1": {
+      "sum_medians_ms": 185.59934429986242,
+      "calls": 173,
+      "updates": 95895122,
+      "local_marks": 4538095,
+      "map_positions": 0,
+      "map_reused": 0,
+      "peak_bytes": 2413383
+    },
+    "V2_compact": {
+      "sum_medians_ms": 185.9350134001943,
+      "calls": 173,
+      "updates": 95895122,
+      "local_marks": 4538095,
+      "map_positions": 1162073,
+      "map_reused": 2027154,
+      "peak_bytes": 1472967
+    },
+    "V2_balanced": {
+      "sum_medians_ms": 188.41977149904778,
+      "calls": 210,
+      "updates": 96892688,
+      "local_marks": 987668,
+      "map_positions": 1162076,
+      "map_reused": 2144043,
+      "peak_bytes": 1472967
+    },
+    "Lehmer": {
+      "sum_medians_ms": 1927.221282499795,
+      "calls": 0,
+      "updates": 0,
+      "local_marks": 0,
+      "map_positions": 0,
+      "map_reused": 0,
+      "peak_bytes": 0
+    }
+  },
+  "exploration": {
+    "R2": {
+      "sum_medians_ms": 534.5923959990614,
+      "calls": 176,
+      "updates": 290210323,
+      "local_marks": 6073103,
+      "map_positions": 0,
+      "map_reused": 0,
+      "peak_bytes": 2359676
+    },
+    "V1": {
+      "sum_medians_ms": 229.19471830000475,
+      "calls": 178,
+      "updates": 121880594,
+      "local_marks": 7550245,
+      "map_positions": 0,
+      "map_reused": 0,
+      "peak_bytes": 2733268
+    },
+    "V2_compact": {
+      "sum_medians_ms": 235.6257413014646,
+      "calls": 178,
+      "updates": 121880594,
+      "local_marks": 7550245,
+      "map_positions": 1343285,
+      "map_reused": 2401102,
+      "peak_bytes": 1668848
+    },
+    "Lehmer": {
+      "sum_medians_ms": 2547.003095499713,
+      "calls": 0,
+      "updates": 0,
+      "local_marks": 0,
+      "map_positions": 0,
+      "map_reused": 0,
+      "peak_bytes": 0
+    },
+    "V2_reuse": {
+      "sum_medians_ms": 241.00431900051262,
+      "calls": 178,
+      "updates": 121880594,
+      "local_marks": 7550245,
+      "map_positions": 1343285,
+      "map_reused": 2401102,
+      "peak_bytes": 2253872
+    },
+    "V2_wide": {
+      "sum_medians_ms": 267.89154330208476,
+      "calls": 168,
+      "updates": 118439211,
+      "local_marks": 30988199,
+      "map_positions": 1343285,
+      "map_reused": 2203200,
+      "peak_bytes": 2246360
+    },
+    "V2_tight": {
+      "sum_medians_ms": 239.5631226984733,
+      "calls": 157,
+      "updates": 120524034,
+      "local_marks": 8604468,
+      "map_positions": 1343285,
+      "map_reused": 2313588,
+      "peak_bytes": 1665148
+    },
+    "V2_balanced": {
+      "sum_medians_ms": 229.87569820033968,
+      "calls": 214,
+      "updates": 124344826,
+      "local_marks": 394786,
+      "map_positions": 1343286,
+      "map_reused": 2612363,
+      "peak_bytes": 1668848
+    },
+    "V2_balanced_tight": {
+      "sum_medians_ms": 231.6684613992038,
+      "calls": 197,
+      "updates": 124079166,
+      "local_marks": 487554,
+      "map_positions": 1343285,
+      "map_reused": 2581834,
+      "peak_bytes": 1665148
+    }
+  }
+}

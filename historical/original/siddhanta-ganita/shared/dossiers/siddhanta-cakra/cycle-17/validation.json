@@ -1,0 +1,12 @@
+{
+  "unit_tests": 264,
+  "documentation_arithmetic_checks": 45,
+  "multiple_checks": 109989,
+  "norm_checks": 4883,
+  "forward_label_checks": 3080,
+  "prior_python_modules_unchanged": 61,
+  "final_proof_attempts": 292,
+  "final_verified": 282,
+  "final_inconclusive": 10,
+  "scope": "Repeat inputs; in-memory external verification, not serialized replay"
+}

@@ -1,0 +1,11 @@
+{
+  "tests_run": 24,
+  "tests_passed": 24,
+  "new_test_methods": 15,
+  "baseline_test_methods": 9,
+  "native_domain_kernels": 8,
+  "full_domains_closed": 0,
+  "direct_folios_added": 0,
+  "local_links_checked": 116,
+  "validation_kind": "internal arithmetic and boundary tests; no new physical sky comparison"
+}

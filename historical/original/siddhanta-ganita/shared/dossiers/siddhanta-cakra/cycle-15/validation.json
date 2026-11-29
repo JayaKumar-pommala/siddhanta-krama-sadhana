@@ -1,0 +1,14 @@
+{
+  "unit_tests": 256,
+  "documentation_arithmetic_checks": 45,
+  "prior_python_modules_preserved": 57,
+  "cm_order_sets_checked": 12600,
+  "curve_set_comparisons": 4200,
+  "jacobi_comparisons": 33932,
+  "proof_runs": 466,
+  "verified_prime_certificates": 454,
+  "inconclusive": 12,
+  "new_dossier_local_links_checked": 6,
+  "missing": 0,
+  "scope": "Repeated candidate attempts, independent verifier rechecked; first archive run preceded minor bookkeeping revision"
+}

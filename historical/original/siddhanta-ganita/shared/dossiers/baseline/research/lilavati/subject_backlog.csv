@@ -1,0 +1,59 @@
+id,parent,task,status,evidence
+S01-01,S01,LIL unit definitions,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S01-02,S01,Alternate unit lists,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S01-03,S01,Interpolated/later unit passages and dating,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S02-01,S02,All multiplication layouts,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S02-02,S02,All division layouts,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S02-03,S02,Root extraction variants,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S02-04,S02,Square/cube variants,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S03-01,S03,Mixed fractions,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S03-02,S03,Nested fractions,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S03-03,S03,Fractional powers and roots,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S04-01,S04,All zero rules,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S04-02,S04,Native symbolic treatment and exceptional cases,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S05-01,S05,All inverse-operation examples,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S05-02,S05,All trial examples,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S05-03,S05,Nonproportional cases,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S05-04,S05,Remaining-portion problems,PARTIAL,OPENING_LOCUS_AUDIT.md; subject rules and examples studied; full witness/prose checks remain
+S06-01,S06,Special square constructions,PENDING,
+S06-02,S06,Mixed-root equations,PENDING,
+S06-03,S06,All paired-quantity examples,PENDING,
+S07-01,S07,Exchange calculations,PENDING,
+S07-02,S07,All higher-order historical layouts,PENDING,
+S08-01,S08,Interest,PENDING,
+S08-02,S08,Equal-profit capital,PENDING,
+S08-03,S08,Exchange,PENDING,
+S08-04,S08,Gem mixtures,PENDING,
+S08-05,S08,Other alloy rules,PENDING,
+S08-06,S08,Allocation and filling examples,PENDING,
+S09-01,S09,Independent LIL 47–49 local collation,PENDING,
+S09-02,S09,All original counting examples,PENDING,
+S10-01,S10,Inverse count,PENDING,
+S10-02,S10,Special series examples,PENDING,
+S10-03,S10,Arithmetic and geometric progression variants,PENDING,
+S11-01,S11,All field configurations,PENDING,
+S11-02,S11,Polygon constants,PENDING,
+S11-03,S11,Diagonals,PENDING,
+S11-04,S11,सूचीक्षेत्र,PENDING,
+S11-05,S11,All geometric examples,PENDING,
+S12-01,S12,Inverse arc,PENDING,
+S12-02,S12,Alternative circle formulas,PENDING,
+S12-03,S12,Full example collation,PENDING,
+S13-01,S13,Irregular mean-measure rule,PENDING,
+S13-02,S13,All excavation examples,PENDING,
+S14-01,S14,Courses,PENDING,
+S14-02,S14,Varied brick/stone constructions,PENDING,
+S15-01,S15,Sawing rules,PENDING,
+S15-02,S15,Historical measurement units,PENDING,
+S15-03,S15,All sawing examples,PENDING,
+S16-01,S16,Heap measures,PENDING,
+S16-02,S16,Material-specific profiles,PENDING,
+S16-03,S16,Wall/corner heaps,PENDING,
+S17-01,S17,Two-position measurement,PENDING,
+S17-02,S17,Other shadow rules,PENDING,
+S17-03,S17,All source examples,PENDING,
+S18-01,S18,Alternative LIL procedures,PENDING,
+S18-02,S18,All original कुट्टक examples,PENDING,
+S19-01,S19,Additional arrangements and examples,PENDING,
+S19-02,S19,Independent witnesses,PENDING,
+S19-03,S19,Applicability and counting boundaries,PENDING,

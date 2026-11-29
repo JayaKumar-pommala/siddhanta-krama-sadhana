@@ -1,0 +1,20 @@
+id,domain,status,next_gate
+M01,संख्या,Decimal place rule and existing alphabetic numeral kernel implemented,Compare named places and word numerals across sources; complete evidence registry
+M02,अङ्कगणित,"Selected arithmetic kernels plus additional Lilavati procedures; Reverse operations, trial scaling and inverse/compound proportion added",Broaden GSS exact readings and arithmetic operations
+M03,भिन्नगणित,"Selected BSS common-denominator, product, quotient rules implemented; Self-share fractions added","Mixed numbers, cancellation, compound fractions, fraction roots across sources"
+M04,वर्गमूल / घनमूल,AB digit extraction implemented; nonperfect powers retain remainder,"Additional early commentary and alternate algorithms, decimal/fraction extensions"
+M05,क्षेत्रगणित,"Rope and plane geometry plus full chord and inverse diameter; Right triangles, base segments and exact areas; general quadrilateral limitation documented",Further area transformations and quadrilateral rules
+M06,घनगणित,Globe measures and brick count implemented; Linearly varying rectangular excavation added,Independent solid geometry and alternate textual rules
+M07,वृत्तगणित,Native circle baseline and two Lilavati ratio profiles,Collate circle constructions and preserve ratio variants
+M08,ज्यागणित,Prior baseline implemented; Independent LIL approximate full-chord profile added,Cross-source tables and separate algorithms; no forced agreement
+M09,बीजगणित,Prior algebra plus restricted exact करणी operations; Root-quantity equation and square-difference reconstruction added,"General equations, multi-root procedures, eligible commentary"
+M10,कुट्टक,Lilavati quotient ladder and feasibility kernel implemented,AB/BSS independent algorithms and source example collation
+M11,चक्रवाल,Bijaganita cyclic kernel and bhavana implemented,Textual ±2/±4 shortcuts; additional examples and independent witness collation
+M12,श्रेढीगणित,"Arithmetic and geometric series, inverse progression implemented; Successive accumulations added",Additional independent source procedures and examples
+M13,क्रमचय,Distinct/repeated arrangements and restricted digit-sum counts implemented,GSS scan verification; broader choice and arrangement rules
+M14,छन्दोगणित,"Prastara, rank, recovery, counts and span implemented","Halayudha eligible commentary verification, full matra procedures"
+M15,Approximation/interpolation,Prior ज्या interpolation and new rational doubled-square approximation; Native approximate chord and comparison ledger added,"खण्डखाद्यक, other independent algorithms and their precision policies"
+M16,गोलगणित,Prior selected kernels preserved,"General spherical geometry first, astronomy-specific routines as applications"
+M17,कालगणना,Prior native time kernels preserved,"Cross-source numerical cycle systems, only where mathematical"
+M18,उपपत्ति,Prior reasoning plus cycle invariants and counting cross-checks; Derived proofs and boundary conditions documented,Separate source-stated proof from derived reasoning
+M19,Manuscript and commentary,Prior collation retained; five additional root-source traditions registered,"GSS OCR scan, Sanskrit proofreading, early commentary and handwritten folios"

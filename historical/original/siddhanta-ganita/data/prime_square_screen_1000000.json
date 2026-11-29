@@ -1,0 +1,46 @@
+{
+  "limit": 1000000,
+  "setup_seconds": 0.00033607600005325367,
+  "counts": {
+    "small": 733331,
+    "square": 265,
+    "difference": 8326,
+    "remaining_composite": 179579,
+    "remaining_prime": 78498,
+    "mod120_possible": 11849
+  },
+  "results": {
+    "baseline": {
+      "seconds": 0.6533356980000917,
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0
+    },
+    "wheel": {
+      "seconds": 0.6326123259999576,
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0
+    },
+    "square": {
+      "seconds": 0.6359343899999885,
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0
+    },
+    "residue_square": {
+      "seconds": 0.6459691039999598,
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0
+    },
+    "difference": {
+      "seconds": 0.759055998000008,
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0
+    }
+  },
+  "python": "3.13.5",
+  "note": "One sequential pass per mode; includes independent validation. Shared setup outside times. Four consecutive a positions before parity selection. No prime list in tested algorithms."
+}

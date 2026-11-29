@@ -1,0 +1,749 @@
+{
+  "seed": 270071,
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "results": {
+    "fresh_random_u64": {
+      "count": 1000000,
+      "known_primes": 23188,
+      "sha256_native_u64": "30f13fd3f52586e494bec1e036ca54bb0320d830089f4714ed0c7e70175c8c85",
+      "validation_seconds": 1.6571370409983501,
+      "independently_checked_pass_occurrences": 23188,
+      "distinct_passes_validated": 23188,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.08432825800264254,
+          "runs": [
+            0.0826069840004493,
+            0.15567325899974094,
+            0.08624572000189801,
+            0.08432825800264254,
+            0.08393995400183485
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct": {
+          "seconds": 0.08134646599864936,
+          "runs": [
+            0.08016748199952417,
+            0.08122200100115151,
+            0.08134646599864936,
+            0.0826787769983639,
+            0.08136519999970915
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "long_prefix": {
+          "seconds": 0.0836470169997483,
+          "runs": [
+            0.08336339800007408,
+            0.0836470169997483,
+            0.08425542600161862,
+            0.08942603800096549,
+            0.08055318900005659
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_prefix": {
+          "seconds": 0.08175416700032656,
+          "runs": [
+            0.08294821999879787,
+            0.08196834500267869,
+            0.08095121100268443,
+            0.07911081299971556,
+            0.08175416700032656
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.22701798100024462,
+          "runs": [
+            0.2278762280002411,
+            0.22715632600011304,
+            0.22701798100024462,
+            0.2265246989991283,
+            0.2242830840004899
+          ],
+          "passes": 23188,
+          "exact": 10,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.14558537600169075,
+          "runs": [
+            0.15029800799675286,
+            0.14858432999972138,
+            0.14558537600169075,
+            0.1448785249995126,
+            0.14499628499834216
+          ],
+          "passes": 23188,
+          "exact": 23188,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "fresh_odd_u64": {
+      "count": 1000000,
+      "known_primes": 46143,
+      "sha256_native_u64": "692a7a74f26e0cbb7c8f301db06ec1f3ff87bbcbe14e02b93f98cf9c3765401f",
+      "validation_seconds": 3.3138845529974787,
+      "independently_checked_pass_occurrences": 46143,
+      "distinct_passes_validated": 46143,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.1574016609993123,
+          "runs": [
+            0.1555256259998714,
+            0.15792408700144733,
+            0.1604783380025765,
+            0.15470047800044995,
+            0.1574016609993123
+          ],
+          "passes": 46143,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct": {
+          "seconds": 0.1516493460003403,
+          "runs": [
+            0.14946706199771143,
+            0.16960312500305008,
+            0.1498778230015887,
+            0.1516493460003403,
+            0.15805015200021444
+          ],
+          "passes": 46143,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "long_prefix": {
+          "seconds": 0.15385106900066603,
+          "runs": [
+            0.15494232199853286,
+            0.15385106900066603,
+            0.15169149799839943,
+            0.1509210449985403,
+            0.18961209199915174
+          ],
+          "passes": 46143,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_prefix": {
+          "seconds": 0.1520361300026707,
+          "runs": [
+            0.1520361300026707,
+            0.14920934600013425,
+            0.14766478200181155,
+            0.15394480699978885,
+            0.1688040170010936
+          ],
+          "passes": 46143,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.45031481700061704,
+          "runs": [
+            0.477348674001405,
+            0.46892702799959807,
+            0.43295256300189067,
+            0.45031481700061704,
+            0.4484636289998889
+          ],
+          "passes": 46143,
+          "exact": 10,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.2811892949976027,
+          "runs": [
+            0.33220600899949204,
+            0.27808094500142033,
+            0.2811892949976027,
+            0.27997293199950946,
+            0.3274351130021387
+          ],
+          "passes": 46143,
+          "exact": 46143,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "dense_small": {
+      "count": 1000000,
+      "known_primes": 78498,
+      "sha256_native_u64": "22bfd6d2627e40db8748b193e7d32519f8c328a780d8aebb9ca6d800dc206b9d",
+      "validation_seconds": 0.27610126999934437,
+      "independently_checked_pass_occurrences": 78498,
+      "distinct_passes_validated": 78498,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.0015519150001637172,
+          "runs": [
+            0.001975666000362253,
+            0.0016097609986900352,
+            0.0015129109997360501,
+            0.001520047000667546,
+            0.0015519150001637172
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct": {
+          "seconds": 0.0016269820007437374,
+          "runs": [
+            0.0018117130020982586,
+            0.001550131000840338,
+            0.0018607410020194948,
+            0.0016269820007437374,
+            0.001474515000154497
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "long_prefix": {
+          "seconds": 0.0016451180017611478,
+          "runs": [
+            0.001546274001157144,
+            0.0016451180017611478,
+            0.0015061710000736639,
+            0.0018743530017673038,
+            0.0016699049992894288
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_prefix": {
+          "seconds": 0.0017442639982618857,
+          "runs": [
+            0.0018684739989112131,
+            0.0018501619997550733,
+            0.001658533001318574,
+            0.0017442639982618857,
+            0.0014994079974712804
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.13437930999862147,
+          "runs": [
+            0.13354387499930453,
+            0.1384715710009914,
+            0.1317182179991505,
+            0.13437930999862147,
+            0.1495669479991193
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.1296771630004514,
+          "runs": [
+            0.1296771630004514,
+            0.1288503670002683,
+            0.13011199799802853,
+            0.12881282799935434,
+            0.13491339599931962
+          ],
+          "passes": 78498,
+          "exact": 78498,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "prime_only": {
+      "count": 23188,
+      "known_primes": 23188,
+      "sha256_native_u64": "2904457acc3dfd91221979c8bfb919b877dc9daf84fda03b8a7dc5f22252b698",
+      "validation_seconds": 1.6812465010007145,
+      "independently_checked_pass_occurrences": 23188,
+      "distinct_passes_validated": 23188,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.02720274000239442,
+          "runs": [
+            0.03451524900083314,
+            0.02720274000239442,
+            0.025435496001591673,
+            0.025370696999743814,
+            0.027409649999754038
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct": {
+          "seconds": 0.025523897998937173,
+          "runs": [
+            0.028667244001553627,
+            0.025133430997811956,
+            0.024263137998786988,
+            0.026429917001223657,
+            0.025523897998937173
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "long_prefix": {
+          "seconds": 0.02609679600209347,
+          "runs": [
+            0.031279049999284325,
+            0.024343171000509756,
+            0.0259445580013562,
+            0.02767728199978592,
+            0.02609679600209347
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_prefix": {
+          "seconds": 0.02589629200156196,
+          "runs": [
+            0.037728757997683715,
+            0.026233548000163864,
+            0.02589629200156196,
+            0.02530109600047581,
+            0.024425329000223428
+          ],
+          "passes": 23188,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.14955971900053555,
+          "runs": [
+            0.1921203739984776,
+            0.14744886299740756,
+            0.14955971900053555,
+            0.14776647699909518,
+            0.15085998100039433
+          ],
+          "passes": 23188,
+          "exact": 10,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.07868827700076508,
+          "runs": [
+            0.08024574800219852,
+            0.07934115099851624,
+            0.07868827700076508,
+            0.0771431749999465,
+            0.07763721100127441
+          ],
+          "passes": 23188,
+          "exact": 23188,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "mixed_64bit": {
+      "count": 10000,
+      "known_primes": 2560,
+      "sha256_native_u64": "26f8b60b13258e01c7d486dcc6d9445cb648fd40b16892065cccbc77f8761785",
+      "validation_seconds": 0.01652020399706089,
+      "independently_checked_pass_occurrences": 2560,
+      "distinct_passes_validated": 2560,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.002696713666712943,
+          "runs": [
+            0.002696713666712943,
+            0.0024600810005116123,
+            0.00274137166707078,
+            0.002613868666230701,
+            0.002770516999589745
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct": {
+          "seconds": 0.002565601000242168,
+          "runs": [
+            0.002742489667677243,
+            0.0025349523336141524,
+            0.002565601000242168,
+            0.0024553943330829497,
+            0.0028741470002084193
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "long_prefix": {
+          "seconds": 0.002527696666220436,
+          "runs": [
+            0.0024713636667001992,
+            0.0026117399999444992,
+            0.002846379667365303,
+            0.002527696666220436,
+            0.002432528999634087
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_prefix": {
+          "seconds": 0.0025637313325811797,
+          "runs": [
+            0.0024227799998091846,
+            0.002598961000330746,
+            0.0025637313325811797,
+            0.002452862333787683,
+            0.002688568666296002
+          ],
+          "passes": 2560,
+          "exact": 241,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.009282429999681577,
+          "runs": [
+            0.009282429999681577,
+            0.008934902666320946,
+            0.009192664333871411,
+            0.009486829666760363,
+            0.009603760000269782
+          ],
+          "passes": 2560,
+          "exact": 2500,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.00728344466673055,
+          "runs": [
+            0.007841081666507913,
+            0.0072126093339951085,
+            0.007043081333298081,
+            0.00728344466673055,
+            0.007305984333167241
+          ],
+          "passes": 2560,
+          "exact": 2560,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "adversarial": {
+      "count": 489,
+      "known_primes": 0,
+      "sha256_native_u64": "e41ec696ea602fcdd9138d405f43d94451e51a7b6d6fee1e75dca53c4ae55b46",
+      "validation_seconds": 2.106997271766886e-06,
+      "independently_checked_pass_occurrences": 0,
+      "distinct_passes_validated": 0,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.00022947175002627774,
+          "runs": [
+            0.00025268939989473436,
+            0.00022757700007787208,
+            0.00022947175002627774,
+            0.00022919839993846837,
+            0.00024710375000722704
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct": {
+          "seconds": 0.00023932260010042227,
+          "runs": [
+            0.0002592880000520381,
+            0.0002355472499402822,
+            0.00023932260010042227,
+            0.0002417421999780345,
+            0.0002377505999902496
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "long_prefix": {
+          "seconds": 0.00023541965001641074,
+          "runs": [
+            0.00026221089992759514,
+            0.00021848579999641515,
+            0.00023541965001641074,
+            0.0002421513499939465,
+            0.00022221790004550712
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_prefix": {
+          "seconds": 0.00022568189997400622,
+          "runs": [
+            0.00023837994995119517,
+            0.00022568189997400622,
+            0.00021629319999192376,
+            0.0002482877998772892,
+            0.00022199680006451672
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.000711217649950413,
+          "runs": [
+            0.0007351315000050818,
+            0.0007182172499597073,
+            0.0007063221501084627,
+            0.000711217649950413,
+            0.000665690200003155
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.0002387784501479473,
+          "runs": [
+            0.0007919968500573304,
+            0.00025389265010744566,
+            0.0002387784501479473,
+            0.00023423834991262993,
+            0.000229668199972366
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    },
+    "fresh_carmichael": {
+      "count": 1181,
+      "known_primes": 0,
+      "sha256_native_u64": "168e92c4df05eae85a55a03968082c022a34c550bfd28179c66750e1a8b31bd7",
+      "validation_seconds": 2.4479995772708207e-06,
+      "independently_checked_pass_occurrences": 0,
+      "distinct_passes_validated": 0,
+      "profiles": {
+        "scalar": {
+          "seconds": 0.0007021220999376965,
+          "runs": [
+            0.0006443104999561911,
+            0.0007117839999409625,
+            0.0007021220999376965,
+            0.0007741714500298258,
+            0.0006969182499233284
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct": {
+          "seconds": 0.0006490027999461745,
+          "runs": [
+            0.0007085860499500996,
+            0.0006318338000710355,
+            0.0006611903500015615,
+            0.0006329920001007849,
+            0.0006490027999461745
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "long_prefix": {
+          "seconds": 0.0006600082000659313,
+          "runs": [
+            0.0006600082000659313,
+            0.0006542894001540844,
+            0.0006701088001136668,
+            0.0006434824999814737,
+            0.000689306449930882
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "direct_prefix": {
+          "seconds": 0.0006811814000684535,
+          "runs": [
+            0.0007134707499062643,
+            0.0006683196501398925,
+            0.0007271905999004958,
+            0.0006811814000684535,
+            0.0006738267498803907
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": 0,
+          "false_negative": 0,
+          "status_diff_scalar": 0
+        },
+        "gmp": {
+          "seconds": 0.001885114000106114,
+          "runs": [
+            0.0019227549000788713,
+            0.0018936657999802265,
+            0.001885114000106114,
+            0.001872254149930086,
+            0.0017971650499021053
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        },
+        "mr": {
+          "seconds": 0.0006575400999281556,
+          "runs": [
+            0.0006575400999281556,
+            0.0011784017999161734,
+            0.0006438411501221708,
+            0.0006677612000203226,
+            0.0006446252999012358
+          ],
+          "passes": 0,
+          "exact": 0,
+          "false_positive": 0,
+          "passed_only_failed_check": null,
+          "false_negative": 0,
+          "status_diff_scalar": null
+        }
+      }
+    }
+  }
+}

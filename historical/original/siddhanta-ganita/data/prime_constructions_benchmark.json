@@ -1,0 +1,248 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "timing_note": "One sequential pass per mode, includes independent validation; setup separate; integer payload proxy not total memory. Prior benchmark timing not reused.",
+  "range_1000000": {
+    "prime_prefix": {
+      "seconds": 1.117344003999989,
+      "setup_seconds": 0.0007650720000071942,
+      "integer_payload_bytes": 13098,
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0
+    },
+    "reduced_prefix": {
+      "seconds": 1.2764356299999804,
+      "setup_seconds": 0.0001467909999917083,
+      "integer_payload_bytes": 34924,
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0
+    },
+    "candidate_tree": {
+      "seconds": 0.6999994340000057,
+      "setup_seconds": 0.00015879000000040833,
+      "integer_payload_bytes": 3641,
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0
+    },
+    "candidate_tree_least": {
+      "seconds": 0.9948607880000111,
+      "setup_seconds": 0.0002814430000057655,
+      "integer_payload_bytes": 3641,
+      "primes": 78498,
+      "proper_factors": 921501,
+      "errors": 0
+    }
+  },
+  "complete_factorizations": {
+    "limit": 100000,
+    "inputs": 99999,
+    "seconds": 0.5238534550000224,
+    "errors": 0
+  },
+  "selection": {
+    "limit": 10000,
+    "first_failure_matches": 8770,
+    "prime_matches": 1229,
+    "seconds": 0.024367191999999704,
+    "errors": 0
+  },
+  "square_span_8": {
+    "odd_composites": 40408,
+    "proper_factor_hits": 7213,
+    "inconclusive": 33195,
+    "prior_mod64_root_checks": 56854,
+    "new_root_checks": 8582,
+    "parity_candidate_checks": 146186,
+    "validation_seconds": 0.2865710969999782
+  },
+  "square_span_64": {
+    "odd_composites": 40408,
+    "proper_factor_hits": 15624,
+    "inconclusive": 24784,
+    "prior_mod64_root_checks": 354185,
+    "new_root_checks": 35213,
+    "parity_candidate_checks": 928878,
+    "validation_seconds": 0.7475230419999832
+  },
+  "chakravala": {
+    "limit": 10000,
+    "odd_nonsquare_composites": 3722,
+    "final_factor_hits": 3033,
+    "intermediate_factor_hits": 3188,
+    "union_hits": 3330,
+    "new_hits": 297,
+    "inconclusive": 392,
+    "solver_failures": 5,
+    "negative_one_compositions": 315,
+    "negative_one_state_hits": 131,
+    "prime_inputs": 1228,
+    "prime_solver_failures": 49,
+    "max_final_x_bits": 481,
+    "seconds": 0.6603406600000028,
+    "new_examples": [
+      {
+        "n": 27,
+        "state_factor": 3,
+        "negative_one_composed": false,
+        "state_count": 3,
+        "final_x_bits": 5
+      },
+      {
+        "n": 85,
+        "state_factor": 5,
+        "negative_one_composed": true,
+        "state_count": 5,
+        "final_x_bits": 19
+      },
+      {
+        "n": 123,
+        "state_factor": 3,
+        "negative_one_composed": false,
+        "state_count": 3,
+        "final_x_bits": 7
+      },
+      {
+        "n": 243,
+        "state_factor": 3,
+        "negative_one_composed": false,
+        "state_count": 8,
+        "final_x_bits": 17
+      },
+      {
+        "n": 265,
+        "state_factor": 5,
+        "negative_one_composed": true,
+        "state_count": 8,
+        "final_x_bits": 27
+      },
+      {
+        "n": 291,
+        "state_factor": 3,
+        "negative_one_composed": false,
+        "state_count": 3,
+        "final_x_bits": 9
+      },
+      {
+        "n": 339,
+        "state_factor": 3,
+        "negative_one_composed": false,
+        "state_count": 8,
+        "final_x_bits": 17
+      },
+      {
+        "n": 365,
+        "state_factor": 5,
+        "negative_one_composed": true,
+        "state_count": 5,
+        "final_x_bits": 25
+      },
+      {
+        "n": 411,
+        "state_factor": 3,
+        "negative_one_composed": false,
+        "state_count": 7,
+        "final_x_bits": 16
+      },
+      {
+        "n": 451,
+        "state_factor": 11,
+        "negative_one_composed": false,
+        "state_count": 11,
+        "final_x_bits": 26
+      },
+      {
+        "n": 459,
+        "state_factor": 3,
+        "negative_one_composed": false,
+        "state_count": 8,
+        "final_x_bits": 19
+      },
+      {
+        "n": 531,
+        "state_factor": 3,
+        "negative_one_composed": false,
+        "state_count": 3,
+        "final_x_bits": 10
+      }
+    ]
+  },
+  "range_10000000": {
+    "prime_prefix": {
+      "seconds": 16.97182934899999,
+      "setup_seconds": 0.002657561000006581,
+      "integer_payload_bytes": 112831,
+      "primes": 664579,
+      "proper_factors": 9335420,
+      "errors": 0
+    },
+    "candidate_tree": {
+      "seconds": 10.263448683999997,
+      "setup_seconds": 0.0002808529999924758,
+      "integer_payload_bytes": 13070,
+      "primes": 664579,
+      "proper_factors": 9335420,
+      "errors": 0
+    }
+  },
+  "controls": {
+    "repeated_million_factor_recovery": {
+      "prime_prefix": {
+        "seconds": [
+          1.3095806440000217,
+          1.326252425000007,
+          1.306852589000016
+        ],
+        "median_seconds": 1.3095806440000217
+      },
+      "candidate_tree": {
+        "seconds": [
+          0.8232845279999879,
+          0.8332314330000088,
+          0.8267793959999779
+        ],
+        "median_seconds": 0.8267793959999779
+      },
+      "prime_tree_control": {
+        "seconds": [
+          0.7540588730000195,
+          0.7673810969999977,
+          0.7980708739999898
+        ],
+        "median_seconds": 0.7673810969999977
+      }
+    },
+    "prime_tree_setup_seconds": 0.00083279300000072,
+    "prime_tree_integer_payload_bytes": 1919,
+    "prime_tree_leaves": 165,
+    "note": "Three sequential validated runs with alternating order. The known-prime tree is a control, not the prime-independent proposed method. Python loop environment differs from first single-pass runner.",
+    "cold_queries": [
+      {
+        "n": 999983,
+        "bound": 1000,
+        "cold_setup_seconds": 0.00011182899999084839,
+        "query_seconds": 2.0530000028884388e-06,
+        "factor": null,
+        "payload_bytes": 3641
+      },
+      {
+        "n": 99999983,
+        "bound": 10000,
+        "cold_setup_seconds": 0.0007538149999959387,
+        "query_seconds": 5.969000000050073e-06,
+        "factor": 817,
+        "payload_bytes": 56983
+      },
+      {
+        "n": 9999999983,
+        "bound": 100000,
+        "cold_setup_seconds": 0.020891881999972384,
+        "query_seconds": 0.0002200409999773001,
+        "factor": 3137,
+        "payload_bytes": 846811
+      }
+    ]
+  }
+}
